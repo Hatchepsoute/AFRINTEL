@@ -1,16 +1,16 @@
 # AFRINTEL CTI report - cyber incidents in Africa (July 2026)
 
-The validated corpus contains **34 victim records** first published or first observed by AFRINTEL in July 2026. This number exactly matches the `####` records in `victims_FR.md` and `victims.md`.
+The validated corpus contains **35 victim records** first published or first observed by AFRINTEL in July 2026. This number exactly matches the `####` records in `victims_FR.md` and `victims.md`.
 
 ## Validated monthly breakdown
 
 | Incident type | Count | Share |
 |---|---:|---:|
 | Ransomware | 18 | 52.9% |
-| Data Leak | 11 | 32.4% |
-| Access Sale | 3 | 8.8% |
-| Defacement | 2 | 5.9% |
-| **Total victims** | **34** | **100.0%** |
+| Data Leak | 12 | 34.3% |
+| Access Sale | 3 | 8.6% |
+| Defacement | 2 | 5.7% |
+| **Total victims** | **35** | **100.0%** |
 
 ## Geographic distribution
 
@@ -27,8 +27,9 @@ The validated corpus contains **34 victim records** first published or first obs
 | Algeria | 1 |
 | Ghana | 1 |
 | Botswana | 1 |
+| Democratic Republic of the Congo | 1 |
 | South Sudan | 1 |
-| **Total** | **34** |
+| **Total** | **35** |
 
 ## Most represented actor labels
 
@@ -45,7 +46,11 @@ All other labels occur once. A displayed publishing pseudonym is not automatical
 
 ## Methodology
 
-Figures are derived from `victims_FR.md`, checked against `victims.md`, and reused in reports, comparisons and STIX bundles. A multi-country incident counts once globally; geographic breakdowns may follow a separate stated convention. The corpus measures documented AFRINTEL visibility, not the actual prevalence of cyberattacks.
+Figures are derived from `victims_FR.md`, checked against `victims.md`, and reused in reports, comparisons and STIX bundles. The table above assigns one primary country per record and totals 35; geographic views use the same rule. Detailed sectors are grouped into families for charts, with one primary family per record. The corpus measures documented AFRINTEL visibility, not the actual prevalence of cyberattacks.
+
+## Priority observation: Keccel (DRC)
+
+A forum post dated July 8 claims access to Keccel's billing database and SMS/WhatsApp gateway. The supplied excerpt shows business billing fields and SMS traffic metadata, including phone numbers; no personal values are reproduced. Claimed volumes (3.4 million numbers and more than 35,698,321 SMS events) are unverified. Displayed operator totals sum to 3,397,319 numbers, 26,839 below the claimed total, and 23,706,978 messages, at least 11,991,343 below the stated event threshold. Listed sender brands span gaming/betting, technology, finance and utilities. The hosting links were reported inaccessible on December 2, so the full database could not be examined.
 
 [French victim records](./victims_FR.md) · [English victim records](./victims.md)
 

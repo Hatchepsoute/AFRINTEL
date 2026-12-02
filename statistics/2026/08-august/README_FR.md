@@ -1,30 +1,30 @@
 # Statistiques mensuelles AFRINTEL - août 2026
 
-Ce corpus mensuel documenté et contrôlé contient **28 incidents ou cas** publiés pour la première fois ou observés pour la première fois par AFRINTEL en août 2026. Le rattachement mensuel suit la date de publication ou de première observation documentée ; aucune date de compromission n est déduite lorsqu elle est indisponible.
+Ce corpus mensuel documenté et contrôlé contient **29 incidents ou cas** publiés pour la première fois ou observés pour la première fois par AFRINTEL en août 2026. Le rattachement mensuel suit la date de publication ou de première observation documentée ; aucune date de compromission n est déduite lorsqu elle est indisponible.
 
 ## Ventilation mensuelle validée
 
 | Type d incident | Nombre | Part |
 |---|---:|---:|
-| Ransomware | 18 | 64.3% |
-| Fuite de données | 9 | 32.1% |
-| Vente d'accès | 1 | 3.0% |
-| **Total** | **28** | **100.0%** |
+| Ransomware | 18 | 62.1% |
+| Fuite de données | 10 | 34.5% |
+| Vente d'accès | 1 | 3.4% |
+| **Total** | **29** | **100.0%** |
 
 ## Pays les plus représentés
 
 | Pays | Nombre |
 |---|---:|
 | Afrique du Sud | 12 |
-| Algérie | 5 |
-| Égypte | 5 |
+| Algérie | 4 |
+| Égypte | 3 |
 | Maroc | 3 |
 | Nigeria | 2 |
-| Kenya | 2 |
+| Kenya | 1 |
 | Maurice | 1 |
 | Cameroun | 1 |
 | Gabon | 1 |
-| Libye | 1 |
+| Multi-country / global — données africaines observées | 1 |
 
 ## Acteurs les plus représentés
 
@@ -58,31 +58,31 @@ Ce corpus mensuel documenté et contrôlé contient **28 incidents ou cas** publ
 
 ## Méthodologie
 
-Les chiffres sont calculés une seule fois depuis `victims_FR.md`, contrôlés contre `victims.md`, puis réutilisés dans les rapports, comparaisons et bundles STIX. Un incident multi-pays compte une fois au total ; les occurrences par pays peuvent donc dépasser le total global. Le corpus mesure la visibilité documentée par AFRINTEL, pas la prévalence réelle des cyberattaques.
+Les chiffres sont calculés une seule fois depuis `victims_FR.md`, contrôlés contre `victims.md`, puis réutilisés dans les rapports, comparaisons et bundles STIX. Un incident multi-pays compte une fois au total ; les occurrences par pays peuvent donc dépasser le total global. PrivateMedia.tv est compté dans la ligne `Multi-country / global — données africaines observées` et non comme une victime distincte du Congo, de la République centrafricaine ou de l'Afrique du Sud. Le corpus mesure la visibilité documentée par AFRINTEL, pas la prévalence réelle des cyberattaques.
 
-Mise à jour documentaire : le complément du 23 août relatif aux portails universitaires égyptiens est intégré à la fiche groupée d'août. Le corpus documentaire associé comprend 5 540 fichiers, dont 2 257 PDF et 3 117 images ; les doublons et limites de lecture sont documentés dans la fiche victime. Le total mensuel reste de 33 fiches.
+Mise à jour documentaire : le complément du 23 août relatif aux portails universitaires égyptiens est intégré à la fiche groupée d'août. Le corpus documentaire associé comprend 5 540 fichiers, dont 2 257 PDF et 3 117 images ; les doublons et limites de lecture sont documentés dans la fiche victime. Le total mensuel canonique est de 29 fiches.
 
 ## Contrôle des statuts et niveaux
 
 | Statut AFRINTEL | Nombre |
 |---|---:|
-| Claim - Data Sample Published | 13 |
+| Claim - Data Sample Published | 11 |
 | Claim - Unverified | 12 |
-| Data Fully Published | 4 |
+| Data Fully Published | 3 |
 | Victim Confirmed | 3 |
-| Under Investigation | 1 |
+| **Total** | **29** |
 
 | Niveau de confiance | Nombre |
 |---|---:|
-| High, dont 1 évaluation composite High/Medium | 14 |
+| High, dont 1 évaluation composite High/Medium | 10 |
 | Low | 9 |
 | Medium | 7 |
 | Very High | 3 |
 
 | Niveau d'impact | Nombre |
 |---|---:|
-| Level 4 | 22 |
-| Level 3 | 8 |
+| Level 4 | 19 |
+| Level 3 | 7 |
 | Level 2 | 3 |
 
 [Victim records](../../../CyberAttackAfrica/2026/08-august/victims_FR.md)

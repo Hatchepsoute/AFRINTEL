@@ -1,67 +1,72 @@
 # Statistiques mensuelles AFRINTEL - juillet 2026
 
-Ce corpus validé contient **34 incidents ou cas documentés** publiés pour la première fois ou observés pour la première fois par AFRINTEL en juillet 2026. Le rattachement mensuel suit la date de publication ou de première observation documentée ; aucune date de compromission n est déduite lorsqu elle est indisponible.
+Le corpus comprend **35 fiches** publiées ou observées pour la première fois en juillet 2026. Les chiffres ci-dessous sont dérivés des fiches FR, puis contrôlés contre leur traduction EN.
 
-## Ventilation mensuelle validée
+## Ventilation par type
 
-| Type d incident | Nombre | Part |
+| Type d'incident | Nombre | Part |
 |---|---:|---:|
-| Fuite de données | 11 | 32.4% |
-| Ransomware | 18 | 52.9% |
-| Vente d'accès | 3 | 8.8% |
-| Défacement | 2 | 5.9% |
-| **Total** | **34** | **100.0%** |
+| Ransomware | 18 | 51,4 % |
+| Fuite de données | 12 | 34,3 % |
+| Vente d'accès | 3 | 8,6 % |
+| Défacement | 2 | 5,7 % |
+| **Total** | **35** | **100,0 %** |
 
-## Pays les plus représentés
+## Pays principal par fiche
 
-| Pays | Nombre |
+| Pays | Fiches |
 |---|---:|
-| Égypte | 7 |
-| Tunisie | 7 |
 | Afrique du Sud | 7 |
-| Maroc | 6 |
-| Algérie | 4 |
+| Maroc | 5 |
 | Côte d'Ivoire | 4 |
+| Tunisie | 4 |
+| Égypte | 3 |
 | Nigeria | 3 |
-| Ghana | 2 |
-| Kenya | 2 |
 | Cameroun | 2 |
-| Nigéria / Côte d’Ivoire | 1 |
+| Kenya | 2 |
+| Algérie | 1 |
 | Botswana | 1 |
+| Ghana | 1 |
+| République démocratique du Congo | 1 |
 | Soudan du Sud | 1 |
+| **Total** | **35** |
 
-## Acteurs les plus représentés
+## Familles sectorielles
 
-| Libellé acteur | Nombre |
+Les secteurs détaillés des fiches sont regroupés en familles pour la visualisation ; chaque fiche ne contribue qu'à une famille principale.
+
+| Famille | Fiches |
+|---|---:|
+| Télécommunications et technologies | 7 |
+| Industrie, énergie et ressources | 6 |
+| Éducation et recherche | 5 |
+| Finance et services professionnels | 5 |
+| Gouvernement et administration publique | 4 |
+| Santé | 3 |
+| Commerce et services aux consommateurs | 3 |
+| Transport et tourisme | 1 |
+| Services professionnels et autres | 1 |
+| **Total** | **35** |
+
+## Acteurs cités le plus souvent
+
+| Libellé d'acteur | Fiches |
 |---|---:|
 | arcusmedia | 4 |
 | dragonforce | 3 |
-| krybit | 2 |
-| BIGBROTHER, republication sur un forum cybercriminel | 2 |
-| TheGentlemen | 2 |
-| Phantom Atlas | 2 |
+| anisanas2 | 2 |
 | GreYyM3terr | 2 |
-| azrekx | 1 |
-| V0idix, publication sur un forum cybercriminel | 1 |
-| CrowStealer, publication sur un forum cybercriminel | 1 |
+| krybit | 2 |
+| TheGentlemen | 2 |
 
-## Secteurs les plus représentés
+Les autres libellés explicitement renseignés apparaissent une fois ; un compte ou pseudonyme de publication n'est pas une attribution technique.
 
-| Secteur | Nombre |
-|---|---:|
-| Éducation / Enseignement supérieur | 3 |
-| Gouvernement / Administration publique / Documents d’identité | 2 |
-| Gouvernement / Administration publique | 2 |
-| Éducation supérieure / Administration universitaire | 2 |
-| Gouvernement / Administration publique / Agriculture | 1 |
-| Service public / Gestion des déchets (proche du gouvernement) | 1 |
-| Santé, établissement hospitalier | 1 |
-| Santé / Laboratoires médicaux | 1 |
-| Transport / Logistique / Livraison de colis | 1 |
-| Gouvernement / Administration publique / Formation professionnelle et emploi | 1 |
+## Note analytique : Keccel (RDC)
+
+La publication du 8 juillet montre un extrait structuré de données de facturation d'entreprise et de métadonnées de trafic SMS, y compris des numéros de téléphone. Les volumes de plusieurs millions de numéros et de plus de 35 698 321 événements SMS sont revendiqués, mais non vérifiés. Les effectifs opérateur affichés totalisent 3 397 319 numéros, soit 26 839 de moins que le total revendiqué, et 23 706 978 messages, soit au moins 11 991 343 de moins que le seuil d'événements annoncé. Les marques visibles couvrent notamment les jeux/paris, la technologie, la finance et les services collectifs. Les liens d'hébergement étaient signalés inaccessibles au 2 décembre ; l'archive complète n'a pas été analysée.
 
 ## Méthodologie
 
-Les chiffres sont calculés une seule fois depuis `victims_FR.md`, contrôlés contre `victims.md`, puis réutilisés dans les rapports, comparaisons et bundles STIX. Un incident multi-pays compte une fois au total ; les occurrences par pays peuvent donc dépasser le total global. Le corpus mesure la visibilité documentée par AFRINTEL, pas la prévalence réelle des cyberattaques.
+Le pays de l'en-tête est utilisé comme pays principal pour que la ventilation totalise le nombre de fiches. Les liens transfrontaliers mentionnés dans une revendication ne sont pas comptés comme pays affectés sans éléments établissant la présence de données correspondantes. Les dates de publication ou de première observation déterminent l'inclusion mensuelle ; elles ne sont pas assimilées aux dates de compromission. Le corpus mesure la visibilité documentée par AFRINTEL, pas la prévalence réelle des cyberattaques.
 
-[Victim records](../../../CyberAttackAfrica/2026/07-july/victims_FR.md)
+[Fiches victimes FR](../../../CyberAttackAfrica/2026/07-july/victims_FR.md) · [fiches EN](../../../CyberAttackAfrica/2026/07-july/victims.md)

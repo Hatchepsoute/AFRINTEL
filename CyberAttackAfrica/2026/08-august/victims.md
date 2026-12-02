@@ -1,10 +1,10 @@
 ![AFRINTEL](https://img.shields.io/badge/AFRINTEL-Cyber%20Threat%20Intelligence-blue)
 
-# AFRINTEL - Cyber cases monitored in August 2026 (28 records)
+# AFRINTEL - Cyber cases monitored in August 2026 (29 records)
 
 👉🏾 [Version française](./victims_FR.md)
 
-> **Counting rule:** 28 records retained and included in the canonical corpus. A claim is not a confirmed compromise. The ordering follows the observed publication date, not necessarily the intrusion date.
+> **Counting rule:** 29 records retained and included in the canonical corpus. A claim is not a confirmed compromise. The ordering follows the observed publication date, not necessarily the intrusion date.
 
 ## August 2026
 
@@ -546,7 +546,7 @@ last_checked_at: 2026-09-04
 
 - **Analysis:**
 
-  **Observed:** The supplied screenshots show a publication attributed to incransom that names SpearFin Ltd, identifies `spearfin.net` and locates the target in Mauritius. The post is timestamped 18 August 2026 at 09:35, without a visible timezone, and claims that a leak occurred on 26 June 2026, with 416 GB of data obtained. It lists non-disclosure agreements, client correspondence, KYC material, identity documents, certificates, investment and shareholder records, AML audit material, agreements, application forms, bank statements, payroll, loan documents and registers of directors. It also claims USD 10 billion in assets under administration and USD 30 million in revenue. These figures have not been independently verified.
+  **Observed:** The supplied reviewed material indicates a publication attributed to incransom that names SpearFin Ltd, identifies `spearfin.net` and locates the target in Mauritius. The post is timestamped 18 August 2026 at 09:35, without a visible timezone, and claims that a leak occurred on 26 June 2026, with 416 GB of data obtained. It lists non-disclosure agreements, client correspondence, KYC material, identity documents, certificates, investment and shareholder records, AML audit material, agreements, application forms, bank statements, payroll, loan documents and registers of directors. It also claims USD 10 billion in assets under administration and USD 30 million in revenue. These figures have not been independently verified.
 
   The publication displays multiple document thumbnails presented as samples, including identity, corporate, administrative and financial material. One enlarged sample is a seven-section contributor confirmation/acknowledgment annex dated in June 2026. The visible text contains a Mauritius registered-office reference, a seven-figure USD capital commitment, and clauses covering unit class, management fees, operating expenses, hurdle rate and performance fees; a corporate seal is partly visible. These structural elements are consistent with fund-administration and investment documentation. Names, addresses, exact financial amounts, identity documents and other confidential values visible in the samples are not reproduced. The publication states that full disclosure is forthcoming. Analysis is limited to the data visible in the provided sample; the original source files were not available, accessed or downloaded.
 
@@ -1079,6 +1079,55 @@ negotiation_status: unknown
 ransom_payment_status: unknown
 resale_status: unknown
 last_checked_at: 2026-08-26T15:56:16
+-->
+
+#### 🌍 Multi-country / global - PrivateMedia.tv (`privatemedia.tv`)
+- **Initial publication date:** August 26, 2026 at 11:03 PM
+- **Incident date:** Not established
+- **Actor / Group:** Sensitive2025 (displayed account; identity not established)
+- **Scope:** Multi-country / global; African data observed for the Republic of the Congo, the Central African Republic and South Africa
+- **Sector:** Sports streaming / online subscriptions
+- **Associated website:** [privatemedia.tv](https://privatemedia.tv/)
+- **AFRINTEL status:** Claim - Data Sample Published
+- **Incident type:** Data Leak
+- **Confidence level:** Medium for the existence of the publication, visible sample and country markers; Low for completeness, technical provenance and the actual number of affected people
+- **Impact level:** Level 4 (potential: account data, contact details, geographic profiles and payment transactions)
+- **Source type:** Underground forum publication and visual captures of structured samples
+
+- **Victim description:** PrivateMedia.tv is presented in the publication as an international sports-streaming and subscription service. The post claims that the domain was seized by law-enforcement authorities, advertises **407,000 unique email addresses** and displays samples associated with `user_info` and payment tables. The claimed 407,000 addresses and domain seizure are publication claims and are not independently established in this record.
+
+- **Analysis of accessible content:** The captures show a `user_info` schema including a user identifier, display name, email address, phone number, registration date, country, administrative subdivision, city, postal code, address and created/updated timestamps. They also show payment fields including an identifier, `user_id`, email address, phone number, transaction reference, amount, currency, signature, offer or subscription metadata and timestamps. Another visible representation contains gateway, payment status, payment method, customer country, IP address, user-agent and payment-date fields; these are described only in aggregate and no raw value is reproduced.
+
+  **African data observed in the captures:**
+
+  - **Republic of the Congo (`CG`):** at least one visible payment row associates the `CG` country code with customer-account data, an email address, a telephone number, a transaction reference, a USD amount, a subscription plan, offer metadata and timestamps. The capture does not establish the total number of Congolese customers or whether the data came directly from PrivateMedia.tv.
+  - **Central African Republic (`CF`):** at least one visible payment row associates the `CF` country code with the same broad categories: user identifier, contact details, transaction reference, amount and currency, subscription plan, metadata and timestamps. No national total can be extrapolated from this observation.
+  - **South Africa (`ZA`):** at least two visible rows in the `user_info` representation identify South Africa, Gauteng and the cities of Johannesburg and Pretoria. Visible categories include display name, country, administrative subdivision, city, postal code, address and account timestamps; individual values are not reproduced.
+
+  **Observed:** Forum publication dated August 26, 2026 at 11:03 PM; displayed Sensitive2025 account; title associating PrivateMedia.tv with a sports-streaming service and `user_info` and payment data; claim of 407,000 unique email addresses; structured sample captures; `CG` and `CF` country codes in payment rows and `user_info` rows associated with South Africa. The captures are not a complete export and do not support counting unique people or transactions.
+
+  **Assumption:** The consistency of the fields, payment references, subscription plans and associated domains makes contextual association of the sample with the PrivateMedia.tv ecosystem plausible. The African country codes demonstrate that data relating to users located in those countries is visible in the sample; they do not demonstrate an African victim organisation, direct compromise of African systems or database completeness.
+
+  **Unknown:** Source system, access vector and date, acquisition method, actual account and person counts, completeness of the claimed 407,000 addresses, account validity, payment status, technical data origin, scope of the domain seizure, victim notification and confirmation by a competent authority remain unknown.
+
+- **Analysis scope and limitations:** Analysis is limited to the data visible in the supplied captures; the original source file and complete corpus were not available. The captures were examined passively, without opening links, testing access, reusing tokens, downloading data or contacting the actor. Names, email addresses, telephone numbers, addresses, identifiers, transaction references, signatures, IP addresses and other raw values are not reproduced in the repository. The `CG`, `CF` and `ZA` observations are visible sample markers, not national counts.
+- **Risk assessment:** If authentic, the observed categories could facilitate targeted phishing, subscription and payment fraud, account impersonation, identity-location correlation and follow-on attacks against users in the Congo, the Central African Republic and South Africa. No password or exploitable secret is reproduced or tested.
+- **SOC / CTI recommendations:** Preserve authentication, payment, administration, database and API logs; investigate bulk exports and privileged access; rotate potentially exposed sessions and tokens; monitor payment fraud and subscriber-targeted phishing; notify potentially affected users according to confirmed scope; do not download or test published data.
+- **Sources / Evidence:** Forum publication attributed to Sensitive2025, dated August 26, 2026 at 11:03 PM; visual captures supplied to AFRINTEL on December 1, 2026. No name, email, telephone, address, identifier or secret is published in this record.
+
+<!-- afrintel:publication-observation
+listing_status: observed
+listing_first_observed_at: 2026-08-26T23:03:00
+listing_last_observed_at: 2026-12-01T07:22:00
+sample_status: preview-visible
+deadline_at:
+deadline_status: not-stated
+disclosure_status: partial
+victim_confirmation: none-observed
+negotiation_status: unknown
+ransom_payment_status: unknown
+resale_status: unknown
+last_checked_at: 2026-12-01T07:22:00
 -->
 
 #### 🇿🇦 South Africa - Cartrack South Africa

@@ -8,4 +8,4 @@ xychart-beta
     bar [5, 2, 2, 2, 2, 2]
 ```
 
-KRYBIT est associé à 5 fiches. Orova, exfilar, incransom, medusalocker et thegentlemen sont associés à 2 fiches chacun ; les 18 autres libellés sources apparaissent une fois. Une étiquette de publication ne constitue pas à elle seule une attribution confirmée.
+KRYBIT est associé à 5 fiches. Orova, exfilar, incransom, medusalocker et thegentlemen sont associés à 2 fiches chacun ; Sensitive2025 apparaît sur une fiche et les autres libellés sources apparaissent une fois. Une étiquette de publication ne constitue pas à elle seule une attribution confirmée.

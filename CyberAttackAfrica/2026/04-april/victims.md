@@ -970,7 +970,7 @@ The hospital confirmed that an unauthorised party accessed its IT environment an
 
 - **Analysis:**
 
-  **Observed:** The screenshot shows a post titled “Admin Access To Tikohub.co.ke | Kenya”, dated 28 April 2026 at 23:26 according to the displayed timestamp. It presents administrative-access fields. No URL, username, password or secret is reproduced, and nothing was tested. The screenshot was supplied to AFRINTEL on 24 September 2026.
+  **Observed:** The observed post presents a post titled “Admin Access To Tikohub.co.ke | Kenya”, dated 28 April 2026 at 23:26 according to the displayed timestamp. It presents administrative-access fields. No URL, username, password or secret is reproduced, and nothing was tested. The screenshot was supplied to AFRINTEL on 24 September 2026.
 
   **Assumption:** The `tikohub.co.ke` domain corresponds to a Kenyan ticketing platform, making the target plausible. The post could nevertheless be inaccurate, recycled, falsified or related to limited access to a third-party component. 28 April is the observed post date, not necessarily the initial compromise date.
 

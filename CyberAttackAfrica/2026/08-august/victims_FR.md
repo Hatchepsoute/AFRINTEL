@@ -1,10 +1,10 @@
 ![AFRINTEL](https://img.shields.io/badge/AFRINTEL-Cyber%20Threat%20Intelligence-blue)
 
-# AFRINTEL - Dossiers cyber suivis en août 2026 (28 fiches)
+# AFRINTEL - Dossiers cyber suivis en août 2026 (29 fiches)
 
 👉🏾 [English version](./victims.md)
 
-> **Règle de comptage :** 28 fiches conservées et retenues dans le corpus canonique. Une revendication n'est pas une compromission confirmée. L'ordre ci-dessous suit la date de publication observée, pas nécessairement la date réelle d'intrusion.
+> **Règle de comptage :** 29 fiches conservées et retenues dans le corpus canonique. Une revendication n'est pas une compromission confirmée. L'ordre ci-dessous suit la date de publication observée, pas nécessairement la date réelle d'intrusion.
 
 ## Août 2026
 
@@ -1053,6 +1053,55 @@ negotiation_status: unknown
 ransom_payment_status: unknown
 resale_status: unknown
 last_checked_at: 2026-08-26T15:56:16
+-->
+
+#### 🌍 Multi-country / global - PrivateMedia.tv (`privatemedia.tv`)
+- **Date de publication initiale :** 26 août 2026 à 23 h 03
+- **Date de l'incident :** Non établie
+- **Acteur / Groupe :** Sensitive2025 (compte affiché ; identité non établie)
+- **Portée :** Multi-country / global ; données africaines observées pour la République du Congo, la République centrafricaine et l'Afrique du Sud
+- **Secteur :** Streaming sportif / abonnements en ligne
+- **Site web associé :** [privatemedia.tv](https://privatemedia.tv/)
+- **Statut AFRINTEL :** Claim - Data Sample Published
+- **Type d'incident :** Data Leak
+- **Niveau de confiance :** Medium pour l'existence de la publication, la visibilité de l'échantillon et la présence de marqueurs de pays ; Low pour l'exhaustivité, la provenance technique et le nombre réel de personnes concernées
+- **Niveau d'impact :** Level 4 (potentiel : données de compte, coordonnées, profils géographiques et transactions de paiement)
+- **Type de source :** Publication de forum underground et captures visuelles d'échantillons structurés
+
+- **Description victime :** PrivateMedia.tv est présenté dans la publication comme un service international de streaming sportif et d'abonnements. La publication affirme que le domaine a été saisi par des autorités, annonce **407 000 adresses e-mail uniques** et présente des échantillons associés à `user_info` et à des tables de paiement. Le volume de 407 000 adresses et la saisie du domaine restent des affirmations de la publication et ne sont pas indépendamment établis dans cette fiche.
+
+- **Analyse du contenu accessible :** Les éléments examinés décrivent un schéma `user_info` comprenant notamment un identifiant utilisateur, un nom d'affichage, une adresse e-mail, un numéro de téléphone, une date d'inscription, un pays, une subdivision administrative, une ville, un code postal, une adresse et des horodatages de création et de mise à jour. Elles montrent également des champs de paiement comprenant un identifiant, un `user_id`, une adresse e-mail, un numéro de téléphone, une référence de transaction, un montant, une devise, une signature, des métadonnées d'offre ou d'abonnement et des horodatages. Une autre représentation visible comporte des champs de passerelle, d'état de paiement, de méthode de paiement, de pays client, d'adresse IP, d'agent utilisateur et de dates de paiement ; ces champs sont décrits au niveau agrégé et aucune valeur brute n'est reproduite.
+
+  **Données africaines observées dans les captures :**
+
+  - **République du Congo (`CG`) :** au moins une ligne de paiement visible associe le code pays `CG` à des données de compte client, une adresse e-mail, un numéro de téléphone, une référence de transaction, un montant en USD, une formule d'abonnement, des métadonnées de l'offre et des horodatages. Les éléments disponibles ne permettent pas de déterminer le nombre total de clients congolais, ni si les données proviennent directement de PrivateMedia.tv.
+  - **République centrafricaine (`CF`) :** au moins une ligne de paiement visible associe le code pays `CF` aux mêmes catégories générales : identifiant utilisateur, coordonnées, référence de transaction, montant et devise, formule d'abonnement, métadonnées et horodatages. Aucun total national ne peut être extrapolé à partir de cette observation.
+  - **Afrique du Sud (`ZA`) :** au moins deux lignes visibles dans la représentation `user_info` indiquent le pays Afrique du Sud, la province Gauteng et les villes de Johannesburg et Pretoria. Les catégories visibles comprennent le nom d'affichage, le pays, la subdivision administrative, la ville, le code postal, l'adresse et les horodatages de compte ; les valeurs individuelles ne sont pas reproduites.
+
+  **Observed :** Publication du 26 août 2026 à 23 h 03 ; compte affiché Sensitive2025 ; titre associant PrivateMedia.tv à un service de streaming sportif et à des données `user_info` et de paiement ; affirmation de 407 000 adresses e-mail uniques ; captures d'échantillons structurés ; codes pays `CG` et `CF` dans des lignes de paiement et lignes `user_info` associées à l'Afrique du Sud. Les captures ne constituent pas un export complet et ne permettent pas de compter les personnes ou les transactions uniques.
+
+  **Assumption :** La cohérence des champs, des références de paiement, des formules d'abonnement et des domaines associés rend plausible l'association contextuelle de l'échantillon à l'écosystème PrivateMedia.tv. La présence de codes pays africains démontre l'observation de données portant sur des utilisateurs situés dans ces pays dans l'échantillon visible ; elle ne démontre ni une victime africaine, ni une compromission directe de systèmes africains, ni l'exhaustivité de la base.
+
+  **Unknown :** Le système source, le vecteur et la date d'accès, la méthode d'acquisition, le nombre réel de comptes et de personnes, l'exhaustivité des 407 000 adresses annoncées, la validité des comptes, l'état des paiements, l'origine technique des données, la portée de la saisie du domaine, la notification de la victime et la confirmation par une autorité compétente restent inconnus.
+
+- **Périmètre et limites de l'analyse :** Analyse limitée aux données visibles dans les captures fournies ; le fichier source original et le corpus complet n'étaient pas disponibles. Les captures ont été examinées passivement, sans ouverture de lien, test d'accès, réutilisation de jeton, téléchargement ni contact avec l'acteur. Les noms, adresses e-mail, numéros de téléphone, adresses, identifiants, références de transaction, signatures, adresses IP et autres valeurs brutes ne sont pas reproduits dans le dépôt. Les observations `CG`, `CF` et `ZA` sont des marqueurs visibles dans l'échantillon et non des décomptes nationaux.
+- **Évaluation des risques :** Si l'échantillon est authentique, les catégories observées pourraient faciliter le phishing ciblé, la fraude aux abonnements et aux paiements, l'usurpation de comptes, la corrélation d'identité et de localisation, ainsi que des attaques secondaires contre des utilisateurs du Congo, de la République centrafricaine et d'Afrique du Sud. Aucun mot de passe ou secret exploitable n'est reproduit ni testé.
+- **Recommandations SOC / CTI :** Préserver les journaux d'authentification, de paiement, d'administration, de base de données et d'API ; rechercher les exports massifs et accès privilégiés ; vérifier les rotations de sessions et jetons ; surveiller les fraudes de paiement et le phishing ciblant les abonnés ; notifier les utilisateurs potentiellement concernés selon le périmètre confirmé ; ne pas télécharger ni tester les données publiées.
+- **Sources / Éléments de preuve :** Publication du forum attribuée à Sensitive2025, datée du 26 août 2026 à 23 h 03 ; captures visuelles fournies à AFRINTEL le 1er décembre 2026. Aucun nom, e-mail, téléphone, adresse, identifiant ou secret n'est publié dans cette fiche.
+
+<!-- afrintel:publication-observation
+listing_status: observed
+listing_first_observed_at: 2026-08-26T23:03:00
+listing_last_observed_at: 2026-12-01T07:22:00
+sample_status: preview-visible
+deadline_at:
+deadline_status: not-stated
+disclosure_status: partial
+victim_confirmation: none-observed
+negotiation_status: unknown
+ransom_payment_status: unknown
+resale_status: unknown
+last_checked_at: 2026-12-01T07:22:00
 -->
 
 #### 🇿🇦 Afrique du Sud - Cartrack South Africa

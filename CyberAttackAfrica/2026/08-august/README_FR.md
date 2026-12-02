@@ -5,17 +5,17 @@
 
 **Période de référence :** du 1er au 31 août 2026<br>
 **Public :** directions générales, RSSI, DSI, responsables IT, SOC/CERT, conformité et gestion des risques<br>
-**Périmètre :** veille sur les 54 pays africains, 9 pays dans le corpus statistique validé<br>
+**Périmètre :** veille sur les 54 pays africains, 9 périmètres nationaux et 1 cas multi-pays/global dans le corpus statistique validé<br>
 **Sources :** publications de groupes d'extorsion, forums clandestins, dossiers d'échantillons analysés par AFRINTEL, communications d'organisations et recoupements publics documentés dans les fiches.<br>
 **Documents associés :** [fiches victimes FR](./victims_FR.md) | [fiches victimes EN](./victims.md) | [rapport EN](./README.md)
 
 > **Note de fiabilité.** Une revendication publiée sur un site criminel n'est pas une preuve de compromission. Un échantillon cohérent peut corroborer une exposition sans identifier le système d'origine ni l'auteur réel. Les confirmations institutionnelles portent uniquement sur les faits publiquement reconnus. Ce rapport ne reproduit aucune donnée personnelle, aucun identifiant ni aucune clé d'accès.
 
-> **Note de qualité des données.** Le couple validé `victims_FR.md` / `victims.md` contient **28 fiches canoniques**. Yalidine est désormais compté comme `Claim - Data Sample Published` avec une confiance faible ; ce statut ne confirme ni la compromission ni l'attribution technique.
+> **Note de qualité des données.** Le couple validé `victims_FR.md` / `victims.md` contient **29 fiches canoniques**. Yalidine est désormais compté comme `Claim - Data Sample Published` avec une confiance faible ; ce statut ne confirme ni la compromission ni l'attribution technique. PrivateMedia.tv est compté une seule fois comme cas **Multi-country / global**, avec des données africaines observées dans l'échantillon.
 
 ## 1. Synthèse exécutive
 
-La veille AFRINTEL d'août 2026 fait ressortir **28 signalements dans 9 pays**, répartis entre **18 publications classées ransomware (64,3 %)**, **9 fuites de données (32,1 %)** et **une annonce de vente d'accès (3,6 %)**. Le ransomware constitue ainsi la principale catégorie documentaire du mois, mais les faits observés couvrent des réalités différentes : simple inscription sur un site de fuite, documents publiés, ou incident reconnu par une organisation.
+La veille AFRINTEL d'août 2026 fait ressortir **29 signalements**, dont **28 périmètres nationaux et 1 cas multi-pays/global avec impact africain documenté**, répartis entre **18 publications classées ransomware (62,1 %)**, **10 fuites de données (34,5 %)** et **une annonce de vente d'accès (3,4 %)**. Le ransomware constitue ainsi la principale catégorie documentaire du mois, mais les faits observés couvrent des réalités différentes : simple inscription sur un site de fuite, documents publiés, ou incident reconnu par une organisation.
 
 L'**Afrique du Sud** concentre 12 signalements, devant l'**Algérie** (4), l'**Égypte** et le **Maroc** (3 chacun). Ces chiffres traduisent la visibilité des sources suivies et les choix de collecte. Ils ne permettent pas de classer les pays selon leur niveau réel d'insécurité. Les secteurs financier, administratif et opérationnel sont les plus représentés dans le corpus.
 
@@ -25,6 +25,8 @@ Trois situations ressortent pour les directions :
 - **Des données structurées potentiellement réutilisables par d'autres fraudeurs.** Les dossiers mPowa, RAMED, SnapStar Talent, Daily Trust et ceux de six universités égyptiennes comportent des échantillons ou corpus décrits dans les fiches AFRINTEL. Leurs risques portent surtout sur l'usurpation d'identité, la fraude, le phishing ciblé et la confidentialité.
 - **Des revendications à vérifier sans les amplifier.** Les annonces concernant la SARB, le ministère algérien de l'Intérieur ou Yalidine ne permettent pas, à ce stade, d'affirmer que leurs systèmes ont été compromis.
 
+**Cas multi-pays/global ajouté : PrivateMedia.tv.** La publication du 26 août 2026 annonce un service international de streaming sportif, revendique 407 000 adresses e-mail uniques et montre des échantillons `user_info` et de paiement. Les captures comportent au moins une ligne de paiement marquée `CG` (République du Congo), au moins une marquée `CF` (République centrafricaine) et au moins deux lignes `user_info` associées à l'Afrique du Sud, Gauteng, Johannesburg et Pretoria. Les catégories visibles comprennent des identifiants de compte, coordonnées, formules d'abonnement, références de transaction, montants/devises, métadonnées, localisations et horodatages. Les valeurs brutes, les totaux nationaux et les 407 000 adresses annoncées ne sont pas validés. Cette fiche est comptée une seule fois dans le total global et n'est pas attribuée à une organisation africaine.
+
 **Décision recommandée aux RSSI et DSI :** prioriser la protection des données et des identités, vérifier les accès distants et les espaces cloud, tester la restauration des systèmes critiques et établir des scénarios SOC de détection comportementale. Le suivi des revendications doit alimenter une qualification documentée, non des conclusions précipitées.
 
 ## 2. Ce que les chiffres montrent
@@ -33,10 +35,10 @@ Trois situations ressortent pour les directions :
 
 | Catégorie | Signalements dans la synthèse | Part | Lecture opérationnelle |
 |---|---:|---:|---|
-| Ransomware / extorsion | **18** | **54,5 %** | Vérifier l'existence d'un chiffrement, d'une exfiltration et d'une interruption de service, sans les présumer. |
-| Fuite de données | **9** | **32,1 %** | Rechercher la nature réelle des informations, leur origine et leur réutilisation possible. |
-| Vente d'accès | **1** | **3,6 %** | Contrôler les accès distants et comptes à privilèges associés à l'organisation citée. |
-| **Total** | **28** | **100 %** | **Total du corpus canonique documenté par les fiches.** |
+| Ransomware / extorsion | **18** | **62,1 %** | Vérifier l'existence d'un chiffrement, d'une exfiltration et d'une interruption de service, sans les présumer. |
+| Fuite de données | **10** | **34,5 %** | Rechercher la nature réelle des informations, leur origine et leur réutilisation possible. |
+| Vente d'accès | **1** | **3,4 %** | Contrôler les accès distants et comptes à privilèges associés à l'organisation citée. |
+| **Total** | **29** | **100 %** | **Total du corpus canonique documenté par les fiches.** |
 
 ![Types de signalements](./assets/types_august_2026_FR.png)
 
@@ -55,7 +57,8 @@ Trois situations ressortent pour les directions :
 | Maurice | 1 | 3,6 % |
 | Cameroun | 1 | 3,6 % |
 | Gabon | 1 | 3,6 % |
-| **Total** | **28** | **100 %** |
+| Multi-country / global — données africaines observées | 1 | 3,4 % |
+| **Total** | **29** | **100 %** |
 
 ![Pays représentés](./assets/countries_august_2026_FR.png)
 
@@ -63,33 +66,33 @@ Les fiches détaillées et le corpus statistique couvrent les mêmes **neuf pays
 
 ### 2.3 Comparaison avec juillet
 
-| Type | Juillet 2026, synthèse publiée | Août 2026, synthèse fournie | Variation |
+| Type | Juillet 2026, fiches validées | Août 2026, fiches validées | Variation |
 |---|---:|---:|---:|
 | Ransomware | 18 | 18 | 0 |
-| Fuites de données | 21 | 9 | -12 |
-| Ventes d'accès | 6 | 1 | -5 |
+| Fuites de données | 12 | 10 | -2 |
+| Ventes d'accès | 3 | 1 | -2 |
 | Défacement | 2 | 0 | -2 |
-| **Ensemble** | **47** | **28** | **-19 (-40,4 %)** |
+| **Ensemble** | **35** | **29** | **-6 (-17,1 %)** |
 
 ![Comparaison juillet-août](./assets/comparison_jul_aug_2026_FR.png)
 
-La baisse apparente de 40,4 % concerne **les corpus documentés**, pas les cyberattaques réelles sur le continent. Elle doit être interprétée comme un changement de couverture documentaire et non comme une mesure de l'incidence réelle.
+La baisse de 17,1 % concerne **les corpus documentés**, pas les cyberattaques réelles sur le continent. Elle doit être interprétée comme un changement de couverture documentaire et non comme une mesure de l'incidence réelle.
 
 ### 2.4 Statut des preuves
 
 | Statut présent dans la synthèse | Nombre | Signification |
 |---|---:|---|
-| `Claim - Data Sample Published` | 10 | Un échantillon est signalé, mais sa provenance technique reste à qualifier. |
+| `Claim - Data Sample Published` | 11 | Un échantillon est signalé, mais sa provenance technique reste à qualifier. |
 | `Claim - Unverified` | 12 | Revendication sans corroboration indépendante suffisante. |
 | `Data Fully Published` | 3 | Publication présentée comme complète, sans preuve automatique d'exhaustivité. |
 | `Victim Confirmed` | 3 | Incident reconnu par une organisation, pas nécessairement l'attribution du groupe. |
-| **Total** | **28** | **États documentaires, non nombre de compromissions confirmées.** |
+| **Total** | **29** | **États documentaires, non nombre de compromissions confirmées.** |
 
 ![État des preuves](./assets/evidence_august_2026_FR.png)
 
 Pour respecter la taxonomie AFRINTEL, le libellé `Victim Confirmed` doit être normalisé en `Incident Confirmed by Victim` lors d'une harmonisation des fichiers de référence. Le présent rapport conserve néanmoins le libellé d'origine pour permettre la comparaison avec le JSON fourni.
 
-Dans les **28 fiches canoniques**, on retrouve 12 revendications non vérifiées, 10 dossiers avec échantillons, 3 publications classées complètes et 3 confirmations de victimes. Yalidine est inclus dans les échantillons publiés, avec une confiance faible et une attribution non établie.
+Dans les **29 fiches canoniques**, on retrouve 12 revendications non vérifiées, 11 dossiers avec échantillons, 3 publications classées complètes et 3 confirmations de victimes. Yalidine est inclus dans les échantillons publiés, avec une confiance faible et une attribution non établie. PrivateMedia.tv est un échantillon multi-pays/global ; les marqueurs africains visibles concernent le Congo, la République centrafricaine et l'Afrique du Sud.
 
 ## 3. Incidents à retenir pour les comités de sécurité
 
@@ -137,13 +140,13 @@ Dans les **28 fiches canoniques**, on retrouve 12 revendications non vérifiées
 
 **Vente d'accès au ministère du Commerce.** Un compte de forum propose pour 500 USD un accès VPN présenté comme appartenant au ministère. Aucun compte fonctionnel, niveau de privilège ni accès réel n'est démontré. La vérification appropriée consiste à contrôler les sessions VPN inhabituelles, les connexions depuis de nouveaux équipements et les usages de comptes sensibles.
 
-**Yalidine.** Une publication attribuée à TelephoneHooliganism annonce 563 000 enregistrements. AFRINTEL a relevé des incohérences majeures dans les **90 lignes CSV** étudiées : pays étrangers majoritaires, identifiants répétés et relations entre fichiers non concordantes. Le dossier est classé `Claim - Data Sample Published` avec une confiance faible. Son inclusion dans les 28 signalements ne constitue pas une confirmation de fuite chez Yalidine.
+**Yalidine.** Une publication attribuée à TelephoneHooliganism annonce 563 000 enregistrements. AFRINTEL a relevé des incohérences majeures dans les **90 lignes CSV** étudiées : pays étrangers majoritaires, identifiants répétés et relations entre fichiers non concordantes. Le dossier est classé `Claim - Data Sample Published` avec une confiance faible. Son inclusion dans les 29 signalements ne constitue pas une confirmation de fuite chez Yalidine.
 
 ## 4. Tendances par secteur et acteurs observés
 
 ### 4.1 Répartition sectorielle
 
-Les catégories normalisées du corpus indiquent **6 dossiers dans les administrations**, **5 dans la finance et la banque**, **3 dans l'emploi et le recrutement** et **2 dans la restauration**. Les 12 autres dossiers se répartissent entre des secteurs représentés une fois chacun.
+Les catégories normalisées du corpus indiquent **6 dossiers dans les administrations**, **5 dans la finance et la banque**, **3 dans l'emploi et le recrutement** et **2 dans la restauration**. Les 13 autres dossiers se répartissent entre des secteurs représentés une fois chacun.
 
 ![Secteurs normalisés](./assets/sectors_august_2026_FR.png)
 
@@ -217,12 +220,12 @@ Les seuils doivent être basés sur l'activité habituelle des utilisateurs et d
 - **Unité d'analyse :** un dossier de publication ou événement documenté. Un groupe de six universités dans une publication commune constitue un seul dossier canonique.
 - **Datation :** l'affectation à août suit la publication initiale ou un événement daté documenté, et non la date supposée de l'intrusion.
 - **Niveau de preuve :** revendication, échantillon examiné, publication étendue, confirmation par l'organisation ou investigation en cours.
-- **Données de référence :** les tableaux et graphiques doivent désormais utiliser les 28 fiches du couple FR/EN validé.
+- **Données de référence :** les tableaux et graphiques doivent désormais utiliser les 29 fiches du couple FR/EN validé.
 - **Statuts :** le corpus documente 10 échantillons publiés, 12 revendications non vérifiées, 3 publications complètes et 3 confirmations de victimes.
-- **Comparaison juillet :** les données de juillet sont reprises comme total de référence publié (47), mais un audit des fiches sources demeure nécessaire pour confirmer une série homogène.
+- **Comparaison juillet :** le rapport utilise les 35 fiches validées de juillet et les 29 fiches validées d'août ; la baisse du corpus documenté est de 6 fiches (-17,1 %).
 - **Périmètre documentaire :** les valeurs d'échantillon citées sont celles des analyses figurant dans les fiches. Les documents clandestins originaux, journaux d'entreprise et données personnelles brutes n'ont pas été réexaminés dans le cadre de cette rédaction.
 
-Le corpus canonique d'août est désormais fixé à **28 fiches**. Les tableaux, graphiques et comparaisons doivent dériver exclusivement du couple FR/EN validé, sans réintroduire les cinq publications antérieures classées dans leurs mois respectifs.
+Le corpus canonique d'août est désormais fixé à **29 fiches**. Les tableaux, graphiques et comparaisons dérivent des couples FR/EN validés : 35 fiches en juillet et 29 en août. PrivateMedia.tv compte une fois comme cas **Multi-country / global** ; les pays africains observés dans l'échantillon ne constituent pas trois victimes supplémentaires.
 
 ## 9. Conclusion
 

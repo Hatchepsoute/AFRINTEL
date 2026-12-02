@@ -48,9 +48,9 @@ Deux dossiers comportent une **confirmation d'accès non autorisé** : la platef
 
 | Indicateur | Août 2026 | Septembre 2026 | Évolution observée |
 |---|---:|---:|---:|
-| **Total des dossiers** | **33** | **33** | **0 (stable)** |
+| **Total des dossiers** | **29** | **33** | **+4 (+13,8 %)** |
 | Ransomware | 18 | 20 | +2 (+11,1 %) |
-| Data Leak - Fuite de données | 14 | 11 | −3 (−21,4 %) |
+| Data Leak - Fuite de données | 10 | 11 | +1 (+10,0 %) |
 | Access Sale - Vente d'accès | 1 | 0 | −1 (−100,0 %) |
 | DDoS | 0 | 0 | 0 (stable) |
 | Defacement | 0 | 0 | 0 (stable) |
@@ -59,11 +59,11 @@ Deux dossiers comportent une **confirmation d'accès non autorisé** : la platef
 | Malware | 0 | 0 | 0 (stable) |
 | Operational Fraud | 0 | 0 | 0 (stable) |
 
-**Lecture CTI :** le volume global est **stable (33 dossiers)**. Les signalements ransomware passent de 18 à 20 ; les fuites de données passent de 14 à 11. Cette variation de composition décrit la collecte AFRINTEL, pas nécessairement l’évolution des compromissions réelles.
+**Lecture CTI :** le corpus documenté passe de **29 à 33 dossiers**. Les signalements ransomware passent de 18 à 20 ; les fuites de données passent de 10 à 11, tandis que la vente d'accès passe de 1 à 0. Cette variation décrit la collecte AFRINTEL, pas nécessairement l'évolution des compromissions réelles.
 
 ![Comparaison août septembre](./assets/comparison_aug_sep_2026_FR.png)
 
-*Base août vérifiée : 33 fiches (18 ransomware, 14 fuites de données, 1 vente d’accès), selon le [rapport AFRINTEL d’août 2026](../08-august/README_FR.md). La comparaison porte sur les **dossiers intégrés aux corpus mensuels**, pas sur le nombre exact d'intrusions qui se sont produites pendant chaque mois. La progression peut être influencée par la collecte et la découverte tardive.*
+*Base août vérifiée : 29 fiches (18 ransomware, 10 fuites de données, 1 vente d’accès), selon le [rapport AFRINTEL d’août 2026](../08-august/README_FR.md). La comparaison porte sur les **dossiers intégrés aux corpus mensuels**, pas sur le nombre exact d'intrusions qui se sont produites pendant chaque mois. La progression peut être influencée par la collecte et la découverte tardive.*
 
 ### 1.2 Tableau de bord décisionnel - où intervenir d'abord ?
 

@@ -181,7 +181,7 @@
 - **Impact level:** Level 3
 - **Incident type:** Access Sale
 - **Description:** A forum publication presents a Burkina Faso government COVID-19 data-management dashboard covering PCR and TDR results, vaccination records and historical reporting.
-- **Analysis:** The screenshots show dashboard metrics, vaccination summaries and a historical-results interface, including a claimed total of approximately 3.795 million records. The publication also advertises access for sale, but the domain, provenance, completeness and authenticity of the records are not independently verified. AFRINTEL does not reproduce personal records or contact details. This claim is kept separate from the public-health portal entry because a technical link between the systems is not demonstrated.
+- **Analysis:** The reviewed material indicates dashboard metrics, vaccination summaries and a historical-results interface, including a claimed total of approximately 3.795 million records. The publication also advertises access for sale, but the domain, provenance, completeness and authenticity of the records are not independently verified. AFRINTEL does not reproduce personal records or contact details. This claim is kept separate from the public-health portal entry because a technical link between the systems is not demonstrated.
 
 ----------------------------
 
@@ -237,7 +237,7 @@
 - **Confidence level:** Medium
 - **Impact level:** Level 3
 - **Incident type:** Data Leak
-- **Analysis:** AFRINTEL reviewed eight screenshots from the RansomHub evidence set. The visible material includes an Uganda National Examinations Board certificate, South African pathology laboratory results and personal-credential disclosure forms containing candidate and company information. The material is sensitive, but the screenshots do not establish whether these records originated from PPOTTS directly, a customer environment, a third-party system or a wider dataset obtained through the claimed intrusion. The evidence supports recording a published sample while keeping the attribution and data provenance under review. AFRINTEL does not reproduce names, identity numbers, medical results or contact details.
+- **Analysis:** AFRINTEL reviewed eight screenshots from the RansomHub evidence set. The visible material includes an Uganda National Examinations Board certificate, South African pathology laboratory results and personal-credential disclosure forms containing candidate and company information. The material is sensitive, but The available evidence does not establish whether these records originated from PPOTTS directly, a customer environment, a third-party system or a wider dataset obtained through the claimed intrusion. The evidence supports recording a published sample while keeping the attribution and data provenance under review. AFRINTEL does not reproduce names, identity numbers, medical results or contact details.
 - **Victim Description:** PPOTTS is a South African technology company operating in software, digital services, or enterprise technology solutions.
 
 ----------------------------

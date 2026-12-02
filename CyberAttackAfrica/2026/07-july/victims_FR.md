@@ -209,6 +209,35 @@ last_checked_at: 2026-07-06
 
   **Inconnu :** Le nombre réel de personnes concernées, l'exhaustivité du jeu complet, la validité des **6 000 profils** revendiqués, la date et la méthode d'accès, les systèmes touchés, l'exfiltration, l'impact opérationnel, la confirmation de la victime et la divulgation de l'ensemble complet restent inconnus. Les archives ont été examinées localement en lecture seule ; aucune donnée personnelle brute n'est publiée. L'analyse des documents visuels reste limitée par les 172 fichiers image non validés et par l'absence de modèle OCR français ou arabe disponible.
 
+#### 🇨🇩 République démocratique du Congo - Keccel / KECCEL SARLU
+- **Date de publication initiale :** 8 juillet 2026
+- **Date de l'incident :** Non établie
+- **Acteur / Groupe :** satilaleak (compte affiché dans la publication ; affiliation indépendante non établie)
+- **Secteur :** Télécommunications / passerelle de messagerie SMS et WhatsApp / fintech
+- **Site web :** [keccel.com](https://keccel.com/)
+- **Statut :** Claim - Data Sample Published
+- **Type d'incident :** Fuite de données
+- **Niveau de confiance :** Moyen
+- **Niveau d'impact :** Niveau 4 (potentiel)
+- **Type de source :** Capture d'une publication de forum et extrait tabulaire fournis pour analyse
+- **Sources publiques :** [Site officiel de Keccel](https://keccel.com/) · [Conditions de service de KECCEL SARLU](https://keccel.com/termsandconditions.html)
+
+- **Description victime :** Le site Keccel présente un fournisseur de services de messagerie et de solutions fintech basé à Kinshasa, en RDC. Ses conditions de service désignent l'entité KECCEL SARLU ; la publication du forum nomme la cible « Keccel Technologies S.A.R.L. ». Le lien juridique exact entre ces deux formulations n'est pas établi indépendamment.
+
+- **Analyse :**
+
+  **Observé :** Une capture datée du 8 juillet 2026 à 11 h 40 affiche une publication du compte satilaleak intitulée « Kecell.com Billing Database – 3.4M Subscribers – Full Gateway – SMS/WhatsApp/API ». Le texte revendique l'accès à l'infrastructure de facturation et de messagerie de Keccel, 29 clients d'entreprise, une activité couvrant des opérateurs en RDC et au Congo-Brazzaville, et des dizaines de millions d'événements SMS. L'extrait tabulaire fourni présente une structure cohérente de données d'entreprise : identifiants techniques, libellés de sociétés, références de service/facturation, horodatages, montants et devises. Les autres éléments transmis affichent des agrégats par opérateur et les champs `phone_number`, `operator`, `sender_brand` et `message_count`, avec des numéros au format congolais. Le classement des principales marques expéditrices couvre les services de jeux/paris, la technologie, la finance et les services collectifs ; une catégorie est laissée non classée et l'auteur affirme qu'il existe plus de 500 autres marques. Cela expose des données de contact, des métadonnées de communication et des informations commerciales/de facturation. Le contenu des messages n'est pas visible dans les éléments examinés.
+
+  **Contrôle des chiffres revendiqués :** La publication annonce **3 424 158 numéros congolais uniques**, **3 432 138 numéros uniques dans le flux d'événements**, **plus de 35 698 321 événements SMS** et **26 428 316 SMS facturables**. Les cinq effectifs opérateur affichés totalisent **3 397 319**, soit **26 839 de moins** que le total annoncé de numéros congolais ; leurs parts affichées totalisent **99,2 %**. Les deux mesures de numéros uniques diffèrent de **7 980**. Les volumes de messages attribués aux cinq opérateurs totalisent **23 706 978** : ils sont inférieurs d'au moins **11 991 343** au seuil d'événements annoncé et de **2 721 338** au total de SMS facturables. Le volume d'événements annoncé dépasse d'au moins **9 270 005** le chiffre de SMS facturables. Les périmètres et définitions ne sont pas fournis ; ces écarts restent inexpliqués et ne permettent pas de conclure à une erreur de comptage. Les dix volumes de marques expéditrices affichés totalisent **17 609 679 messages**, mais cette somme ne mesure pas des personnes uniques : des destinataires peuvent être communs à plusieurs marques et « Altech » apparaît aussi sous une variante de casse. Les nombres et parts restent des revendications de l'auteur, non validées par AFRINTEL.
+
+  **Limites de l'examen :** L'analyse porte sur le contenu accessible transmis et sur l'extrait tabulaire transmis, pas sur une archive de base de données. Les trois liens d'hébergement mentionnés ont été signalés comme inaccessibles lors de la vérification du 2 décembre 2026 ; AFRINTEL n'a donc pas obtenu ni examiné le fichier `.7z`, vérifié son empreinte, son schéma complet, son nombre d'enregistrements ou sa couverture. L'expression « base complète » est une revendication de l'auteur, pas un fait vérifié. Les nombres de clients, d'abonnés et de messages ne peuvent pas être extrapolés à partir de l'extrait partiel.
+
+  **Hypothèse :** Le nom de l'entreprise, le domaine, la description de son activité et la structure des champs sont cohérents avec une plateforme de messagerie d'entreprise. Cela soutient l'attribution de l'extrait visible à des données associées à Keccel, sans démontrer la méthode d'accès, une intrusion dans les systèmes de production ni l'exhaustivité des données revendiquées.
+
+  **Inconnu :** La date et le vecteur d'accès, les systèmes touchés, la réalité et l'étendue d'une exfiltration, les données d'abonnés réellement présentes dans l'archive, le nombre de personnes distinctes, l'exposition de clients au Congo-Brazzaville, l'accès au contenu des messages, l'impact opérationnel et toute confirmation de Keccel ne sont pas établis. Aucune coordonnée, identité, valeur de facturation ou autre donnée personnelle brute n'est reproduite dans cette fiche.
+
+  **Évaluation :** Les éléments visibles étayent la publication d'un échantillon structuré associé à Keccel et justifient le statut `Claim - Data Sample Published`. Ils ne permettent pas de qualifier l'ensemble de la base comme intégralement divulgué ou d'affirmer que les volumes revendiqués sont exacts. Le risque potentiel porte notamment sur le ciblage par SMS, l'usurpation de marques expéditrices, la fraude envers les entreprises clientes et l'exploitation de métadonnées de communication.
+
 ### 10 juillet 2026
 
 #### 🇲🇦 Maroc - Eurodefi

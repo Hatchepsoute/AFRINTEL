@@ -124,7 +124,7 @@
 - **Impact level:** Level 3
 - **Incident type:** Data Leak
 - **Description:** The Observatoire national de l’emploi et de la formation (ONEF) is a Burkinabè public institution focused on employment and vocational-training information.
-- **Analysis:** A forum publication presents a database associated with onef.gov.bf as a free SQL release and shows the structure of an application table named `actualite`, containing fields related to news and publication metadata. The screenshot does not establish the database's authenticity, completeness or initial access method. AFRINTEL records the publication as a claim with a data sample and does not reproduce database values.
+- **Analysis:** A forum publication presents a database associated with onef.gov.bf as a free SQL release and shows the structure of an application table named `actualite`, containing fields related to news and publication metadata. The available evidence does not establish the database's authenticity, completeness or initial access method. AFRINTEL records the publication as a claim with a data sample and does not reproduce database values.
 
 ### 29 April 2024
 #### 🇲🇦 Morocco - SM EMBALLAGE

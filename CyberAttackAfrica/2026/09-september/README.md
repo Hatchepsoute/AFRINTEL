@@ -48,9 +48,9 @@ Two cases include a **confirmation of unauthorised access**: South Africa's **Re
 
 | Indicator | August 2026 | September 2026 | Observed change |
 |---|---:|---:|---:|
-| **Total cases** | **33** | **33** | **0 (stable)** |
+| **Total cases** | **29** | **33** | **+4 (+13.8%)** |
 | Ransomware | 18 | 20 | +2 (+11.1%) |
-| Data Leak | 14 | 11 | −3 (−21.4%) |
+| Data Leak | 10 | 11 | +1 (+10.0%) |
 | Access Sale | 1 | 0 | −1 (−100.0%) |
 | DDoS | 0 | 0 | 0 (stable) |
 | Defacement | 0 | 0 | 0 (stable) |
@@ -59,11 +59,11 @@ Two cases include a **confirmation of unauthorised access**: South Africa's **Re
 | Malware | 0 | 0 | 0 (stable) |
 | Operational Fraud | 0 | 0 | 0 (stable) |
 
-**CTI reading:** the overall volume is **stable (33 cases)**. Ransomware records rise from 18 to 20, while data leaks fall from 14 to 11. This shift reflects the AFRINTEL collection, not necessarily a change in real-world compromises.
+**CTI reading:** the documented corpus rises from **29 to 33 cases**. Ransomware records rise from 18 to 20, while data leaks rise from 10 to 11 and access-sale cases fall from one to zero. This shift reflects the AFRINTEL collection, not necessarily a change in real-world compromises.
 
 ![August-September comparison](./assets/comparison_aug_sep_2026_EN.png)
 
-*Verified August baseline: 33 records (18 ransomware, 14 data leaks, one access sale), from the [AFRINTEL August 2026 report](../08-august/README.md). This compares **records included in monthly collections**, not the exact number of real-world intrusions occurring in each month. Collection coverage and later discoveries can influence the difference.*
+*Verified August baseline: 29 records (18 ransomware, 10 data leaks, one access sale), from the [AFRINTEL August 2026 report](../08-august/README.md). This compares **records included in monthly collections**, not the exact number of real-world intrusions occurring in each month. Collection coverage and later discoveries can influence the difference.*
 
 ### 1.2 Decision dashboard - where to act first
 

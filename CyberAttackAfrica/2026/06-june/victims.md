@@ -1059,7 +1059,7 @@ No passwords, access tokens, API keys or technical indicators of compromise were
 
   The main risks are identity theft, targeted phishing, document fraud, mapping of educational institutions and secondary compromise of institutional accounts.
 
-  The operational value for an attacker is high, as the data can help identify students, institutions, internal accounts and users linked to the government domain. No price, deadline or direct download link is visible in the provided screenshots.
+  The operational value for an attacker is high, as the data can help identify students, institutions, internal accounts and users linked to the government domain. No price, deadline or direct download link was provided.
 ---
 
 ### June 30, 2026
@@ -1082,9 +1082,9 @@ No passwords, access tokens, API keys or technical indicators of compromise were
 
   The data listed in the publication includes secondary education completion certificates for students across Libya, student national ID numbers, personal photos, passport photos, other sensitive official documents, and personal or administrative files linked to the ministry's systems.
 
-  The screenshots show a visible sample made of many document thumbnails. The observed files mainly include certificates, school documents, administrative papers, scanned images and PDF files. Several documents appear to contain identity photos, official stamps and school-related information. Visible personal data is not reproduced here.
+  The reviewed material indicates a visible sample made of many document thumbnails. The observed files mainly include certificates, school documents, administrative papers, scanned images and PDF files. Several documents appear to contain identity photos, official stamps and school-related information. Visible personal data is not reproduced here.
 
-  The publication contains an explicit threat to publish the data if no contact is made. No price, no precise deadline and no direct download link are visible in the provided screenshots.
+  The publication contains an explicit threat to publish the data if no contact is made. No price, precise deadline or direct download link was provided.
 
   The operational value of the data is significant. Certificates, national ID numbers, photos, passports and administrative documents can support identity theft, document fraud, targeted phishing, pressure against individuals, or the creation of exploitable profiles against students and families.
 
@@ -1097,7 +1097,7 @@ No passwords, access tokens, API keys or technical indicators of compromise were
 | Element | Observation |
 |---|---|
 | Visible storage type | File gallery, scanned images and PDFs |
-| Database type | Not determinable from the screenshot |
+| Database type | Not determinable from the available evidence |
 | Visible technologies | No server or application technology identifiable |
 | Visible structure | Numbered document series, image thumbnails and PDF files |
 | Sensitive data | Yes, identity documents, certificates, photos, national ID numbers according to the publication |
@@ -1113,7 +1113,7 @@ No passwords, access tokens, API keys or technical indicators of compromise were
 
   A new forum publication signed **EveN47** refers back to the Ministry of Education of Libya database and claims that **800 GB** of sensitive personal data relating to Libyan citizens is held in the attached copy, notably secondary-education completion data, student national ID numbers, student photographs and passport images. The same publication claims that the actor obtained approximately **300 GB** of similar data covering education ministries across Libya.
 
-  These volumes, the multi-ministry scope and the attribution to moe.gov.ly remain unverified claims. The supplied capture alone did not contain an exploitable new sample; a local file presented as originating from this publication was subsequently analysed in read-only mode. Detailed results are documented in the [September follow-up note](../09-september/victims.md). The alias **EveN47** differs from **EvaN47** in the 30 June publication and the relationship remains unresolved. The 800 GB figure is retained as a new claim dated 10 September and does not replace the previously claimed 287 GB. This publication is treated as a follow-up to the same claim, not as a separate incident.
+  These volumes, the multi-ministry scope and the attribution to moe.gov.ly remain unverified claims. No exploitable new sample was available with the publication; a local file presented as originating from it was subsequently analysed in read-only mode. Detailed results are documented in the [September follow-up note](../09-september/victims.md). The alias **EveN47** differs from **EvaN47** in the 30 June publication and the relationship remains unresolved. The 800 GB figure is retained as a new claim dated 10 September and does not replace the previously claimed 287 GB. This publication is treated as a follow-up to the same claim, not as a separate incident.
 
 - **Sources / Evidence:** Breached forum publication attributed to EveN47 (10 September 2026) and supplied capture; download link not opened.
 

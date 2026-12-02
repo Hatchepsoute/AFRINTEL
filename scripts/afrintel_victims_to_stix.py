@@ -240,7 +240,7 @@ def extract_impact_level(block: str, fields: Dict[str, str]) -> str:
 
 
 def parse_date_to_iso(date_text: str) -> str:
-    text = re.sub(r"\s+", " ", date_text.strip().replace(",", " "))
+    text = re.sub(r"\s+", " ", date_text.strip().replace(",", " ").replace("–", "-").replace("—", "-"))
     text = re.sub(r"\s+", " ", text)
     # Historical cards may carry an editorial integration suffix. The
     # incident date remains the date used for STIX first_seen.
@@ -396,6 +396,21 @@ def classify_incident(fields: Dict[str, str], status: str, default_incident_type
 def normalize_status(status: str, incident_type: str) -> Tuple[str, List[str]]:
     text = status.lower()
     labels = ["afrintel", "africa", "claim-unverified", incident_type]
+    explicit_statuses = {
+        "corroborated": ("Corroborated", "corroborated"),
+        "attempted - blocked": ("Attempted - Blocked", "attempted-blocked"),
+        "attempted - outcome unknown": ("Attempted - Outcome Unknown", "attempted-outcome-unknown"),
+        "victim notified - scope under assessment": ("Victim Notified - Scope Under Assessment", "victim-notified"),
+        "victim confirmed": ("Victim Confirmed", "incident-confirmed"),
+        "government confirmed": ("Government Confirmed", "government-confirmed"),
+        "authority confirmed": ("Authority Confirmed", "authority-confirmed"),
+        "under investigation - alleged": ("Under Investigation - Alleged", "under-investigation"),
+    }
+    if text.strip() in explicit_statuses:
+        value, label = explicit_statuses[text.strip()]
+        labels.remove("claim-unverified")
+        labels.append(label)
+        return value, labels
     if "under investigation" in text:
         labels.remove("claim-unverified")
         labels.append("under-investigation")

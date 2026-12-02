@@ -92,16 +92,16 @@ pie showData
 
 | Country / scope | Records | Share of 65 |
 |---|---:|---:|
-| Egypt | **19** | **29.7%** |
-| Morocco | **15** | **23.4%** |
-| South Africa | **6** | **9.4%** |
-| Algeria | 4 | 6.3% |
-| Nigeria | 4 | 6.3% |
-| Tunisia | 3 | 4.7% |
-| Kenya | 3 | 4.7% |
+| Egypt | **19** | **29.2%** |
+| Morocco | **15** | **23.1%** |
+| South Africa | **6** | **9.2%** |
+| Algeria | 4 | 6.2% |
+| Nigeria | 4 | 6.2% |
+| Tunisia | 3 | 4.6% |
+| Kenya | 3 | 4.6% |
 | Ghana | 2 | 3.1% |
-| Benin, Botswana, Ethiopia, Uganda, Seychelles, Sudan, Zambia | 7 | 10.9% |
-| **Cross-border (Angola / South Africa / Nigeria)** | **1** | **1.6%** |
+| Benin, Botswana, Ethiopia, Uganda, Seychelles, Sudan, Zambia | 7 | 10.8% |
+| **Cross-border (Angola / South Africa / Nigeria)** | **1** | **1.5%** |
 | Rwanda | **1** | **1.5%** |
 | **TOTAL** | **65** | **100.0%** |
 
@@ -131,13 +131,13 @@ Egypt leads in **documented publications**, but **eight of its 19 records** are 
 |---|---:|---:|
 | `Claim - Unverified` | **46** | **70.8%** |
 | `Claim - Data Sample Published` | **16** | **24.6%** |
-| `Data Fully Published` | **1** | **1.6%** |
+| `Data Fully Published` | **1** | **1.5%** |
 | `Victim Confirmed` | **2** | **3.1%** |
 | **TOTAL** | **65** | **100.0%** |
 
 ![Evidence qualification](assets/preuves_EN.png)
 
-The **15 sample-published records** do not mean complete archives were examined. The separate **Data Fully Published** status for **Provident Insurance Ghana** refers to the complete corpus reportedly accessible after the actor's deadline; it does not prove that all data exfiltrated from the victim was disclosed. These are documentary status categories rather than automatic authenticity scores. The official statement of **Ahmed Al-Kadi Private Hospital** confirms unauthorised access and partial encryption, but makes no established public claim of data exfiltration.
+The **16 sample-published records** do not mean complete archives were examined. The separate **Data Fully Published** status for **Provident Insurance Ghana** refers to the complete corpus reportedly accessible after the actor's deadline; it does not prove that all data exfiltrated from the victim was disclosed. These are documentary status categories rather than automatic authenticity scores. The official statement of **Ahmed Al-Kadi Private Hospital** confirms unauthorised access and partial encryption, but makes no established public claim of data exfiltration.
 
 ## 4. Priority incidents and business implications
 
@@ -231,13 +231,13 @@ The following editorial sector mapping assigns one primary business sector to ea
 | Government / administration | **20** | **31.3%** | Protect public services, personnel and citizen data. |
 | Industry / energy / engineering | **11** | **17.2%** | Isolate ERP, messaging, production and partner access. |
 | Education / training | **8** | **12.5%** | Control student and staff databases and admin consoles. |
-| Commerce / e-commerce / data | 6 | 9.4% | Detect CRM exports and customer-location disclosure. |
+| Commerce / e-commerce / data | 6 | 9.2% | Detect CRM exports and customer-location disclosure. |
 | Healthcare / pharmacy | 5 | 7.8% | Safeguard sensitive records and continuity of care. |
 | Finance / insurance | 5 | 7.7% | Detect payment fraud and transaction-data exposure. |
-| Telecoms / digital | 4 | 6.3% | Limit service-provider privileges and admin interfaces. |
-| Transport / tourism / events | 3 | 4.7% | Protect service delivery and customer workflows. |
+| Telecoms / digital | 4 | 6.2% | Limit service-provider privileges and admin interfaces. |
+| Transport / tourism / events | 3 | 4.6% | Protect service delivery and customer workflows. |
 | Sport | 2 | 3.1% | Protect member identities, especially minors. |
-| Personal / social services | 1 | 1.6% | Safeguard beneficiary records. |
+| Personal / social services | 1 | 1.5% | Safeguard beneficiary records. |
 | **TOTAL** | **65** | **100.0%** | |
 
 ![Normalised sectors](assets/secteurs_EN.png)

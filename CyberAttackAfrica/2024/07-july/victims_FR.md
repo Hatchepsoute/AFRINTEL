@@ -110,7 +110,7 @@
 4. Ne pas tenter de récupérer, consulter ou tester les identifiants annoncés.
 5. Surveiller les défacements, contenus frauduleux et campagnes de phishing imitant les services du ministère.
 
-- **Sources / Éléments de preuve :** publication de forum visible dans la capture fournie le 25 septembre 2026 ; URL originale et contenu masqué non consultés.
+- **Sources / Éléments de preuve :** publication de forum visible dans les éléments transmis le 25 septembre 2026 ; URL originale et contenu masqué non consultés.
 
 ### 13 Juillet 2024
 #### 🇰🇪 Kenya - Kenya urban roads authority (KURA)

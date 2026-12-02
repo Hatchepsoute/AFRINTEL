@@ -2,9 +2,9 @@
 
 ```mermaid
 pie showData
-    title Types principaux (28 fiches)
+    title Types principaux (29 fiches)
     "Ransomware" : 18
-    "Data Leak" : 14
+    "Data Leak" : 10
     "Access Sale" : 1
 ```
 

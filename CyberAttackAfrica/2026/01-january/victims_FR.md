@@ -295,7 +295,7 @@ Le ministre sud-africain des Finances a confirmé une attaque ransomware détect
 - **Analyse CTI :**
   Les éléments publiés suggèrent un accès à une plateforme centralisée de gestion sportive contenant des données administratives et personnelles sensibles liées à plusieurs clubs de football algériens.
 
-  Les captures d’écran montrent également :
+  Les éléments examinés décrivent également :
   - des accès au portail administratif Foot’Up,
   - des répertoires contenant de nombreux scans de documents,
   - ainsi que des fichiers potentiellement liés aux joueurs, dirigeants et structures sportives régionales.
