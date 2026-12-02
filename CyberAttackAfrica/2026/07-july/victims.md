@@ -209,6 +209,35 @@ last_checked_at: 2026-07-06
 
   **Unknown:** The actual number of affected people, completeness of the full dataset, validity of the claimed **6,000 profiles**, access date and method, affected systems, exfiltration, operational impact, victim confirmation and disclosure of the full set remain unknown. The archives were examined locally in read-only mode; no raw personal data is published. Analysis of visual documents is limited by the 172 image files that could not be validated and by the absence of a French or Arabic OCR model in the available environment.
 
+#### 🇨🇩 Democratic Republic of the Congo - Keccel / KECCEL SARLU
+- **Initial publication date:** July 8, 2026
+- **Incident date:** Not established
+- **Actor / Group:** satilaleak (account displayed in the publication; independent affiliation not established)
+- **Sector:** Telecommunications / SMS and WhatsApp messaging gateway / fintech
+- **Website:** [keccel.com](https://keccel.com/)
+- **Status:** Claim - Data Sample Published
+- **Incident type:** Data Leak
+- **Confidence level:** Medium
+- **Impact level:** Level 4 (potential)
+- **Source type:** Forum-post capture and tabular excerpt supplied for analysis
+- **Public sources:** [Keccel official website](https://keccel.com/) · [KECCEL SARLU service terms](https://keccel.com/termsandconditions.html)
+
+- **Victim Description:** The Keccel website presents a messaging-services and fintech solutions provider based in Kinshasa, DRC. Its service terms name the entity KECCEL SARLU; the forum post names the target “Keccel Technologies S.A.R.L.” The exact legal relationship between those names has not been independently established.
+
+- **Analysis:**
+
+  **Observed:** A capture dated July 8, 2026 at 11:40 AM shows a post by the satilaleak account titled “Kecell.com Billing Database – 3.4M Subscribers – Full Gateway – SMS/WhatsApp/API.” The post claims access to Keccel's billing and messaging infrastructure, 29 corporate clients, activity involving operators in the DRC and Republic of the Congo, and tens of millions of SMS events. The supplied tabular excerpt has a consistent business-data structure: technical identifiers, company labels, service/billing references, timestamps, amounts and currencies. Other material supplied shows operator aggregates and the fields `phone_number`, `operator`, `sender_brand` and `message_count`, with Congolese-format phone numbers. The leading sender-brand categories include gaming/betting, technology, finance and utilities; one category is unclassified, and the poster claims more than 500 additional brands. This material exposes contact data, communications metadata and commercial/billing information. Message content is not visible in the material examined.
+
+  **Claimed-figure checks:** The post claims **3,424,158 unique Congolese numbers**, **3,432,138 unique numbers in the event stream**, **more than 35,698,321 SMS events** and **26,428,316 billable SMS messages**. The five displayed operator counts sum to **3,397,319**, which is **26,839 below** the claimed Congolese-number total; the displayed shares sum to **99.2%**. The two unique-number measures differ by **7,980**. Message counts attributed to the five operators sum to **23,706,978**, at least **11,991,343 below** the event-count threshold and **2,721,338 below** the billable-message total. The claimed event volume is at least **9,270,005 above** the billable-message figure. Scope and definitions are not supplied; these gaps remain unexplained and do not by themselves establish a counting error. The ten displayed sender-brand counts sum to **17,609,679 messages**, but this is not a count of unique people: recipients may overlap across brands, and “Altech” also appears with different capitalisation. These counts and shares remain poster claims and have not been validated by AFRINTEL.
+
+  **Examination limits:** This analysis covers the content visible in the capture and the supplied tabular excerpt, not a database archive. The three hosting links mentioned were reported as inaccessible during the December 2, 2026 check; AFRINTEL did not obtain or examine the `.7z` file and could not verify its hash, complete schema, record count or coverage. “Full database” is the poster's claim, not a verified fact. Subscriber, client and message totals cannot be extrapolated from the partial excerpt.
+
+  **Attribution assessment:** The company name, domain, activity description and field structure are consistent with a business messaging platform. This supports attribution of the visible excerpt to data associated with Keccel, without establishing the access method, intrusion into production systems or completeness of the claimed data.
+
+  **Unknown:** The access date and vector, affected systems, whether and how much data was exfiltrated, which subscriber data is present in the archive, the number of distinct people affected, exposure of Republic of the Congo customers, access to message content, operational impact and any Keccel confirmation are not established. No raw contact details, identities, billing values or other personal data are reproduced in this record.
+
+  **Conclusion:** The visible elements support publication of a structured sample associated with Keccel and warrant the `Claim - Data Sample Published` status. They do not establish that the entire database was disclosed or that the claimed volumes are accurate. Potential risks include SMS-targeted fraud, sender-brand impersonation, fraud against business customers and misuse of communications metadata.
+
 ### July 10, 2026
 
 #### 🇲🇦 Morocco - Eurodefi

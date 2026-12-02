@@ -976,7 +976,7 @@ L'hôpital a confirmé qu'un tiers avait accédé à son environnement informati
 
 - **Analyse :**
 
-  **Observed :** La capture montre une publication intitulée « Admin Access To Tikohub.co.ke | Kenya », datée du 28 avril 2026 à 23:26 selon l'horodatage affiché. Elle présente des champs liés à un accès administratif. Aucun URL, nom d'utilisateur, mot de passe ou secret n'est reproduit et rien n'a été testé. La capture a été communiquée à AFRINTEL le 24 septembre 2026.
+  **Observed :** La publication observée présente une publication intitulée « Admin Access To Tikohub.co.ke | Kenya », datée du 28 avril 2026 à 23:26 selon l'horodatage affiché. Elle présente des champs liés à un accès administratif. Aucun URL, nom d'utilisateur, mot de passe ou secret n'est reproduit et rien n'a été testé. La capture a été communiquée à AFRINTEL le 24 septembre 2026.
 
   **Assumption :** Le domaine `tikohub.co.ke` correspond à une plateforme kényane de billetterie ; cette correspondance rend la cible plausible. La publication peut toutefois être erronée, recyclée, falsifiée ou concerner un accès limité à un composant tiers. La date du 28 avril correspond à la publication observée, pas nécessairement à la compromission initiale.
 

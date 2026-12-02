@@ -1,19 +1,19 @@
 # AFRINTEL H1 2026 cyber threat report
 
-From 1 January to 30 June 2026, AFRINTEL records **320 documented incidents or cases** in the validated monthly corpus.
+From 1 January to 30 June 2026, AFRINTEL records **321 documented incidents or cases** in the monthly corpus.
 
 ## Semester breakdown
 
 | Type | Count | Share |
 |---|---:|---:|
-| Data Leak | 140 | 43.8% |
-| Ransomware | 115 | 35.9% |
+| Data Leak | 140 | 43.6% |
+| Ransomware | 115 | 35.8% |
 | DDoS | 52 | 16.2% |
 | Access Sale | 9 | 2.8% |
-| Operational Fraud | 1 | 0.3% |
+| Operational Fraud | 2 | 0.6% |
 | System Intrusion | 2 | 0.6% |
 | Defacement | 1 | 0.3% |
-| **Total** | **320** | **100.0%** |
+| **Total** | **321** | **100.0%** |
 
 ## Monthly totals
 
@@ -28,7 +28,7 @@ From 1 January to 30 June 2026, AFRINTEL records **320 documented incidents or c
 
 ## Methodology
 
-The figures are derived from the French-first victim files, checked against the English files and reused in comparisons and STIX. Monthly assignment follows publication or first documented observation; no compromise date is inferred. April contains **64 canonical records** and one separately tracked case excluded from the canonical total.
+Monthly assignment follows publication or first documented observation; no compromise date is inferred. The 65 April records include Bank of Kigali, classified as operational fraud targeting customers, without an established intrusion into the bank's internal systems.
 
 ## Visualisations
 

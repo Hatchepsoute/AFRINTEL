@@ -1,16 +1,16 @@
 # Rapport CTI AFRINTEL - cyberincidents en Afrique (juillet 2026)
 
-Le corpus validé contient **34 fiches victimes** publiées ou observées pour la première fois par AFRINTEL en juillet 2026. Le nombre correspond exactement aux fiches `####` présentes dans `victims_FR.md` et `victims.md`.
+Le corpus validé contient **35 fiches victimes** publiées ou observées pour la première fois par AFRINTEL en juillet 2026. Le nombre correspond exactement aux fiches `####` présentes dans `victims_FR.md` et `victims.md`.
 
 ## Ventilation mensuelle validée
 
 | Type d'incident | Nombre | Part |
 |---|---:|---:|
 | Ransomware | 18 | 52,9 % |
-| Fuite de données | 11 | 32,4 % |
-| Vente d'accès | 3 | 8,8 % |
-| Défacement | 2 | 5,9 % |
-| **Total victimes** | **34** | **100,0 %** |
+| Fuite de données | 12 | 34,3 % |
+| Vente d'accès | 3 | 8,6 % |
+| Défacement | 2 | 5,7 % |
+| **Total victimes** | **35** | **100,0 %** |
 
 ## Répartition géographique
 
@@ -27,8 +27,9 @@ Le corpus validé contient **34 fiches victimes** publiées ou observées pour l
 | Algérie | 1 |
 | Ghana | 1 |
 | Botswana | 1 |
+| République démocratique du Congo | 1 |
 | Soudan du Sud | 1 |
-| **Total** | **34** |
+| **Total** | **35** |
 
 ## Acteurs les plus représentés
 
@@ -45,7 +46,11 @@ Les autres libellés apparaissent une fois chacun. Un pseudonyme de publication 
 
 ## Méthodologie
 
-Les chiffres sont calculés depuis `victims_FR.md`, contrôlés contre `victims.md`, puis réutilisés dans les rapports, comparaisons et bundles STIX. Un incident multi-pays compte une fois au total global ; les ventilations géographiques peuvent donc suivre une convention distincte. Le corpus mesure la visibilité documentée par AFRINTEL, pas la prévalence réelle des cyberattaques.
+Les chiffres sont calculés depuis `victims_FR.md`, contrôlés contre `victims.md`, puis réutilisés dans les rapports, comparaisons et bundles STIX. Le tableau ci-dessus attribue un pays principal par fiche et totalise 35 ; les vues géographiques utilisent la même règle. Les secteurs détaillés sont regroupés en familles pour les graphiques, avec une famille principale par fiche. Le corpus mesure la visibilité documentée par AFRINTEL, pas la prévalence réelle des cyberattaques.
+
+## Observation prioritaire : Keccel (RDC)
+
+Une publication de forum datée du 8 juillet revendique l'accès à la base de facturation et à la passerelle de messagerie SMS/WhatsApp de Keccel. L'extrait fourni montre des champs de facturation d'entreprise et des métadonnées de trafic SMS, dont des numéros de téléphone ; aucune valeur personnelle n'est reproduite. Les volumes annoncés (3,4 millions de numéros et plus de 35 698 321 événements SMS) ne sont pas vérifiés. Les effectifs par opérateur totalisent 3 397 319 numéros, soit 26 839 de moins que le total revendiqué, et 23 706 978 messages, au moins 11 991 343 de moins que le seuil d'événements annoncé. Les marques expéditrices citées couvrent notamment les jeux/paris, la technologie, la finance et les services collectifs. Les liens d'hébergement ont été signalés inaccessibles le 2 décembre ; la base complète n'a pas pu être examinée.
 
 [Fiches victimes en français](./victims_FR.md) · [Fiches victimes en anglais](./victims.md)
 

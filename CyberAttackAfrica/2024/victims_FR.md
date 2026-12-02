@@ -530,7 +530,7 @@
 - **Niveau d'impact:** Level 3
 - **Type d'incident:** Data Leak
 - **Description:** L’Observatoire national de l’emploi et de la formation (ONEF) est une institution publique burkinabè consacrée aux informations sur l’emploi et la formation professionnelle.
-- **Analyse:** Une publication sur un forum présente une base associée à onef.gov.bf comme une diffusion SQL gratuite et montre la structure d’une table applicative nommée `actualite`, avec des champs liés aux actualités et aux métadonnées de publication. La capture ne permet pas d’établir l’authenticité, l’exhaustivité ou la méthode d’accès initiale. AFRINTEL enregistre cette publication comme une revendication accompagnée d’un échantillon et ne reproduit aucune valeur de la base.
+- **Analyse:** Une publication sur un forum présente une base associée à onef.gov.bf comme une diffusion SQL gratuite et montre la structure d’une table applicative nommée `actualite`, avec des champs liés aux actualités et aux métadonnées de publication. Les éléments disponibles ne permettent pas deétablir l’authenticité, l’exhaustivité ou la méthode d’accès initiale. AFRINTEL enregistre cette publication comme une revendication accompagnée d’un échantillon et ne reproduit aucune valeur de la base.
 
 ### 29 Avril 2024
 #### 🇲🇦 Maroc - SM EMBALLAGE
@@ -898,7 +898,7 @@
 - **Niveau d'impact :** Level 3
 - **Description :** Le Ministère de l'Éducation et des Sports de l'Ouganda est présenté dans la publication comme la cible d'une offre d'accès administrateur WordPress associée à `education.go.ug`.
 - **Analyse :** La capture fournie montre une publication de forum intitulée « Uganda Ministry of Education WordPress Access (Administration Account) », attribuée au compte 303 et horodatée au 12 juillet 2024 à 06:53, avec une modification affichée à 06:54. Elle cite `https://www.education.go.ug/` et annonce un accès WordPress administrateur. La zone contenant les identifiants est masquée par le forum et n'a été ni consultée, ni reproduite, ni testée. Le titre et le domaine rendent un lien avec le ministère plausible, mais ne confirment ni la validité, ni les privilèges, ni l'origine de l'accès, ni une modification de contenu ou une exposition de données. Si l'offre était authentique, elle pourrait créer un risque de modification de contenus publics, de désinformation ou de phishing. L'URL originale et le contenu masqué n'ont pas été consultés.
-- **Source / provenance :** publication de forum visible dans la capture fournie le 25 septembre 2026.
+- **Source / provenance :** publication de forum visible dans les éléments transmis le 25 septembre 2026.
 
 ### 13 Juillet 2024
 #### 🇰🇪 Kenya - Kenya urban roads authority (KURA)
@@ -1683,7 +1683,7 @@
   Les Résidences universitaires Al Massira proposent des logements destinés aux étudiants à Kénitra. Le réseau comprend notamment les résidences Al Massira 1, Al Massira 2 et Al Massira 3, situées à proximité des établissements universitaires de la ville.
 
 - **Analyse :**
-  Une publication attribuée à bxxxx1 sur un forum cybercriminel présente des adresses électroniques associées à des personnes ayant recherché ou demandé un hébergement auprès des Résidences universitaires Al Massira. L’acteur affirme avoir obtenu les données après s’être connecté au panneau de contrôle de `ruam.ma`, ce qui suggère la compromission possible d’un compte d’administration ou d’une interface de gestion ; la capture ne contient toutefois aucune preuve technique permettant d’identifier la méthode d’accès. L’échantillon visible contient uniquement des adresses électroniques, principalement issues de services de messagerie publics, avec quelques domaines universitaires, administratifs ou professionnels. Aucun mot de passe, numéro d’identité, numéro de téléphone, document étudiant ou renseignement financier n’est visible. La publication indique une extraction en octobre 2024 et comporte un lien vers un fichier texte ainsi qu’un mot de passe d’archive ou d’accès, qu’AFRINTEL ne reproduit pas. Aucun nombre total d’adresses, volume de fichier, prix ou délai n’est indiqué, et la capture ne permet pas d’établir si la liste visible est complète. Les adresses peuvent alimenter des campagnes de phishing imitant les services de logement étudiant, de fausses notifications d’admission ou de paiement et des listes de cibles pour le password spraying. Aucun mot de passe n’étant visible, une prise de contrôle directe de compte ne peut pas être déduite de l’échantillon.
+  Une publication attribuée à bxxxx1 sur un forum cybercriminel présente des adresses électroniques associées à des personnes ayant recherché ou demandé un hébergement auprès des Résidences universitaires Al Massira. L’acteur affirme avoir obtenu les données après s’être connecté au panneau de contrôle de `ruam.ma`, ce qui suggère la compromission possible d’un compte d’administration ou d’une interface de gestion ; la capture ne contient toutefois aucune preuve technique permettant d’identifier la méthode d’accès. L’échantillon visible contient uniquement des adresses électroniques, principalement issues de services de messagerie publics, avec quelques domaines universitaires, administratifs ou professionnels. Aucun mot de passe, numéro d’identité, numéro de téléphone, document étudiant ou renseignement financier n’est visible. La publication indique une extraction en octobre 2024 et comporte un lien vers un fichier texte ainsi qu’un mot de passe d’archive ou d’accès, qu’AFRINTEL ne reproduit pas. Aucun nombre total d’adresses, volume de fichier, prix ou délai n’est indiqué, et Les éléments disponibles ne permettent pas deétablir si la liste visible est complète. Les adresses peuvent alimenter des campagnes de phishing imitant les services de logement étudiant, de fausses notifications d’admission ou de paiement et des listes de cibles pour le password spraying. Aucun mot de passe n’étant visible, une prise de contrôle directe de compte ne peut pas être déduite de l’échantillon.
 
 ----------------------------
 
@@ -1881,7 +1881,7 @@
 - **Niveau d'impact:** Level 3
 - **Type d'incident:** Access Sale
 - **Description:** Une publication présente un tableau de bord gouvernemental burkinabè de gestion des données COVID-19 couvrant les résultats PCR/TDR, les vaccinations et les historiques.
-- **Analyse:** Les captures montrent des indicateurs, des synthèses de vaccination et une interface historique, avec un total revendiqué d’environ 3,795 millions d’enregistrements. Le domaine, la provenance, l’exhaustivité et l’authenticité ne sont pas vérifiés indépendamment. AFRINTEL ne reproduit aucun enregistrement personnel. Cette revendication reste séparée du portail de santé publique.
+- **Analyse:** Les éléments examinés décrivent des indicateurs, des synthèses de vaccination et une interface historique, avec un total revendiqué d’environ 3,795 millions d’enregistrements. Le domaine, la provenance, l’exhaustivité et l’authenticité ne sont pas vérifiés indépendamment. AFRINTEL ne reproduit aucun enregistrement personnel. Cette revendication reste séparée du portail de santé publique.
 
 ----------------------------
 
@@ -1937,7 +1937,7 @@
 - **Niveau de confiance:** Medium
 - **Niveau d'impact:** Level 3
 - **Type d'incident:** Data Leak
-- **Analyse:** AFRINTEL a examiné huit captures d’écran issues de l’ensemble de preuves de RansomHub. Les éléments visibles comprennent un certificat du Uganda National Examinations Board, des résultats de laboratoire de pathologie sud-africains et des formulaires de divulgation de données d’identification contenant des informations sur des candidats et des entreprises. Le caractère sensible des documents est établi, mais les captures ne permettent pas de déterminer s’ils proviennent directement de PPOTTS, d’un environnement client, d’un système tiers ou d’un jeu de données plus large. Les éléments justifient l’enregistrement d’un échantillon publié, tout en maintenant l’attribution et la provenance des données sous analyse. AFRINTEL ne reproduit aucun nom, numéro d’identité, résultat médical ni coordonnée.
+- **Analyse:** AFRINTEL a examiné huit captures d’écran issues de l’ensemble de preuves de RansomHub. Les éléments visibles comprennent un certificat du Uganda National Examinations Board, des résultats de laboratoire de pathologie sud-africains et des formulaires de divulgation de données d’identification contenant des informations sur des candidats et des entreprises. Le caractère sensible des documents est établi, mais Les éléments disponibles ne permettent pas de déterminer s’ils proviennent directement de PPOTTS, d’un environnement client, d’un système tiers ou d’un jeu de données plus large. Les éléments justifient l’enregistrement d’un échantillon publié, tout en maintenant l’attribution et la provenance des données sous analyse. AFRINTEL ne reproduit aucun nom, numéro d’identité, résultat médical ni coordonnée.
 - **Description victime:** PPOTTS est une entreprise technologique sud-africaine opérant dans les logiciels, services numériques ou solutions technologiques d'entreprise.
 
 ----------------------------
@@ -1952,7 +1952,7 @@
 - **Niveau de confiance:** Medium
 - **Niveau d'impact:** Level 4
 - **Type d'incident:** Data Leak
-- **Analyse:** AFRINTEL a examiné douze captures d’écran issues de l’ensemble de preuves de RansomHub. Le matériel comprend des clauses financières, des éléments de comptes bancaires et de transactions, des documents liés à des passeports, des dossiers de comptes clients et des documents internes de DAL Group. Les éléments visibles suggèrent une exposition touchant les opérations financières, les documents d’identité et l’administration de l’entreprise, plutôt qu’un fichier isolé. Les impacts possibles comprennent la fraude financière, l’usurpation d’identité, le phishing ciblé, l’imitation de fournisseurs ou de clients et l’espionnage commercial visant un grand conglomérat soudanais. Les captures ne permettent pas de confirmer le vecteur d’accès initial, l’exhaustivité du jeu de données, le nombre exact de personnes concernées ni une interruption opérationnelle. AFRINTEL ne reproduit aucune donnée personnelle, coordonnée bancaire, détail de passeport ni lien de téléchargement.
+- **Analyse:** AFRINTEL a examiné douze captures d’écran issues de l’ensemble de preuves de RansomHub. Le matériel comprend des clauses financières, des éléments de comptes bancaires et de transactions, des documents liés à des passeports, des dossiers de comptes clients et des documents internes de DAL Group. Les éléments visibles suggèrent une exposition touchant les opérations financières, les documents d’identité et l’administration de l’entreprise, plutôt qu’un fichier isolé. Les impacts possibles comprennent la fraude financière, l’usurpation d’identité, le phishing ciblé, l’imitation de fournisseurs ou de clients et l’espionnage commercial visant un grand conglomérat soudanais. Les éléments disponibles ne permettent pas de confirmer le vecteur d’accès initial, l’exhaustivité du jeu de données, le nombre exact de personnes concernées ni une interruption opérationnelle. AFRINTEL ne reproduit aucune donnée personnelle, coordonnée bancaire, détail de passeport ni lien de téléchargement.
 - **Description victime:** DAL Group est le plus grand conglomérat privé du Soudan, opérant dans les secteurs agroalimentaire, industriel, agricole, de la distribution et des boissons.
 
 ----------------------------
@@ -2151,7 +2151,7 @@
 - **Observed :** publication attribuée à Nowon, domaine `marocdeal.com`, échantillon WordPress visible, 32 lignes visibles et exposition de champs de comptes.
 - **Assumption :** l'association avec un environnement WordPress de marocdeal.com est plausible ; une copie historique, une sauvegarde ou un export provenant d'un prestataire restent possibles.
 - **Unknown :** vecteur et date d'accès, système source exact, méthode d'extraction, volume complet, doublons, validité des hash et clés, impact opérationnel, confirmation par marocdeal.com et identité réelle de l'auteur.
-- **Périmètre et limites:** analyse limitée aux données visibles dans la capture fournie ; le fichier source original n'était pas disponible. Aucun lien n'a été suivi et aucun contenu actif n'a été exécuté.
+- **Périmètre et limites:** analyse limitée aux données accessibles dans les éléments transmis ; le fichier source original n'était pas disponible. Aucun lien n'a été suivi et aucun contenu actif n'a été exécuté.
 - **Évaluation des risques:** risque potentiel de craquage hors ligne des empreintes, réutilisation de mots de passe, prise de contrôle de comptes, phishing ciblé et exploitation de clés d'activation.
 - **Recommandations SOC/CTI:** réinitialiser les comptes potentiellement exposés, invalider les sessions et clés d'activation, rechercher la réutilisation de secrets, vérifier les journaux WordPress et d'hébergement autour du 25 décembre 2024 et contrôler les extensions et comptes administrateurs.
 - **Source / provenance:** capture fournie à AFRINTEL ; les données brutes et le lien de téléchargement affiché ne sont pas reproduits.
@@ -2210,7 +2210,7 @@
 
 #### 🇪🇬 Égypte - Misr Pharmacies
 - **Date de compromission:** Inconnue
-- **Date de publication initiale observée:** 30 décembre 2024 à 20:03 - selon la capture conservée
+- **Date de publication initiale observée:** 30 décembre 2024 à 20:03 - selon l’horodatage conservé
 - **Acteur / Groupe:** Satanic
 - **Secteur:** Healthcare / Medical
 - **Site web:** [misrpharmacies.com](https://misrpharmacies.com/)

@@ -824,7 +824,7 @@ Aucun mot de passe, jeton d’accès, clé API ou indicateur technique de compro
   MG Maroc est une association marocaine regroupant des médecins généralistes et proposant des activités de formation médicale continue, des ressources professionnelles et des services destinés aux praticiens au Maroc.
 
 - **Analyse :**
-  Un acteur malveillant opérant sous le nom **404Crew Cyber Team** revendique avoir compromis MG Maroc et affirme détenir des données couvrant la période **2025-2026**. Les échantillons publiés montrent des documents administratifs contenant des informations relatives aux déclarations sociales des employés. Les informations observées comprennent notamment des noms et prénoms, des numéros d'immatriculation des salariés, le nombre de jours travaillés, les salaires déclarés en dirhams, des numéros d'affiliation ainsi que des attestations administratives. Les captures d'écran montrent plusieurs centaines d'enregistrements, laissant supposer l'exposition de données RH et de paie. La divulgation de telles informations pourrait favoriser des campagnes de fraude, d'usurpation d'identité, de spear-phishing ciblé contre les employés ainsi que des tentatives d'ingénierie sociale exploitant des données salariales et administratives. Les éléments observés correspondent à un échantillon de documents internes présenté comme preuve de compromission.
+  Un acteur malveillant opérant sous le nom **404Crew Cyber Team** revendique avoir compromis MG Maroc et affirme détenir des données couvrant la période **2025-2026**. Les échantillons publiés montrent des documents administratifs contenant des informations relatives aux déclarations sociales des employés. Les informations observées comprennent notamment des noms et prénoms, des numéros d'immatriculation des salariés, le nombre de jours travaillés, les salaires déclarés en dirhams, des numéros d'affiliation ainsi que des attestations administratives. Les éléments examinés décrivent plusieurs centaines d'enregistrements, laissant supposer l'exposition de données RH et de paie. La divulgation de telles informations pourrait favoriser des campagnes de fraude, d'usurpation d'identité, de spear-phishing ciblé contre les employés ainsi que des tentatives d'ingénierie sociale exploitant des données salariales et administratives. Les éléments observés correspondent à un échantillon de documents internes présenté comme preuve de compromission.
 ---
 
 ### 26 juin 2026
@@ -1050,7 +1050,7 @@ Aucun mot de passe, jeton d’accès, clé API ou indicateur technique de compro
 
   Les échantillons visibles montrent des données étudiantes structurées, notamment des numéros nationaux, noms en arabe et en anglais, numéros de téléphone, établissements, numéros d'inscription académique, départements, spécialités, années académiques, semestres, genre et nationalité.
 
-  Une seconde capture présente une table de comptes utilisateurs contenant des emails officiels en @tve.gov.ly, des noms, des numéros de téléphone et un champ lié aux mots de passe. Les valeurs sensibles ne sont pas reprises ici.
+  Les éléments disponibles décrivent également une table de comptes utilisateurs contenant des emails officiels en @tve.gov.ly, des noms, des numéros de téléphone et un champ lié aux mots de passe. Les valeurs sensibles ne sont pas reprises ici.
 
   Les données observées semblent provenir d'une base applicative ou relationnelle liée à un système académique. La structure visible montre au moins deux catégories de données : une table de données étudiantes et une table de comptes utilisateurs ou administrateurs.
 
@@ -1079,7 +1079,7 @@ Aucun mot de passe, jeton d’accès, clé API ou indicateur technique de compro
 
   Les données listées dans la publication incluent des certificats de fin d'études secondaires pour des étudiants à travers la Libye, des numéros nationaux d'étudiants, des photos personnelles, des photos de passeports, d'autres documents officiels sensibles, ainsi que des fichiers personnels et administratifs liés aux systèmes du ministère.
 
-  Les captures montrent un échantillon visible sous forme de nombreuses vignettes de documents. On observe principalement des certificats, documents scolaires, documents administratifs, images scannées et fichiers PDF. Plusieurs documents semblent contenir des photos d'identité, des cachets officiels et des informations scolaires. Les données personnelles visibles ne sont pas reprises ici.
+  Les éléments examinés décrivent un échantillon visible sous forme de nombreuses vignettes de documents. On observe principalement des certificats, documents scolaires, documents administratifs, images scannées et fichiers PDF. Plusieurs documents semblent contenir des photos d'identité, des cachets officiels et des informations scolaires. Les données personnelles visibles ne sont pas reprises ici.
 
   La publication contient une menace explicite de publication des données si aucun contact n'est établi. Aucun prix, aucune deadline précise et aucun lien de téléchargement direct ne sont visibles dans les captures fournies.
 

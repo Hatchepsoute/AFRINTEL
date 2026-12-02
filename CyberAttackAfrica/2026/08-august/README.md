@@ -10,15 +10,17 @@
 
 > **Reliability note:** A criminal claim is evidence that a claim was made, not proof of intrusion. Structured samples may support an association with an organisation without proving how data was obtained. Victim acknowledgments confirm only what was actually disclosed by the organisation. No raw personal data, credentials or secrets are reproduced here.
 
-> **Data-quality note:** The validated `victims_FR.md` / `victims.md` pair contains **28 canonical records**. Yalidine is now counted as `Claim - Data Sample Published` with Low confidence; this status does not confirm a compromise or technical attribution.
+> **Data-quality note:** The validated `victims_FR.md` / `victims.md` pair contains **29 canonical records**. Yalidine is now counted as `Claim - Data Sample Published` with Low confidence; this status does not confirm a compromise or technical attribution. PrivateMedia.tv is counted once as a **Multi-country / global** case with African data observed in the sample.
 
 ## 1. Executive summary
 
-AFRINTEL's August corpus contains **28 monitored signals across 9 African countries**: **18 ransomware-related reports (64.3%)**, **9 data leaks (32.1%)** and **one access-sale claim (3.6%)**. These signals include allegations, reviewed samples and victim-acknowledged incidents. They are **not 28 proven intrusions**.
+AFRINTEL's August corpus contains **29 monitored signals**, including **28 country-specific scopes and 1 multi-country/global case with documented African impact**: **18 ransomware-related reports (62.1%)**, **10 data leaks (34.5%)** and **one access-sale claim (3.4%)**. These signals include allegations, reviewed samples and victim-acknowledged incidents. They are **not 29 proven intrusions**.
 
-**South Africa (12)** accounts for the largest number of mentions, followed by **Egypt (5)** and **Algeria (5)**. Finance and government each account for six reported cases in the normalised sector classification, followed by employment and recruitment with three. Counts reflect collection visibility, not comparative national risk rankings.
+**South Africa (12)** accounts for the largest number of country-specific records, followed by **Algeria (4)**, then **Egypt and Morocco (3 each)**. One additional record is multi-country/global. Counts reflect collection visibility, not comparative national risk rankings.
 
 Three messages matter for security management. First, **DC Partner, Furniture Bargaining Council and Cartrack acknowledged ransomware incidents**, although actor attribution remains separate from those confirmations. Second, documented datasets associated with mPowa, RAMED, Daily Trust, SnapStar Talent and six Egyptian universities create potential identity, fraud and privacy exposure. Third, claims such as those concerning the South African Reserve Bank, Algeria's Ministry of Interior and Yalidine must be investigated without being represented as confirmed breaches.
+
+**Multi-country/global case added: PrivateMedia.tv.** The August 26, 2026 publication presents an international sports-streaming service, claims 407,000 unique email addresses and shows `user_info` and payment samples. The captures show at least one payment row marked `CG` (Republic of the Congo), at least one marked `CF` (Central African Republic), and at least two `user_info` rows associated with South Africa, Gauteng, Johannesburg and Pretoria. Visible categories include account identifiers, contact details, subscription plans, transaction references, amounts/currencies, metadata, locations and timestamps. Raw values, national totals and the claimed 407,000 addresses are not validated. The case is counted once globally and is not assigned to an African organisation.
 
 **Priority actions:** protect sensitive repositories and privileged access, review cloud and remote-access exposure, complete isolated backup-restoration tests and deploy context-driven SOC detections for bulk exports, account abuse and abnormal encryption.
 
@@ -28,10 +30,10 @@ Three messages matter for security management. First, **DC Partner, Furniture Ba
 
 | Type | Published statistical count | Share | Operational meaning |
 |---|---:|---:|---|
-| Ransomware / extortion | **18** | **54.5%** | Establish whether encryption, exfiltration or service disruption actually occurred. |
-| Data leak | **9** | **32.1%** | Establish data provenance, sensitivity and any downstream abuse. |
-| Access sale | **1** | **3.6%** | Review remote access, session anomalies and privileged users. |
-| **Total** | **28** | **100%** | **Canonical documented corpus, not confirmed attacks.** |
+| Ransomware / extortion | **18** | **62.1%** | Establish whether encryption, exfiltration or service disruption actually occurred. |
+| Data leak | **10** | **34.5%** | Establish data provenance, sensitivity and any downstream abuse. |
+| Access sale | **1** | **3.4%** | Review remote access, session anomalies and privileged users. |
+| **Total** | **29** | **100%** | **Canonical documented corpus, not confirmed attacks.** |
 
 ![Incident categories](./assets/types_august_2026_EN.png)
 
@@ -48,21 +50,22 @@ Three messages matter for security management. First, **DC Partner, Furniture Ba
 | Mauritius | 1 | 3.6% |
 | Cameroon | 1 | 3.6% |
 | Gabon | 1 | 3.6% |
-| **Total** | **28** | **100%** |
+| Multi-country / global — African data observed | 1 | 3.4% |
+| **Total** | **29** | **100%** |
 
 ![Country distribution](./assets/countries_august_2026_EN.png)
 
-The detailed records and the statistical corpus cover the same **nine countries**. Libya, the two earlier Egypt records, the earlier Algeria record and the earlier Kenya record remain assigned to their original months and are not counted in August.
+The detailed records and the statistical corpus cover the same **nine country-specific scopes**, plus one multi-country/global case. Libya, the two earlier Egypt records, the earlier Algeria record and the earlier Kenya record remain assigned to their original months and are not counted in August. The African country markers in the PrivateMedia.tv sample are not counted as separate victim organisations.
 
 ### 2.3 July-August trend
 
 | Category | July, published baseline | August, supplied baseline | Change |
 |---|---:|---:|---:|
 | Ransomware | 18 | 18 | 0 |
-| Data leak | 21 | 9 | -12 |
-| Access sale | 6 | 1 | -5 |
+| Data leak | 12 | 10 | -2 |
+| Access sale | 3 | 1 | -2 |
 | Defacement | 2 | 0 | -2 |
-| **Total** | **47** | **28** | **-19 (-40.4%)** |
+| **Total** | **35** | **29** | **-6 (-17.1%)** |
 
 ![July-August comparison](./assets/comparison_jul_aug_2026_EN.png)
 
@@ -72,15 +75,15 @@ This is a change in **documented corpus coverage**, not a proven reduction in Af
 
 | Source-statistics label | Count | Interpretation |
 |---|---:|---|
-| `Claim - Data Sample Published` | 10 | Apparent sample, technical origin may remain unknown. |
+| `Claim - Data Sample Published` | 11 | Apparent sample, technical origin may remain unknown. |
 | `Claim - Unverified` | 12 | Allegation without sufficient independent support. |
 | `Data Fully Published` | 3 | Described as full release; completeness may remain uncertain. |
 | `Victim Confirmed` | 3 | Incident acknowledged, technical perpetrator not automatically proven. |
-| **Total** | **28** | **Not a count of confirmed intrusions.** |
+| **Total** | **29** | **Not a count of confirmed intrusions.** |
 
 ![Evidence status](./assets/evidence_august_2026_EN.png)
 
-The preferred AFRINTEL canonical status is `Incident Confirmed by Victim`, whereas the uploaded source uses `Victim Confirmed`. Among the 28 canonical case files, there are 12 unverified claims, 10 sample-published cases, 3 claimed full releases and 3 acknowledgments. Yalidine is included as a sample-published claim with Low confidence and unconfirmed attribution.
+The preferred AFRINTEL canonical status is `Incident Confirmed by Victim`, whereas the uploaded source uses `Victim Confirmed`. Among the 29 canonical case files, there are 12 unverified claims, 11 sample-published cases, 3 claimed full releases and 3 acknowledgments. Yalidine is included as a sample-published claim with Low confidence and unconfirmed attribution. PrivateMedia.tv is a multi-country/global sample-published case; its visible African markers concern the Congo, the Central African Republic and South Africa.
 
 ## 3. Noteworthy cases for CISOs and CIOs
 
@@ -116,7 +119,7 @@ An underground seller advertised **VPN access allegedly linked to Algeria's Mini
 
 ## 4. Sectors and posting accounts
 
-The validated corpus contains **government/administration (6)**, **finance/banking (5)**, **employment/recruitment (3)** and **restaurants (2)** as its largest normalised groups. The remaining 12 records are distributed across sectors represented once each.
+The validated corpus contains **government/administration (6)**, **finance/banking (5)**, **employment/recruitment (3)** and **restaurants (2)** as its largest normalised groups. The remaining 13 records are distributed across sectors represented once each.
 
 ![Sectors](./assets/sectors_august_2026_EN.png)
 
@@ -177,7 +180,7 @@ These are **preventive behavioural hypotheses**, not observed August attack chai
 
 One record represents a documented publication or event. The six Egyptian universities are one grouped publication. Dates refer to documented initial publication or event dates, not inferred compromise dates. Claims, sample reviews, reported full releases and victim acknowledgments are evaluated separately.
 
-The August canonical corpus is now fixed at **28 records**. Its category split is 18 ransomware, nine data leaks and one access sale. The tables and charts must derive exclusively from the validated FR/EN victim pair, without reintroducing the five earlier publications that belong to their original months. July's published 47-record baseline remains a separate historical comparison.
+The August canonical corpus is now fixed at **29 records**. Its category split is 18 ransomware, ten data leaks and one access sale. The tables and charts derive from the validated FR/EN victim pairs: 35 July records and 29 August records. PrivateMedia.tv is counted once as a Multi-country/global case; its African country markers do not create three additional victims.
 
 ## 9. Conclusion
 

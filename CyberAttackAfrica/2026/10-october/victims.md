@@ -214,7 +214,7 @@
 - **Incident type:** Access Sale
 - **Confidence level:** High
 - **Impact level:** Level 4
-- **Claimed price:** 110K (currency not displayed; USD interpretation remains an assumption)
+- **Claimed price:** 110K USD (amount displayed in the publication)
 - **Source type:** Underground forum post and data sample provided to AFRINTEL
 - **Public source:** [Circular note on the e-Solde platform](https://lasemaineafricaine.info/wp-content/uploads/2024/04/4227.pdf)
 
@@ -222,7 +222,7 @@
 
 - **Analysis of provided samples:**
 
-  **Observed:** The tracked post, dated **October 2, 2026**, presents e-Solde as a government system of the Republic of the Congo and displays a claimed price of **110K**. An earlier post with the same domain, price and concordant samples was identified retrospectively on **June 28, 2026** on another forum under the displayed account Sensitive2025. The two posts are treated as one tracked claim or exposure, without double counting. The currency is not explicitly stated; the amount is interpreted as **USD 110,000** only as an assumption based on the convention frequently used in underground markets. The seller invites interested parties to begin a private transaction. Two data samples are visible in the tracked post and in the excerpt provided to AFRINTEL: one sample of accounts and administrative requests, followed by one sample of payroll data. The analysis covers the visible fields and records; it does not cover the entire claimed database.
+  **Observed:** The tracked post, dated **October 2, 2026**, presents e-Solde as a government system of the Republic of the Congo and displays a claimed price of **110K USD**. An earlier post with the same domain, price and concordant samples was identified retrospectively on **June 28, 2026** on another forum under the displayed account Sensitive2025. The two posts are treated as one tracked claim or exposure, without double counting. The seller invites interested parties to begin a private transaction. Two data samples are visible in the tracked post and in the excerpt provided to AFRINTEL: one sample of accounts and administrative requests, followed by one sample of payroll data. The analysis covers the visible fields and records; it does not cover the entire claimed database.
 
   **Main observed elements in the sample:**
 
@@ -243,7 +243,7 @@
 
   **Analytical assessment:** The combination of the `e-solde.cg` domain, Congolese government context, payroll fields and agent categories makes association of the sample with the e-Solde service or a related administrative system plausible. The sale offer and the presence of a sample support an **Access Sale** classification with secondary data exposure. The sources consulted do not specify whether a buyer obtained functional access, whether the actor still controls the system or whether the entire database came directly from official infrastructure.
 
-  **Unknown:** Initial access vector, technical access timeline, total volume, number of affected individuals, existence of interactive access, validity of accounts or hashes, confirmation that the price is denominated in USD, real seller identity and any official confirmation by the Congolese administration remain unknown. The “110K” figure is a commercial claim and is not a confirmed record count.
+  **Unknown:** Initial access vector, technical access timeline, total volume, number of affected individuals, existence of interactive access, validity of accounts or hashes, real seller identity, existence of a transaction and any official confirmation by the Congolese administration remain unknown. The “110K USD” figure is a commercial claim and is not a confirmed record count.
 
 - **Analysis scope and limitations:** Analysis is limited to the publication and data excerpt provided in the exchange; the complete source file was not provided. Personal values, personnel numbers, contact details, file references and hashes are not reproduced. No access was tested, no contact link was followed and no hash cracking or reuse attempt was performed.
 - **Risk assessment:** Potential exposure of public-employee, payroll, identity and administrative-validation data creates risks of payroll fraud, identity theft, targeted phishing, extortion and secondary account compromise. Level 4 reflects the governmental and financial nature of the service and the presence of authentication-related elements.
@@ -659,7 +659,7 @@
 
 **Victim description:** Decathlon Morocco is a sporting goods retailer operating stores and an online sales channel in Morocco. The actor names six outlets or channels: Kenitra, Corniche, Rabat, Ecom, Marina and Derb Ghallef. The reviewed data also contains other store labels.
 
-**Observed evidence:** A post attributed to the Nameless511 account and displaying the timestamp **10 October 2026 at 11:23 p.m.** claims to release a Decathlon Morocco customer and order database. The screenshot advertises names, phone numbers, addresses, GPS coordinates, order details, payment methods, delivery instructions, employee comments and assembly, return or repair information. Claims that phone numbers are verified and active or that the dataset is complete have not been independently established.
+**Observed evidence:** A post attributed to the Nameless511 account and displaying the timestamp **10 October 2026 at 11:23 p.m.** claims to release a Decathlon Morocco customer and order database. The reviewed material indicates names, phone numbers, addresses, GPS coordinates, order details, payment methods, delivery instructions, employee comments and assembly, return or repair information. Claims that phone numbers are verified and active or that the dataset is complete have not been independently established.
 
 The supplied raw CSV was reconstructed as a table containing **522 data rows and 30 columns**, with **522 distinct technical order identifiers**. It has **496 populated order-reference fields**, representing **420 distinct reference values**. These counts do not establish 522 unique commercial orders or affected individuals; cancellations, repeat entries and after-sales activities are present.
 
@@ -1029,32 +1029,32 @@ The supplied raw CSV was reconstructed as a table containing **522 data rows and
 
 - **Analysis:**
 
-  **Observed:** The supplied material, originating from the HYFLOCK disclosure site, shows an entry titled `gabonmeca.com leak incident` associated with HYFLOCK, Gabon and the `gabonmeca.com` domain. The page shows a disclosure countdown still pending at collection time, together with a description of Gabon Meca and a public LinkedIn page for the company. No data sample was accessible or analysed by AFRINTEL.
+  **Observed:** The supplied material, originating from the HYFLOCK disclosure site, shows an entry titled `gabonmeca.com leak incident` associated with HYFLOCK, Gabon and the `gabonmeca.com` domain. During the initial collection on 23 October 2026, the disclosure countdown was still pending and no data sample was accessible or analysed by AFRINTEL. A screenshot-based check on 30 November 2026 shows an expired countdown, the `DATA RELEASED` state and a `View Files` button leading to a page with no exploitable corpus; the visible material is limited to a public screenshot of Gabon Meca's LinkedIn profile.
 
-  **Assumption:** The correspondence between the published domain and Gabon Meca’s public business activity makes the victim identification plausible. The post may be consistent with an extortion attempt based on an alleged compromise and data exfiltration, but it does not by itself demonstrate access, extraction or encryption.
+  **Assumption:** The correspondence between the published domain and Gabon Meca’s public business activity makes the victim identification plausible. The post may be consistent with an extortion attempt based on an alleged compromise and data exfiltration, but it does not by itself demonstrate access, extraction or encryption. The continued absence of accessible data after the deadline is compatible, but does not demonstrate, a negotiation that reached an agreement or a ransom payment; this hypothesis should be examined as a priority, but cannot be stated as an established outcome. Other hypotheses remain open: sale, transfer or sharing of the data with another group or third party, voluntary withdrawal or postponement of publication, page removal or technical unavailability, or an inaccurate initial claim.
 
-  **Unknown:** Initial access vector, affected systems, compromise period, presence of encryption, data nature, volume actually extracted, operational impact, any negotiation or payment, and public confirmation by Gabon Meca all remain unknown.
+  **Unknown:** Initial access vector, affected systems, compromise period, presence of encryption, data nature, volume actually extracted, operational impact, the existence and outcome of any negotiation, ransom payment, possible resale or transfer of the data, and public confirmation by Gabon Meca all remain unestablished.
 
-- **Analysis scope and limitations:** No sample, download link or file was opened or analysed. The 60 GB volume remains a secondary claim and must not be presented as a confirmed measurement.
+- **Analysis scope and limitations:** No disclosed sample, download link or file was opened or analysed. As of 30 November 2026, the `View Files` link did not expose an exploitable corpus; the visible LinkedIn screenshot is public information and is not evidence of data disclosure. The 60 GB volume remains a secondary claim and must not be presented as a confirmed measurement.
 - **Risk assessment:** Potential risks include exposure of customer, employee or supplier information, supplier fraud, targeted phishing, exploitation of commercial information and disruption of business activity if encryption is later demonstrated.
 - **SOC/CTI recommendations:** Preserve VPN, IAM, EDR, firewall, email and business-application logs; search for unusual administrative connections, archive creation, bulk exports and outbound transfers; review new authentication devices and countries; revoke suspicious sessions; audit access to business systems and customer databases; verify backup integrity; monitor lookalike domains and phishing campaigns; do not download any data potentially published by the actor.
 - **MITRE ATT&CK detection hypotheses:** `T1078 Valid Accounts`, `T1110 Brute Force`, `T1560 Archive Collected Data`, `T1041 Exfiltration Over C2 Channel`, `T1021 Remote Services` and `T1486 Data Encrypted for Impact` are general detection hypotheses; none is established as executed in this incident.
-- **AFRINTEL assessment:** Leak-site publication observed; victim identification plausible; sample not observed or analysed; unauthorised access, exfiltration, encryption and service disruption unconfirmed; attribution to HYFLOCK based on the published claim.
-- **Sources / Evidence:** Material originating from the HYFLOCK site and supplied on 23 October 2026; [Gabon Meca public website](https://gabonmeca.com/). No direct link to a criminal resource, personal data or sample is published.
+- **AFRINTEL assessment:** Leak-site publication observed; deadline expired; no accessible disclosed data observed during the 30 November 2026 check; victim identification plausible; sample not observed or analysed; unauthorised access, exfiltration, encryption, ransom payment, resale and service disruption unconfirmed. An agreement or payment may explain the absence of publication, but remains unproven among several scenarios. Attribution to HYFLOCK is based on the published claim.
+- **Sources / Evidence:** Material originating from the HYFLOCK site and supplied on 23 October 2026; screenshots from the 30 November 2026 verification; [Gabon Meca public website](https://gabonmeca.com/). No direct link to a criminal resource, personal data or sample is published.
 
 <!-- afrintel:ransomware-lifecycle
 listing_status: observed
 listing_first_observed_at:
-listing_last_observed_at:
+listing_last_observed_at: 2026-11-30
 sample_status: none-observed
 deadline_at:
-deadline_status: unknown
-disclosure_status: not-observed
+deadline_status: expired
+disclosure_status: no-public-data-observed
 victim_confirmation: none-observed
 negotiation_status: unknown
 ransom_payment_status: unknown
 resale_status: unknown
-last_checked_at: 2026-10-23
+last_checked_at: 2026-11-30
 -->
 
 ### October 23, 2026

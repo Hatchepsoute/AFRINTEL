@@ -1,67 +1,72 @@
 # AFRINTEL monthly statistics - July 2026
 
-This validated corpus contains **34 incidents or documented cases** first published or first observed by AFRINTEL in July 2026. The month assignment follows the publication or first documented observation date; a compromise date is not inferred when it is unavailable.
+The corpus contains **35 records** first published or first observed in July 2026. Figures below are derived from the French records and checked against the English translation.
 
-## Validated monthly breakdown
+## Incident type breakdown
 
 | Incident type | Count | Share |
 |---|---:|---:|
-| Data Leak | 11 | 32.4% |
-| Ransomware | 18 | 52.9% |
-| Access Sale | 3 | 8.8% |
-| Defacement | 2 | 5.9% |
-| **Total** | **34** | **100.0%** |
+| Ransomware | 18 | 51.4% |
+| Data Leak | 12 | 34.3% |
+| Access Sale | 3 | 8.6% |
+| Defacement | 2 | 5.7% |
+| **Total** | **35** | **100.0%** |
 
-## Countries most represented
+## Primary country per record
 
-| Country | Count |
+| Country | Records |
 |---|---:|
-| Égypte | 7 |
-| Tunisie | 7 |
-| Afrique du Sud | 7 |
-| Maroc | 6 |
-| Algérie | 4 |
+| South Africa | 7 |
+| Morocco | 5 |
 | Côte d'Ivoire | 4 |
+| Tunisia | 4 |
+| Egypt | 3 |
 | Nigeria | 3 |
-| Ghana | 2 |
+| Cameroon | 2 |
 | Kenya | 2 |
-| Cameroun | 2 |
-| Nigéria / Côte d’Ivoire | 1 |
+| Algeria | 1 |
 | Botswana | 1 |
-| Soudan du Sud | 1 |
+| Ghana | 1 |
+| Democratic Republic of the Congo | 1 |
+| South Sudan | 1 |
+| **Total** | **35** |
 
-## Actor labels most represented
+## Sector families
 
-| Actor label | Count |
+Detailed sector labels in the records are grouped into families for visualisation; each record contributes to one primary family.
+
+| Family | Records |
+|---|---:|
+| Telecommunications and technology | 7 |
+| Industry, energy and resources | 6 |
+| Education and research | 5 |
+| Finance and professional services | 5 |
+| Government and public administration | 4 |
+| Healthcare | 3 |
+| Commerce and consumer services | 3 |
+| Transport and tourism | 1 |
+| Professional and other services | 1 |
+| **Total** | **35** |
+
+## Most frequently listed actors
+
+| Actor label | Records |
 |---|---:|
 | arcusmedia | 4 |
 | dragonforce | 3 |
-| krybit | 2 |
-| BIGBROTHER, republication sur un forum cybercriminel | 2 |
-| TheGentlemen | 2 |
-| Phantom Atlas | 2 |
+| anisanas2 | 2 |
 | GreYyM3terr | 2 |
-| azrekx | 1 |
-| V0idix, publication sur un forum cybercriminel | 1 |
-| CrowStealer, publication sur un forum cybercriminel | 1 |
+| krybit | 2 |
+| TheGentlemen | 2 |
 
-## Sectors most represented
+Other explicitly recorded labels occur once; a publishing account or pseudonym is not a technical attribution.
 
-| Sector | Count |
-|---|---:|
-| Éducation / Enseignement supérieur | 3 |
-| Gouvernement / Administration publique / Documents d’identité | 2 |
-| Gouvernement / Administration publique | 2 |
-| Éducation supérieure / Administration universitaire | 2 |
-| Gouvernement / Administration publique / Agriculture | 1 |
-| Service public / Gestion des déchets (proche du gouvernement) | 1 |
-| Santé, établissement hospitalier | 1 |
-| Santé / Laboratoires médicaux | 1 |
-| Transport / Logistique / Livraison de colis | 1 |
-| Gouvernement / Administration publique / Formation professionnelle et emploi | 1 |
+## Analytical note: Keccel (DRC)
+
+The July 8 post shows a structured excerpt of business billing records and SMS traffic metadata, including phone numbers. Claims of millions of numbers and more than 35,698,321 SMS events are unverified. Displayed operator counts sum to 3,397,319 numbers, 26,839 below the claim, and 23,706,978 messages, at least 11,991,343 below the stated event threshold. Visible sender brands span gaming/betting, technology, finance and utilities. Hosting links were reported inaccessible on December 2, so the full archive was not analysed.
 
 ## Methodology
 
-The figures are derived once from `victims_FR.md`, checked against `victims.md`, and reused in the reports, comparisons and STIX bundle. A multi-country incident counts once globally; country occurrences may therefore exceed the global total. The corpus measures documented AFRINTEL visibility, not the actual prevalence of cyberattacks.
+The country in each record heading is used as its primary country so that this distribution totals the number of records. Cross-border links in a claim are not counted as affected countries without evidence that corresponding data is present. Publication or first-observation dates determine monthly inclusion and are not treated as compromise dates. The corpus measures documented AFRINTEL visibility, not the actual prevalence of cyberattacks.
 
-[Victim records](../../../CyberAttackAfrica/2026/07-july/victims.md)
+[French victim records](../../../CyberAttackAfrica/2026/07-july/victims_FR.md) · [English records](../../../CyberAttackAfrica/2026/07-july/victims.md)

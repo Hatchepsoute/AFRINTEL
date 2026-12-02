@@ -16,7 +16,7 @@
 
 **Avril 2026 confirme la prépondérance des divulgations de données dans la veille AFRINTEL et montre une concentration élevée de publications visant les administrations, le secteur industriel et l'éducation.** Le contrôle des deux fichiers victimes donne **65 fiches documentaires**. Toutes les fiches sont incluses dans le total mensuel, y compris la fraude client confirmée de **Bank of Kigali**, classée `Operational Fraud`.
 
-Sur les **65 observations**, on compte **32 fuites de données (50,0 %)**, **21 dossiers classés ransomware (32,8 %)**, **9 revendications DDoS (14,1 %)** et **2 offres de vente d'accès (3,1 %)**. Le corpus comprend **15 pays directement désignés** et **une publication multi-pays** (Angola, Afrique du Sud, Nigeria), comptée une seule fois. **L'Égypte (19)**, **le Maroc (15)** et **l'Afrique du Sud (6)** concentrent **40 observations (62,5 %)**, ce qui mesure la visibilité documentaire de la collecte, **pas la probabilité nationale de cyberattaque**.
+Sur les **65 observations**, on compte **32 fuites de données (49,2 %)**, **21 dossiers classés ransomware (32,3 %)**, **9 revendications DDoS (13,8 %)**, **2 offres de vente d'accès (3,1 %)** et **1 fraude opérationnelle (1,5 %)**. Le corpus comprend **16 pays directement désignés** et **une publication multi-pays** (Angola, Afrique du Sud, Nigeria), comptée une seule fois. **L'Égypte (19)**, **le Maroc (15)** et **l'Afrique du Sud (6)** concentrent **40 observations (61,5 %)**, ce qui mesure la visibilité documentaire de la collecte, **pas la probabilité nationale de cyberattaque**.
 
 La principale rupture par rapport à mars tient aux **neuf publications DDoS revendiquées par le compte Keymous+**, concentrées les 11-12 avril et visant notamment des services publics égyptiens. Les captures ou tests de disponibilité publiés par le compte n'attestent ni la méthode, ni la durée, ni le succès d'une attaque DDoS. Cette série peut néanmoins alimenter la surveillance de disponibilité et les dispositifs anti-DDoS.
 
@@ -92,16 +92,16 @@ pie showData
 
 | Pays ou périmètre | Dossiers | Part des 65 |
 |---|---:|---:|
-| Égypte | **19** | **29,7 %** |
-| Maroc | **15** | **23,4 %** |
-| Afrique du Sud | **6** | **9,4 %** |
-| Algérie | 4 | 6,3 % |
-| Nigeria | 4 | 6,3 % |
-| Tunisie | 3 | 4,7 % |
-| Kenya | 3 | 4,7 % |
+| Égypte | **19** | **29,2 %** |
+| Maroc | **15** | **23,1 %** |
+| Afrique du Sud | **6** | **9,2 %** |
+| Algérie | 4 | 6,2 % |
+| Nigeria | 4 | 6,2 % |
+| Tunisie | 3 | 4,6 % |
+| Kenya | 3 | 4,6 % |
 | Ghana | 2 | 3,1 % |
-| Bénin, Botswana, Éthiopie, Ouganda, Seychelles, Soudan, Zambie | 7 | 10,9 % |
-| **Multi-pays (Angola / Afrique du Sud / Nigeria)** | **1** | **1,6 %** |
+| Bénin, Botswana, Éthiopie, Ouganda, Seychelles, Soudan, Zambie | 7 | 10,8 % |
+| **Multi-pays (Angola / Afrique du Sud / Nigeria)** | **1** | **1,5 %** |
 | Rwanda | **1** | **1,5 %** |
 | **TOTAL** | **65** | **100,0 %** |
 
@@ -131,13 +131,13 @@ L'Égypte est en tête des **publications visibles**, mais **huit de ses 19 entr
 |---|---:|---:|
 | `Claim - Unverified` | **46** | **70,8 %** |
 | `Claim - Data Sample Published` | **16** | **24,6 %** |
-| `Data Fully Published` | **1** | **1,6 %** |
+| `Data Fully Published` | **1** | **1,5 %** |
 | `Victim Confirmed` | **2** | **3,1 %** |
 | **TOTAL** | **65** | **100,0 %** |
 
 ![Qualité documentaire des dossiers](assets/preuves_FR.png)
 
-Les **15 fiches avec échantillon signalé** n'impliquent pas que l'intégralité de chaque archive ait été analysée ou validée. Le statut distinct **Data Fully Published** de **Provident Insurance Ghana** désigne le corpus complet qui aurait été accessible après l'échéance de l'acteur ; il ne prouve pas que toutes les données exfiltrées de la victime aient été divulguées. Les indicateurs décrivent le **niveau documentaire des fiches**, non des scores automatiques d'authenticité. À l'inverse, la notification d'**Ahmed Al-Kadi Private Hospital** constitue une confirmation de première main de l'accès illicite et du chiffrement partiel, sans précision sur une éventuelle exfiltration.
+Les **16 fiches avec échantillon signalé** n'impliquent pas que l'intégralité de chaque archive ait été analysée ou validée. Le statut distinct **Data Fully Published** de **Provident Insurance Ghana** désigne le corpus complet qui aurait été accessible après l'échéance de l'acteur ; il ne prouve pas que toutes les données exfiltrées de la victime aient été divulguées. Les indicateurs décrivent le **niveau documentaire des fiches**, non des scores automatiques d'authenticité. À l'inverse, la notification d'**Ahmed Al-Kadi Private Hospital** constitue une confirmation de première main de l'accès illicite et du chiffrement partiel, sans précision sur une éventuelle exfiltration.
 
 ## 4. Incidents majeurs et conséquences pour les organisations
 
@@ -231,13 +231,13 @@ La grille suivante est une **normalisation éditoriale** à partir de l'activit�
 | Gouvernement / administration | **20** | **31,3 %** | Protéger identité, services publics, agents et données de citoyens. |
 | Industrie / énergie / ingénierie | **11** | **17,2 %** | Isoler ERP, messagerie, production et accès partenaires. |
 | Éducation / formation | **8** | **12,5 %** | Contrôler bases étudiants/personnel et interfaces d'administration. |
-| Commerce / e-commerce / données | 6 | 9,4 % | Surveiller CRM, comptes clients, données de localisation. |
+| Commerce / e-commerce / données | 6 | 9,2 % | Surveiller CRM, comptes clients, données de localisation. |
 | Santé / pharmacie | 5 | 7,8 % | Sécuriser dossiers sensibles et continuité des soins. |
 | Finance / assurance | 5 | 7,7 % | Détecter fraude et exports transactionnels. |
-| Télécoms / numérique | 4 | 6,3 % | Isoler comptes prestataires, consoles et interfaces clientes. |
-| Transport / tourisme / événements | 3 | 4,7 % | Protéger systèmes de services et parcours clients. |
+| Télécoms / numérique | 4 | 6,2 % | Isoler comptes prestataires, consoles et interfaces clientes. |
+| Transport / tourisme / événements | 3 | 4,6 % | Protéger systèmes de services et parcours clients. |
 | Sport | 2 | 3,1 % | Protéger identités des licenciés, notamment des mineurs. |
-| Services à la personne | 1 | 1,6 % | Maîtriser les données bénéficiaires. |
+| Services à la personne | 1 | 1,5 % | Maîtriser les données bénéficiaires. |
 | **TOTAL** | **65** | **100,0 %** | |
 
 ![Secteurs normalisés](assets/secteurs_FR.png)

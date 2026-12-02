@@ -1,30 +1,30 @@
 # AFRINTEL monthly statistics - August 2026
 
-This documented and controlled monthly corpus contains **28 incidents or cases** first published or first observed by AFRINTEL in August 2026. The month assignment follows the publication or first documented observation date; a compromise date is not inferred when it is unavailable.
+This documented and controlled monthly corpus contains **29 incidents or cases** first published or first observed by AFRINTEL in August 2026. The month assignment follows the publication or first documented observation date; a compromise date is not inferred when it is unavailable.
 
 ## Validated monthly breakdown
 
 | Incident type | Count | Share |
 |---|---:|---:|
-| Ransomware | 18 | 64.3% |
-| Data Leak | 9 | 32.1% |
-| Access Sale | 1 | 3.6% |
-| **Total** | **28** | **100.0%** |
+| Ransomware | 18 | 62.1% |
+| Data Leak | 10 | 34.5% |
+| Access Sale | 1 | 3.4% |
+| **Total** | **29** | **100.0%** |
 
 ## Countries most represented
 
 | Country | Count |
 |---|---:|
 | South Africa | 12 |
-| Algeria | 5 |
-| Egypt | 5 |
+| Algeria | 4 |
+| Egypt | 3 |
 | Morocco | 3 |
 | Nigeria | 2 |
-| Kenya | 2 |
+| Kenya | 1 |
 | Mauritius | 1 |
 | Cameroon | 1 |
 | Gabon | 1 |
-| Libya | 1 |
+| Multi-country / global — African data observed | 1 |
 
 ## Actor labels most represented
 
@@ -58,31 +58,31 @@ This documented and controlled monthly corpus contains **28 incidents or cases**
 
 ## Methodology
 
-The figures are derived once from `victims_FR.md`, checked against `victims.md`, and reused in the reports, comparisons and STIX bundle. A multi-country incident counts once globally; country occurrences may therefore exceed the global total. The corpus measures documented AFRINTEL visibility, not the actual prevalence of cyberattacks.
+The figures are derived once from `victims_FR.md`, checked against `victims.md`, and reused in the reports, comparisons and STIX bundle. A multi-country incident counts once globally; country occurrences may therefore exceed the global total. PrivateMedia.tv is represented as `Multi-country / global — African data observed`, not as separate victims in the Congo, the Central African Republic or South Africa. The corpus measures documented AFRINTEL visibility, not the actual prevalence of cyberattacks.
 
-Documentary update: the August 23 complementary publication concerning the Egyptian university portals is incorporated into the grouped August record. The associated document corpus contains 5,540 files, including 2,257 PDFs and 3,117 images; duplicates and reading limitations are documented in the victim record. The monthly total remains 33 records.
+Documentary update: the August 23 complementary publication concerning the Egyptian university portals is incorporated into the grouped August record. The associated document corpus contains 5,540 files, including 2,257 PDFs and 3,117 images; duplicates and reading limitations are documented in the victim record. The canonical monthly total is 29 records.
 
 ## Status and analytical-level control
 
 | AFRINTEL status | Count |
 |---|---:|
-| Claim - Data Sample Published | 13 |
+| Claim - Data Sample Published | 11 |
 | Claim - Unverified | 12 |
-| Data Fully Published | 4 |
+| Data Fully Published | 3 |
 | Victim Confirmed | 3 |
-| Under Investigation | 1 |
+| **Total** | **29** |
 
 | Confidence level | Count |
 |---|---:|
-| High, including 1 composite High/Medium assessment | 14 |
+| High, including 1 composite High/Medium assessment | 10 |
 | Low | 9 |
 | Medium | 7 |
 | Very High | 3 |
 
 | Impact level | Count |
 |---|---:|
-| Level 4 | 22 |
-| Level 3 | 8 |
+| Level 4 | 19 |
+| Level 3 | 7 |
 | Level 2 | 3 |
 
 [Victim records](../../../CyberAttackAfrica/2026/08-august/victims.md)

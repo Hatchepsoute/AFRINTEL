@@ -209,7 +209,7 @@
 - **Type d'incident :** Access Sale
 - **Niveau de confiance :** High
 - **Niveau d'impact :** Level 4
-- **Prix revendiqué :** 110K (devise non affichée ; interprétation en USD uniquement hypothétique)
+- **Prix revendiqué :** 110K USD (montant affiché dans la publication)
 - **Type de source :** Publication de forum underground et échantillon de données fourni à AFRINTEL
 - **Source publique :** [Note circulaire sur la plateforme e-Solde](https://lasemaineafricaine.info/wp-content/uploads/2024/04/4227.pdf)
 
@@ -217,7 +217,7 @@
 
 - **Analyse des échantillons fournis :**
 
-  **Observed :** La publication suivie, datée du **2 octobre 2026**, présente e-Solde comme un système gouvernemental de la République du Congo et affiche un prix revendiqué de **110K**. Une publication antérieure portant le même domaine, le même prix et des échantillons concordants a été identifiée a posteriori le **28 juin 2026** sur un autre forum, sous le compte affiché Sensitive2025. Ces deux publications sont traitées comme une seule revendication ou exposition suivie, sans double comptabilisation. La devise n'est pas explicitement indiquée ; le montant est interprété comme **110 000 USD** uniquement comme hypothèse fondée sur la convention fréquemment utilisée dans les marchés clandestins. Le vendeur invite les intéressés à engager une transaction privée. Deux échantillons de données sont visibles dans la publication suivie et dans l'extrait fourni à AFRINTEL : un échantillon de comptes et de demandes administratives, puis un échantillon de données de paie. L'analyse porte sur les champs et les enregistrements visibles ; elle ne traite pas l'intégralité de la base revendiquée.
+  **Observed :** La publication suivie, datée du **2 octobre 2026**, présente e-Solde comme un système gouvernemental de la République du Congo et affiche un prix revendiqué de **110K USD**. Une publication antérieure portant le même domaine, le même prix et des échantillons concordants a été identifiée a posteriori le **28 juin 2026** sur un autre forum, sous le compte affiché Sensitive2025. Ces deux publications sont traitées comme une seule revendication ou exposition suivie, sans double comptabilisation. Le vendeur invite les intéressés à engager une transaction privée. Deux échantillons de données sont visibles dans la publication suivie et dans l'extrait fourni à AFRINTEL : un échantillon de comptes et de demandes administratives, puis un échantillon de données de paie. L'analyse porte sur les champs et les enregistrements visibles ; elle ne traite pas l'intégralité de la base revendiquée.
 
   **Principaux éléments observés dans l'échantillon :**
 
@@ -238,7 +238,7 @@
 
   **Assumption :** La combinaison du domaine `e-solde.cg`, du contexte gouvernemental congolais, des champs de paie et des catégories d'agents rend plausible l'association de l'échantillon au service e-Solde ou à un système administratif lié. L'offre de vente et la présence d'un échantillon soutiennent une qualification d'**Access Sale** avec exposition secondaire de données. Ils ne documentent pas que l'acheteur aurait obtenu un accès fonctionnel, que l'acteur contrôle encore le système ou que l'ensemble de la base provient directement de l'infrastructure officielle.
 
-  **Unknown :** Le vecteur d'accès, la chronologie technique de l’accès, le volume total, le nombre de personnes concernées, l'existence d'un accès interactif, la validité des comptes ou des hashés, la confirmation de la devise en USD, l'identité réelle du vendeur et toute confirmation officielle par l'administration congolaise ne sont pas renseignés dans les sources consultées. Le montant « 110K » est une revendication commerciale et ne constitue pas un volume d'enregistrements confirmé.
+  **Unknown :** Le vecteur d'accès, la chronologie technique de l’accès, le volume total, le nombre de personnes concernées, l'existence d'un accès interactif, la validité des comptes ou des hashés, l'identité réelle du vendeur, l'existence d'une transaction et toute confirmation officielle par l'administration congolaise ne sont pas renseignés dans les sources consultées. Le montant « 110K USD » est une revendication commerciale et ne constitue pas un volume d'enregistrements confirmé.
 
 - **Périmètre et limites de l'analyse :** Analyse limitée à la publication et à l'extrait de données fourni dans l'échange ; le fichier source complet n'a pas été fourni. Les valeurs personnelles, matricules, coordonnées, références de fichiers et hashés ne sont pas reproduits. Aucun accès n'a été testé, aucun lien de contact n'a été suivi et aucune tentative de cassage ou de réutilisation de hash n'a été effectuée.
 - **Évaluation des risques :** Exposition potentielle de données d'agents publics, de paie, d'identité et de validation administrative ; risques de fraude salariale, usurpation d'identité, phishing ciblé, extorsion et compromission secondaire de comptes. Le niveau 4 reflète le caractère gouvernemental et financier du service ainsi que la présence d'éléments d'authentification.
@@ -1000,32 +1000,32 @@ L'échantillon contient **496 lignes avec un champ téléphone renseigné** (417
 
 - **Analyse :**
 
-  **Observed :** Les éléments fournis, issus du site de divulgation HYFLOCK, présentent une fiche intitulée `gabonmeca.com leak incident`, associée à HYFLOCK, au Gabon et au domaine `gabonmeca.com`. La page présente un compte à rebours de divulgation encore en cours au moment de la collecte, ainsi qu'une description de Gabon Meca et une page LinkedIn publique de l'entreprise. Aucun échantillon de données n'a été accessible ou analysé par AFRINTEL.
+  **Observed :** Les éléments fournis, issus du site de divulgation HYFLOCK, présentent une fiche intitulée `gabonmeca.com leak incident`, associée à HYFLOCK, au Gabon et au domaine `gabonmeca.com`. Lors de la collecte initiale du 23 octobre 2026, le compte à rebours de divulgation était encore en cours et aucun échantillon de données n'était accessible ou analysé par AFRINTEL. Une vérification par capture du 30 novembre 2026 montre une échéance dépassée, l'état `DATA RELEASED` et un bouton `View Files` renvoyant vers une page ne présentant pas de corpus exploitable ; les éléments visibles se limitent à une capture publique du profil LinkedIn de Gabon Meca.
 
-  **Assumption :** La correspondance entre le domaine publié et l'activité publique de Gabon Meca rend l'identification de la victime plausible. La publication peut être compatible avec une tentative d'extorsion fondée sur une compromission et une exfiltration alléguées, mais elle ne documente pas à elle seule un accès, une extraction ou un chiffrement.
+  **Assumption :** La correspondance entre le domaine publié et l'activité publique de Gabon Meca rend l'identification de la victime plausible. La publication peut être compatible avec une tentative d'extorsion fondée sur une compromission et une exfiltration alléguées, mais elle ne documente pas à elle seule un accès, une extraction ou un chiffrement. L'absence persistante de données accessibles après l'échéance est compatible, sans le démontrer, avec une négociation ayant abouti ou un paiement de rançon ; cette hypothèse doit être examinée en priorité, mais ne peut pas être présentée comme un résultat établi. D'autres hypothèses restent ouvertes : vente, transfert ou partage des données avec un autre groupe ou un tiers, retrait ou report volontaire de la publication, suppression ou indisponibilité technique de la page, ou revendication initiale inexacte.
 
-  **Unknown :** Le vecteur d'accès, les systèmes affectés, la période de compromission, la présence d'un chiffrement, la nature des données, le volume réellement extrait, l'impact opérationnel, l'existence d'une négociation ou d'un paiement et toute confirmation publique de Gabon Meca ne sont pas renseignés dans les sources consultées.
+  **Unknown :** Le vecteur d'accès, les systèmes affectés, la période de compromission, la présence d'un chiffrement, la nature des données, le volume réellement extrait, l'impact opérationnel, l'existence et l'issue d'une négociation, le paiement d'une rançon, une éventuelle revente ou un transfert des données et toute confirmation publique de Gabon Meca ne sont pas établis.
 
-- **Périmètre et limites :** Aucun échantillon, lien de téléchargement ou fichier n'a été ouvert ou analysé. Le volume de 60 Go reste une revendication secondaire et ne doit pas être présenté comme une mesure confirmée.
+- **Périmètre et limites :** Aucun échantillon, lien de téléchargement ou fichier divulgué n'a été ouvert ou analysé. Au 30 novembre 2026, le lien `View Files` ne permettait pas d'observer un corpus exploitable ; la capture LinkedIn visible est une information publique et ne constitue pas une preuve de divulgation. Le volume de 60 Go reste une revendication secondaire et ne doit pas être présenté comme une mesure confirmée.
 - **Évaluation des risques :** Les risques potentiels comprennent l'exposition de données de clients, employés ou fournisseurs, la fraude au fournisseur, le phishing ciblé, l'exploitation d'informations commerciales et une perturbation des activités si un chiffrement était ultérieurement démontré.
 - **Recommandations SOC/CTI :** Préserver les journaux VPN, IAM, EDR, pare-feu, messagerie et applications métiers ; rechercher les connexions administratives inhabituelles, créations d'archives, exports massifs et transferts sortants ; examiner les nouveaux appareils et pays d'authentification ; révoquer les sessions suspectes ; contrôler les accès aux systèmes commerciaux et bases clients ; vérifier l'intégrité des sauvegardes ; surveiller les domaines ressemblants et les campagnes de phishing ; ne pas télécharger les données éventuellement publiées.
 - **Hypothèses de détection MITRE ATT&CK :** `T1078 Valid Accounts`, `T1110 Brute Force`, `T1560 Archive Collected Data`, `T1041 Exfiltration Over C2 Channel`, `T1021 Remote Services` et `T1486 Data Encrypted for Impact` sont des pistes de détection générales ; aucune n'est établie comme exécutée dans cet incident.
-- **Évaluation AFRINTEL :** Publication sur un site de divulgation observée ; identification de la victime plausible ; échantillon non observé et non analysé ; accès non autorisé, exfiltration, chiffrement et interruption de service non documentés dans les sources publiques ; attribution à HYFLOCK fondée sur la revendication publiée.
-- **Sources / Éléments de preuve :** éléments issus du site HYFLOCK et fournis le 23 octobre 2026 ; [site public de Gabon Meca](https://gabonmeca.com/). Aucun lien direct vers une ressource criminelle, donnée personnelle ou échantillon n'est publié.
+- **Évaluation AFRINTEL :** Publication sur un site de divulgation observée ; échéance dépassée ; aucune donnée divulguée accessible dans la vérification du 30 novembre 2026 ; identification de la victime plausible ; échantillon non observé et non analysé ; accès non autorisé, exfiltration, chiffrement, paiement de rançon, revente et interruption de service non documentés. L'hypothèse d'un accord ou d'un paiement peut expliquer l'absence de publication, mais reste non démontrée parmi d'autres scénarios. Attribution à HYFLOCK fondée sur la revendication publiée.
+- **Sources / Éléments de preuve :** éléments issus du site HYFLOCK et fournis le 23 octobre 2026 ; captures de vérification du 30 novembre 2026 ; [site public de Gabon Meca](https://gabonmeca.com/). Aucun lien direct vers une ressource criminelle, donnée personnelle ou échantillon n'est publié.
 
 <!-- afrintel:ransomware-lifecycle
 listing_status: observed
 listing_first_observed_at:
-listing_last_observed_at:
+listing_last_observed_at: 2026-11-30
 sample_status: none-observed
 deadline_at:
-deadline_status: unknown
-disclosure_status: not-observed
+deadline_status: expired
+disclosure_status: no-public-data-observed
 victim_confirmation: none-observed
 negotiation_status: unknown
 ransom_payment_status: unknown
 resale_status: unknown
-last_checked_at: 2026-10-23
+last_checked_at: 2026-11-30
 -->
 
 ### 23 octobre 2026

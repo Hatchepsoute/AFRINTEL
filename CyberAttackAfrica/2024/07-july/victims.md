@@ -95,7 +95,7 @@
 
 - **Analysis:**
 
-  **Observed:** The supplied screenshot shows a forum post titled “Uganda Ministry of Education WordPress Access (Administration Account)”, attributed to the **303** account and timestamped 12 July 2024 at 06:53, with an edit displayed at 06:54. It cites `https://www.education.go.ug/` and advertises WordPress administrator access. The area containing the credentials is hidden by the forum and was not accessed, reproduced or tested.
+  **Observed:** The The reviewed material indicates a forum post titled “Uganda Ministry of Education WordPress Access (Administration Account)”, attributed to the **303** account and timestamped 12 July 2024 at 06:53, with an edit displayed at 06:54. It cites `https://www.education.go.ug/` and advertises WordPress administrator access. The area containing the credentials is hidden by the forum and was not accessed, reproduced or tested.
 
   **Assumption:** The post title and cited domain make a link to Uganda's ministry plausible. They do not establish that the access was real, current, administrative, or related to the ministry's infrastructure rather than a third-party component.
 
@@ -110,7 +110,7 @@
 4. Do not attempt to retrieve, view or test the advertised credentials.
 5. Monitor for defacement, fraudulent content and phishing campaigns impersonating ministry services.
 
-- **Sources / Evidence:** forum post visible in the screenshot supplied on 25 September 2026; the original URL and hidden content were not accessed.
+- **Sources / Evidence:** forum post visible in the supplied material supplied on 25 September 2026; the original URL and hidden content were not accessed.
 
 ### July 13, 2024
 #### 🇰🇪 Kenya - Kenya urban roads authority
@@ -203,7 +203,7 @@
 - **Confidence level:** High
 - **Impact level:** Level 4
 - **Victim description:** The Arab Civil Aviation Organization (ACAO) is an intergovernmental organization based in Rabat, Morocco, involved in coordinating civil aviation among Arab states.
-- **Analysis:** AFRINTEL now has a more complete chronology. A 26 July 2024 publication announced an ACAO database and included a sample and an advertised archive. A 12 November 2024 publication is explicitly marked `[REPOST]`, so it is not counted as a new compromise. A further 24 December 2024 publication again claimed a breach and displayed an ACAO-related sample. Material visible in the screenshots and structured file reviewed is consistent with data linked to ACAO and the civil-aviation ecosystem, including contact, role, and professional information. AFRINTEL does not reproduce raw personal data. These elements corroborate data exposure, but do not establish the exact technical date of initial access or prove that the December publication represents a second independent intrusion.
+- **Analysis:** AFRINTEL now has a more complete chronology. A 26 July 2024 publication announced an ACAO database and included a sample and an advertised archive. A 12 November 2024 publication is explicitly marked `[REPOST]`, so it is not counted as a new compromise. A further 24 December 2024 publication again claimed a breach and displayed an ACAO-related sample. Material visible in the supplied materials and structured file reviewed is consistent with data linked to ACAO and the civil-aviation ecosystem, including contact, role, and professional information. AFRINTEL does not reproduce raw personal data. These elements corroborate data exposure, but do not establish the exact technical date of initial access or prove that the December publication represents a second independent intrusion.
 - **Evidence qualification:** `Corroborated`. Multiple distinct publications overlap and samples consistent with ACAO are visible. No public victim or authority confirmation was identified in the material reviewed.
 - **Source / provenance:** Underground publications observed and analyzed by AFRINTEL; screenshots preserved. No operational forum or download URL is published.
 

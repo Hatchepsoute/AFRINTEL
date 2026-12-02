@@ -1,0 +1,462 @@
+{
+  "month": "2026-11",
+  "cutoff": "2026-12-02",
+  "records": 50,
+  "countries": {
+    "ZA": 14,
+    "NG": 6,
+    "BW": 2,
+    "MA": 6,
+    "EG": 7,
+    "CM": 1,
+    "LY": 1,
+    "KE": 4,
+    "ET": 3,
+    "MU": 1,
+    "TZ": 1,
+    "MZ": 1,
+    "TN": 1,
+    "BJ": 1,
+    "GH": 1
+  },
+  "types": {
+    "Ransomware": 25,
+    "Data Leak": 13,
+    "System Intrusion": 7,
+    "Defacement": 5
+  },
+  "statuses_as_recorded": {
+    "Claim - Unverified": 32,
+    "Victim Confirmed": 9,
+    "Attempted - Blocked": 1,
+    "Claim - Data Sample Published": 5,
+    "Corroborated": 2,
+    "Victim Notified - Scope Under Assessment": 1
+  },
+  "regions": {
+    "Southern": 17,
+    "West": 8,
+    "North": 15,
+    "Central": 1,
+    "East": 9
+  },
+  "actors_as_recorded": {
+    "The Gentlemen": 6,
+    "Unknown": 14,
+    "MedusaLocker": 2,
+    "Aoqin": 1,
+    "Vexy Ransomware": 2,
+    "DeadLock": 1,
+    "N0n": 3,
+    "HYFLOCK": 2,
+    "Krybit": 1,
+    "Global Secret Group": 1,
+    "Sophia01": 1,
+    "N0n / PixelLeaks": 1,
+    "RansomHouse": 1,
+    "Sophia": 1,
+    "Blacknet00": 1,
+    "PixelLeaks": 2,
+    "SoulGroup": 2,
+    "ByteToBreach": 1,
+    "NOFORN": 1,
+    "jue vs everybody": 2,
+    "Eclipse": 1,
+    "DimasHxR": 1,
+    "Global Cyber Black": 1,
+    "xizx64": 1
+  },
+  "sectors": {
+    "IND": 5,
+    "TOU": 5,
+    "FIN": 9,
+    "TRA": 3,
+    "ENE": 2,
+    "EDU": 6,
+    "TEL": 2,
+    "COM": 2,
+    "GOV": 4,
+    "MED": 3,
+    "TEC": 4,
+    "SAN": 3,
+    "SPO": 1,
+    "REP": 1
+  },
+  "sector_mapping": [
+    {
+      "organization": "MegChem",
+      "raw": "Ingénierie industrielle",
+      "group": "IND",
+      "label": "Industrie / Ingénierie"
+    },
+    {
+      "organization": "NightsBridge",
+      "raw": "Hôtellerie / logiciel de réservation",
+      "group": "TOU",
+      "label": "Tourisme / Hôtellerie"
+    },
+    {
+      "organization": "Lendsqr",
+      "raw": "Services financiers / technologie de crédit",
+      "group": "FIN",
+      "label": "Finance / Banque"
+    },
+    {
+      "organization": "Air Botswana",
+      "raw": "Aviation civile",
+      "group": "TRA",
+      "label": "Transport"
+    },
+    {
+      "organization": "KDE",
+      "raw": "Industrie / automobile, selon la publication",
+      "group": "IND",
+      "label": "Industrie / Ingénierie"
+    },
+    {
+      "organization": "PetroShahd (ENAP Sipetrol International, branche Égypte)",
+      "raw": "Énergie / pétrole et gaz",
+      "group": "ENE",
+      "label": "Énergie"
+    },
+    {
+      "organization": "LekkeSlaap",
+      "raw": "Tourisme / réservation d’hébergements",
+      "group": "TOU",
+      "label": "Tourisme / Hôtellerie"
+    },
+    {
+      "organization": "Living Word Schools",
+      "raw": "Éducation",
+      "group": "EDU",
+      "label": "Éducation"
+    },
+    {
+      "organization": "Kadick",
+      "raw": "Télécommunications / distribution",
+      "group": "TEL",
+      "label": "Télécommunications"
+    },
+    {
+      "organization": "Bloomreach / Bash (The Foschini Group)",
+      "raw": "Commerce en ligne / prestataire technologique",
+      "group": "COM",
+      "label": "Commerce / Distribution"
+    },
+    {
+      "organization": "Ministère de la Défense du Cameroun",
+      "raw": "Défense / secteur public",
+      "group": "GOV",
+      "label": "Gouvernement / Administration"
+    },
+    {
+      "organization": "National Investment Holding Company",
+      "raw": "Investissement / holding",
+      "group": "FIN",
+      "label": "Finance / Banque"
+    },
+    {
+      "organization": "Ornico",
+      "raw": "Veille médias / services professionnels",
+      "group": "MED",
+      "label": "Médias / Audiovisuel"
+    },
+    {
+      "organization": "Roodito",
+      "raw": "Éducation / formation en ligne",
+      "group": "EDU",
+      "label": "Éducation"
+    },
+    {
+      "organization": "Ardi Youth Academy",
+      "raw": "Éducation",
+      "group": "EDU",
+      "label": "Éducation"
+    },
+    {
+      "organization": "Esri South Africa",
+      "raw": "Technologies géospatiales",
+      "group": "TEC",
+      "label": "Technologie / Numérique"
+    },
+    {
+      "organization": "Triad Architects",
+      "raw": "Architecture / services professionnels",
+      "group": "IND",
+      "label": "Industrie / Ingénierie"
+    },
+    {
+      "organization": "Franc-Oil",
+      "raw": "Énergie / services maritimes offshore",
+      "group": "ENE",
+      "label": "Énergie"
+    },
+    {
+      "organization": "Bob Group / Bob Shop et Bob Pay",
+      "raw": "Commerce en ligne / services de paiement",
+      "group": "COM",
+      "label": "Commerce / Distribution"
+    },
+    {
+      "organization": "BAE Exchange",
+      "raw": "Services financiers / transferts",
+      "group": "FIN",
+      "label": "Finance / Banque"
+    },
+    {
+      "organization": "EKwiiK / Ideal Prepaid Botswana (EazyPay)",
+      "raw": "Paiements / services prépayés",
+      "group": "FIN",
+      "label": "Finance / Banque"
+    },
+    {
+      "organization": "SA Home Loans",
+      "raw": "Finance / crédit immobilier",
+      "group": "FIN",
+      "label": "Finance / Banque"
+    },
+    {
+      "organization": "Chemipharm",
+      "raw": "Industrie pharmaceutique",
+      "group": "SAN",
+      "label": "Santé / Pharmacie"
+    },
+    {
+      "organization": "Comprehensive Community Based Rehabilitation in Tanzania (CCBRT)",
+      "raw": "Santé / réadaptation",
+      "group": "SAN",
+      "label": "Santé / Pharmacie"
+    },
+    {
+      "organization": "Egyptian Drug Store",
+      "raw": "Pharmacie / commerce en ligne",
+      "group": "SAN",
+      "label": "Santé / Pharmacie"
+    },
+    {
+      "organization": "Établissement Ard Essalam 2, Salé",
+      "raw": "Éducation / enseignement privé",
+      "group": "EDU",
+      "label": "Éducation"
+    },
+    {
+      "organization": "Africapital Management",
+      "raw": "Finance / gestion d’actifs",
+      "group": "FIN",
+      "label": "Finance / Banque"
+    },
+    {
+      "organization": "Ethiopian Airlines / ShebaMiles",
+      "raw": "Aviation civile / programme de fidélité",
+      "group": "TRA",
+      "label": "Transport"
+    },
+    {
+      "organization": "KDBS Solutions",
+      "raw": "Services informatiques / hébergement",
+      "group": "TEC",
+      "label": "Technologie / Numérique"
+    },
+    {
+      "organization": "Terminais",
+      "raw": "Transport / logistique",
+      "group": "TRA",
+      "label": "Transport"
+    },
+    {
+      "organization": "Travelstart",
+      "raw": "Tourisme / billetterie et réservation",
+      "group": "TOU",
+      "label": "Tourisme / Hôtellerie"
+    },
+    {
+      "organization": "Municipalité de Sidi El Hani",
+      "raw": "Administration publique / collectivité territoriale",
+      "group": "GOV",
+      "label": "Gouvernement / Administration"
+    },
+    {
+      "organization": "Egyptian Steel Company (libellé de la revendication)",
+      "raw": "Sidérurgie / fabrication",
+      "group": "IND",
+      "label": "Industrie / Ingénierie"
+    },
+    {
+      "organization": "Nedbank / Avo SuperShop",
+      "raw": "Banque / commerce en ligne",
+      "group": "FIN",
+      "label": "Finance / Banque"
+    },
+    {
+      "organization": "Arab Software Computer (ASCON)",
+      "raw": "Technologies / services ERP",
+      "group": "TEC",
+      "label": "Technologie / Numérique"
+    },
+    {
+      "organization": "Lesaka Technologies - Merchant Division",
+      "raw": "Fintech / services de paiement",
+      "group": "FIN",
+      "label": "Finance / Banque"
+    },
+    {
+      "organization": "eCitizen",
+      "raw": "Administration / services publics numériques",
+      "group": "GOV",
+      "label": "Gouvernement / Administration"
+    },
+    {
+      "organization": "Flashpredict",
+      "raw": "Prédictions sportives en ligne",
+      "group": "SPO",
+      "label": "Services sportifs"
+    },
+    {
+      "organization": "CiMSO Business Solutions Africa / Grootbos",
+      "raw": "Logiciel de gestion hôtelière / tourisme",
+      "group": "TOU",
+      "label": "Tourisme / Hôtellerie"
+    },
+    {
+      "organization": "Company #275 (identité non publiée)",
+      "raw": "Fournisseur d’accès à Internet, selon la fiche",
+      "group": "TEL",
+      "label": "Télécommunications"
+    },
+    {
+      "organization": "Purple Group / EasyEquities et EasyCrypto",
+      "raw": "Courtage / services financiers numériques",
+      "group": "FIN",
+      "label": "Finance / Banque"
+    },
+    {
+      "organization": "Xlab Group",
+      "raw": "Agence numérique / technologie",
+      "group": "TEC",
+      "label": "Technologie / Numérique"
+    },
+    {
+      "organization": "Jomo Kenyatta University of Agriculture and Technology (JKUAT)",
+      "raw": "Enseignement supérieur",
+      "group": "EDU",
+      "label": "Éducation"
+    },
+    {
+      "organization": "Ferrometalco (FMC)",
+      "raw": "Construction métallique",
+      "group": "IND",
+      "label": "Industrie / Ingénierie"
+    },
+    {
+      "organization": "Maroc Film Services",
+      "raw": "Production audiovisuelle",
+      "group": "MED",
+      "label": "Médias / Audiovisuel"
+    },
+    {
+      "organization": "Maroc Fixers",
+      "raw": "Services de production audiovisuelle",
+      "group": "MED",
+      "label": "Médias / Audiovisuel"
+    },
+    {
+      "organization": "Ghana Civil Aviation Authority (GCAA)",
+      "raw": "Aviation civile / régulation",
+      "group": "GOV",
+      "label": "Gouvernement / Administration"
+    },
+    {
+      "organization": "Digital Learning & CBT Solutions Ltd",
+      "raw": "Formation numérique / préparation aux examens",
+      "group": "EDU",
+      "label": "Éducation"
+    },
+    {
+      "organization": "Ethiopian Chamber of Commerce and Sectoral Associations (ECCSA)",
+      "raw": "Représentation des entreprises / portail événementiel",
+      "group": "REP",
+      "label": "Représentation des entreprises"
+    },
+    {
+      "organization": "Menara Tours (menaratours.com)",
+      "raw": "Tourisme / voyages",
+      "group": "TOU",
+      "label": "Tourisme / Hôtellerie"
+    }
+  ],
+  "region_mapping": {
+    "North": [
+      "EG",
+      "MA",
+      "TN",
+      "LY"
+    ],
+    "Southern": [
+      "ZA",
+      "BW",
+      "MZ"
+    ],
+    "East": [
+      "ET",
+      "KE",
+      "TZ",
+      "MU"
+    ],
+    "West": [
+      "NG",
+      "GH",
+      "BJ"
+    ],
+    "Central": [
+      "CM"
+    ]
+  },
+  "october_reference": {
+    "month": "2026-10",
+    "review_date": "2026-11-17",
+    "countries_covered": 15,
+    "countries_monitored": 54,
+    "records": 48,
+    "types": {
+      "Data Leak": 23,
+      "Access Sale": 3,
+      "Ransomware": 17,
+      "System Intrusion": 5
+    },
+    "evidence": {
+      "Claim - Data Sample Published": 19,
+      "Data Fully Published": 2,
+      "Claim - Unverified": 21,
+      "Incident Confirmed by Victim": 5,
+      "Under Investigation": 1
+    },
+    "countries": {
+      "Egypt": 12,
+      "Morocco": 12,
+      "South Africa": 9,
+      "DR Congo": 2,
+      "Ethiopia": 2,
+      "Madagascar": 2,
+      "Nigeria": 1,
+      "Republic of Congo": 1,
+      "Rwanda": 1,
+      "Mozambique": 1,
+      "Gabon": 1,
+      "Tunisia": 1,
+      "Benin": 1,
+      "Sierra Leone": 1,
+      "Cote d Ivoire": 1
+    },
+    "regions": {
+      "North Africa": 25,
+      "Southern Africa": 10,
+      "East Africa": 5,
+      "Central Africa": 4,
+      "West Africa": 4
+    },
+    "caveats": [
+      "PGR 262-file sample excluded due to provenance conflict with RMA",
+      "e-Solde first post June 28, October 2 repost included in observation corpus"
+    ]
+  }
+}

@@ -1,19 +1,19 @@
 # Rapport AFRINTEL sur les cybermenaces - S1 2026
 
-Du 1er janvier au 30 juin 2026, AFRINTEL recense **320 incidents ou cas documentés** dans le corpus mensuel validé.
+Du 1er janvier au 30 juin 2026, AFRINTEL recense **321 incidents ou cas documentés** dans le corpus mensuel.
 
 ## Ventilation semestrielle
 
 | Type | Nombre | Part |
 |---|---:|---:|
-| Fuite de données | 140 | 43,8 % |
-| Ransomware | 115 | 35,9 % |
+| Fuite de données | 140 | 43,6 % |
+| Ransomware | 115 | 35,8 % |
 | DDoS | 52 | 16.2% |
 | Vente d'accès | 9 | 2.8% |
-| Fraude opérationnelle | 1 | 0,3 % |
+| Fraude opérationnelle | 2 | 0,6 % |
 | Intrusion système | 2 | 0.6% |
 | Défacement | 1 | 0.3% |
-| **Total** | **320** | **100,0 %** |
+| **Total** | **321** | **100,0 %** |
 
 ## Totaux mensuels
 
@@ -28,7 +28,7 @@ Du 1er janvier au 30 juin 2026, AFRINTEL recense **320 incidents ou cas document
 
 ## Méthodologie
 
-Les chiffres sont calculés depuis les fiches françaises, contrôlés contre les fiches anglaises, puis réutilisés dans les comparaisons et STIX. Le rattachement mensuel suit la publication ou la première observation documentée ; aucune date de compromission n'est déduite. Avril contient **64 fiches canoniques** et un cas suivi séparément, exclu du total canonique.
+Le rattachement mensuel suit la publication ou la première observation documentée ; aucune date de compromission n'est déduite. Les 65 fiches d'avril incluent Bank of Kigali, classée en fraude opérationnelle visant des clients, sans intrusion bancaire interne établie.
 
 ## Visualisations
 

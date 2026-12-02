@@ -15,7 +15,7 @@
 - **Niveau de confiance:** Medium
 - **Niveau d'impact:** Level 4
 - **Type d'incident:** Data Leak
-- **Analyse:** AFRINTEL a examiné douze captures d’écran issues de l’ensemble de preuves de RansomHub. Le matériel comprend des clauses financières, des éléments de comptes bancaires et de transactions, des documents liés à des passeports, des dossiers de comptes clients et des documents internes de DAL Group. Les éléments visibles suggèrent une exposition touchant les opérations financières, les documents d’identité et l’administration de l’entreprise, plutôt qu’un fichier isolé. Les impacts possibles comprennent la fraude financière, l’usurpation d’identité, le phishing ciblé, l’imitation de fournisseurs ou de clients et l’espionnage commercial visant un grand conglomérat soudanais. Les captures ne permettent pas de confirmer le vecteur d’accès initial, l’exhaustivité du jeu de données, le nombre exact de personnes concernées ni une interruption opérationnelle. AFRINTEL ne reproduit aucune donnée personnelle, coordonnée bancaire, détail de passeport ni lien de téléchargement.
+- **Analyse:** AFRINTEL a examiné douze captures d’écran issues de l’ensemble de preuves de RansomHub. Le matériel comprend des clauses financières, des éléments de comptes bancaires et de transactions, des documents liés à des passeports, des dossiers de comptes clients et des documents internes de DAL Group. Les éléments visibles suggèrent une exposition touchant les opérations financières, les documents d’identité et l’administration de l’entreprise, plutôt qu’un fichier isolé. Les impacts possibles comprennent la fraude financière, l’usurpation d’identité, le phishing ciblé, l’imitation de fournisseurs ou de clients et l’espionnage commercial visant un grand conglomérat soudanais. Les éléments disponibles ne permettent pas de confirmer le vecteur d’accès initial, l’exhaustivité du jeu de données, le nombre exact de personnes concernées ni une interruption opérationnelle. AFRINTEL ne reproduit aucune donnée personnelle, coordonnée bancaire, détail de passeport ni lien de téléchargement.
 - **Description victime:** DAL Group est le plus grand conglomérat privé du Soudan, opérant dans les secteurs agroalimentaire, industriel, agricole, de la distribution et des boissons.
 
 ----------------------------
@@ -214,7 +214,7 @@
 - **Observed :** publication attribuée à Nowon, domaine `marocdeal.com`, échantillon WordPress visible, 32 lignes visibles et exposition de champs de comptes.
 - **Assumption :** l'association avec un environnement WordPress de marocdeal.com est plausible ; une copie historique, une sauvegarde ou un export provenant d'un prestataire restent possibles.
 - **Unknown :** vecteur et date d'accès, système source exact, méthode d'extraction, volume complet, doublons, validité des hash et clés, impact opérationnel, confirmation par marocdeal.com et identité réelle de l'auteur.
-- **Périmètre et limites:** analyse limitée aux données visibles dans la capture fournie ; le fichier source original n'était pas disponible. Aucun lien n'a été suivi et aucun contenu actif n'a été exécuté.
+- **Périmètre et limites:** analyse limitée aux données accessibles dans les éléments transmis ; le fichier source original n'était pas disponible. Aucun lien n'a été suivi et aucun contenu actif n'a été exécuté.
 - **Évaluation des risques:** risque potentiel de craquage hors ligne des empreintes, réutilisation de mots de passe, prise de contrôle de comptes, phishing ciblé et exploitation de clés d'activation.
 - **Recommandations SOC/CTI:** réinitialiser les comptes potentiellement exposés, invalider les sessions et clés d'activation, rechercher la réutilisation de secrets, vérifier les journaux WordPress et d'hébergement autour du 25 décembre 2024 et contrôler les extensions et comptes administrateurs.
 - **Source / provenance:** capture fournie à AFRINTEL ; les données brutes et le lien de téléchargement affiché ne sont pas reproduits.
@@ -271,7 +271,7 @@
 
 #### 🇪🇬 Égypte - Misr Pharmacies
 - **Date de compromission:** Inconnue
-- **Date de publication initiale observée:** 30 décembre 2024 à 20:03 - selon la capture conservée
+- **Date de publication initiale observée:** 30 décembre 2024 à 20:03 - selon l’horodatage conservé
 - **Acteur / Groupe:** Satanic
 - **Secteur:** Healthcare / Medical
 - **Site web:** [misrpharmacies.com](https://misrpharmacies.com/)
