@@ -1,10 +1,10 @@
 {
   "month": "2026-11",
-  "cutoff": "2026-12-02",
-  "records": 50,
+  "cutoff": "2026-12-03",
+  "records": 51,
   "countries": {
     "ZA": 14,
-    "NG": 6,
+    "NG": 7,
     "BW": 2,
     "MA": 6,
     "EG": 7,
@@ -21,7 +21,7 @@
   },
   "types": {
     "Ransomware": 25,
-    "Data Leak": 13,
+    "Data Leak": 14,
     "System Intrusion": 7,
     "Defacement": 5
   },
@@ -29,13 +29,13 @@
     "Claim - Unverified": 32,
     "Victim Confirmed": 9,
     "Attempted - Blocked": 1,
-    "Claim - Data Sample Published": 5,
+    "Claim - Data Sample Published": 6,
     "Corroborated": 2,
     "Victim Notified - Scope Under Assessment": 1
   },
   "regions": {
     "Southern": 17,
-    "West": 8,
+    "West": 9,
     "North": 15,
     "Central": 1,
     "East": 9
@@ -64,7 +64,8 @@
     "Eclipse": 1,
     "DimasHxR": 1,
     "Global Cyber Black": 1,
-    "xizx64": 1
+    "xizx64": 1,
+    "Rhoxi": 1
   },
   "sectors": {
     "IND": 5,
@@ -72,7 +73,7 @@
     "FIN": 9,
     "TRA": 3,
     "ENE": 2,
-    "EDU": 6,
+    "EDU": 7,
     "TEL": 2,
     "COM": 2,
     "GOV": 4,
@@ -382,6 +383,12 @@
       "raw": "Tourisme / voyages",
       "group": "TOU",
       "label": "Tourisme / Hôtellerie"
+    },
+    {
+      "organization": "Summit University, Offa",
+      "raw": "Éducation / enseignement supérieur",
+      "group": "EDU",
+      "label": "Éducation / Formation"
     }
   ],
   "region_mapping": {

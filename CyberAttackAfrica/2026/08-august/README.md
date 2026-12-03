@@ -69,7 +69,7 @@ The detailed records and the statistical corpus cover the same **nine country-sp
 
 ![July-August comparison](./assets/comparison_jul_aug_2026_EN.png)
 
-This is a change in **documented corpus coverage**, not a proven reduction in African cyberattacks. It should not be interpreted as a measure of real-world incidence.
+The 17.1% decrease is a change in **documented corpus coverage**, not a proven reduction in African cyberattacks. It should not be interpreted as a measure of real-world incidence.
 
 ### 2.4 Evidence maturity
 

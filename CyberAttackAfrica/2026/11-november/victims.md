@@ -3,13 +3,13 @@
 ![Data Source](https://img.shields.io/badge/Data%20Source-OSINT-darkgreen)
 ![Intel Type](https://img.shields.io/badge/Intel-CTI-purple)
 
-# List of African cyberattack victims in November 2026 (50 records)
+# List of African cyberattack victims in November 2026 (51 records)
 
 👉🏾 [**French version available here**](./victims_FR.md)
 
 ## November 2026
 
-**Monthly tracking status: Draft** - corpus of 50 records published or observed in November 2026. Monthly statistics are available in the [illustrated report](./README.md).
+**Monthly tracking status: Draft** - corpus of 51 records published or observed in November 2026. Monthly statistics are available in the [illustrated report](./README.md).
 
 ### 2 November 2026
 
@@ -266,7 +266,7 @@ last_checked_at: 2026-11-30
 - **Confidence level :** Medium
 - **Impact level :** Level 4 (potential)
 - **Victim description :** Cameroon’s defence administration.
-- **Analysis :** HYFLOCK published a listing naming Cameroon’s Ministry of Defence. AFRINTEL monitoring on 2 December 2026 records the release of **110 GB**; the group’s entry lists five directories and ZIP archives. HYFLOCK also claims more than 6 million records relating to military personnel and audit logs. This is the group’s reported row count, not a count of people. The archive contents and completeness have not been examined; the data categories are those described in the HYFLOCK publication.
+- **Analysis :** HYFLOCK published a listing naming Cameroon’s Ministry of Defence. AFRINTEL’s monitoring record for 2 December 2026 lists a volume of **110 GB** for this disclosure. The HYFLOCK page displayed five directories with a ZIP download option. The total archive volume was not independently measured. HYFLOCK also claims more than 6 million records relating to military personnel and audit logs. This is the group’s reported row count, not a count of people. The archive contents and completeness have not been examined; the data categories are those described in the HYFLOCK publication.
 - **Public sources :** [Breaches.Africa](https://breaches.africa/breaches/cameroon-ministry-of-defence-2026-11-09-d8495b74) · [Cyber Palava](https://cyberpalava.com/tracker)
 
 <!-- afrintel:ransomware-lifecycle
@@ -1183,3 +1183,22 @@ last_checked_at: 2026-11-30
 - **Analysis:** DefacerID associates the domain with xizx64. The site describes a travel business based in Marrakech. Access to bookings or customer data remains unknown.
 - **Public sources:** [DefacerID](https://defacer.id/cyber-attack-report/542beedb-53c7-4325-bae3-5b3c99ecdff4) · [MenaraTours](https://menaratours.com/about-us/)
 
+#### 🇳🇬 Nigeria - Summit University, Offa
+
+- **Incident date :** Not established. The actor dates the data to November 2026.
+- **Initial publication date :** 30 November 2026 at 21:02, timezone unspecified.
+- **Actor / Group :** Rhoxi
+- **Sector :** Education / higher education
+- **Associated website :** `summituniversity.edu.ng`
+- **Incident type :** Data Leak
+- **Status :** Claim - Data Sample Published
+- **Confidence level :** Medium
+- **Impact level :** Level 3 (potential)
+- **Victim description :** Private university in Offa, Kwara State, Nigeria.
+- **Publication :** Rhoxi offers a claimed 433,000 CSV rows concerning approximately 2,000 users for USD 350. Seven databases are named, apps, main_db, moodle, my_port, suno_hostel, suno_jupeb and suno_topup. Requested payments are in XMR or BTC.
+- **Data analysis :** The supplied excerpts contain applicant profiles and payment transactions. The profile schema has 25 fields including identity, contact details, birth date, JAMB application identifiers, academic session, photograph path and authentication. Several password values have a bcrypt hash structure, while others are readable in plaintext. The function of the activaion field values is not established. The payment schema has 7 fields including fee type, amount, status and reference. The categories application, acceptance and tuition are present. The currency of payment amounts is unspecified in the excerpt.
+- **Timeline and quality :** Profiles include August 2022 registrations, creation dates of 27 May 2024 and 4–9 November 2026. Payment excerpts cover September and October 2022 and 8–9 November 2026. Some rows are reordered or contain email-protection HTML. One birth date is inconsistent with a university application. Similar profiles and repeated payments with several statuses prevent treating row counts as counts of people or completed payments.
+- **Attribution and scope :** The publication title names Summit University. The suno_jupeb and suno_topup databases and visible courses are consistent with the JUPEB and Top Up programmes on the official website. This consistency supports attribution of the sample. Analysis covers the supplied excerpts, whose original CSV file was unavailable. The 433,000-row total, approximately 2,000 users, staff data and wider accounting data remain actor claims. The acquisition method, initial access and official confirmation of the incident are not established.
+- **Risks and response :** Combining application records, contact details, authentication material and financial references enables impersonation, fraudulent fee notices and account takeover. Priorities following scope verification are to reset exposed credentials, revoke affected sessions, review portal access and confirm payment requests through an independent institutional channel.
+- **Provenance :** DarkForums publication by Rhoxi dated 30 November 2026, titled “Summit University, Nigeria. 433k lines (FRESH)”, and text excerpts supplied to AFRINTEL on 3 December 2026. The publication URL was not supplied.
+- **Institutional source :** [Summit University, introduction and programmes](https://www.summituniversity.edu.ng/). This source documents the institution and its programmes.

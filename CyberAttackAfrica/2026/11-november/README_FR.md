@@ -1,44 +1,44 @@
 # AFRINTEL - Rapport CTI : cyberincidents en Afrique, novembre 2026
 
-**Période :** 1er au 30 novembre 2026 · **Arrêt de la veille :** 2 décembre 2026.  
+**Période :** 1er au 30 novembre 2026 · **Arrêt de la veille :** 3 décembre 2026.
 **Périmètre :** publications et événements suivis par AFRINTEL ; [fiches victimes en français](./victims_FR.md) · [English report](./README.md).
 
 ![Novembre en chiffres](assets/cover_FR.png)
 
 ## 1. Synthèse exécutive
 
-En novembre, AFRINTEL documente **50 dossiers distincts dans 15 pays** : 25 publications classées ransomware, 13 fuites de données, 7 intrusions système et 5 cas de défacement. Derrière ces chiffres se dessine un risque concret : les données détenues par une plateforme ou un prestataire peuvent être réutilisées pour tromper ses clients et partenaires longtemps après leur exposition.
+En novembre, AFRINTEL documente **51 dossiers distincts dans 15 pays** : 25 publications classées ransomware, 14 fuites de données, 7 intrusions système et 5 cas de défacement. Derrière ces chiffres se dessine un risque concret : les données détenues par une plateforme ou un prestataire peuvent être réutilisées pour tromper ses clients et partenaires longtemps après leur exposition.
 
-L’Afrique du Sud concentre 14 dossiers, l’Égypte 7, le Maroc et le Nigeria 6 chacun. Cette répartition dépend des sources accessibles et ne mesure pas directement le risque national. Dans les services financiers et le voyage, plusieurs organisations ont communiqué sur des accès non autorisés ou des expositions impliquant des prestataires. Les informations de réservation ou de paiement peuvent alimenter des fraudes ciblées.
+L’Afrique du Sud concentre 14 dossiers, l’Égypte 7, le Nigeria 7 et le Maroc 6. Cette répartition dépend des sources accessibles et ne mesure pas directement le risque national. Dans les services financiers et le voyage, plusieurs organisations ont communiqué sur des accès non autorisés ou des expositions impliquant des prestataires. Les informations de réservation ou de paiement peuvent alimenter des fraudes ciblées.
 
 **Priorités de direction :** protéger les données accessibles aux fournisseurs, vérifier les changements de coordonnées de paiement par un canal indépendant et tester la capacité de restauration. Les équipes CTI doivent suivre séparément les publications des groupes, leurs échéances et l’état réel de diffusion.
 
 ## 2. Périmètre et méthode
 
-Les 50 dossiers résultent de la veille AFRINTEL sur les sites de publication de groupes ransomware, les forums underground et du deep web, ainsi que les sources publiques d’organisations et d’autorités. Chaque fiche conserve la cible, le compte ou groupe affiché, les dates observées et les éléments publiés. Les publications multiples portant sur un même cas sont regroupées et comptées une fois, notamment pour EKwiiK et Bob Group. Le statut `Claim - Unverified` indique que l’allégation d’incident n’a pas reçu de corroboration indépendante ; il ne remet pas en cause l’observation du signalement dans les sources suivies.
+Les 51 dossiers résultent de la veille AFRINTEL sur les sites de publication de groupes ransomware, les forums underground et du deep web, ainsi que les sources publiques d’organisations et d’autorités. Chaque fiche conserve la cible, le compte ou groupe affiché, les dates observées et les éléments publiés. Les publications multiples portant sur un même cas sont regroupées et comptées une fois, notamment pour EKwiiK et Bob Group. Le statut `Claim - Unverified` indique que l’allégation d’incident n’a pas reçu de corroboration indépendante ; il ne remet pas en cause l’observation du signalement dans les sources suivies.
 
 ## 3. Panorama chiffré
 
 | Type | Dossiers | Part |
 |---|---:|---:|
-| Ransomware | 25 | 50 % |
-| Data Leak | 13 | 26 % |
-| System Intrusion | 7 | 14 % |
-| Defacement | 5 | 10 % |
-| **Total** | **50** | **100 %** |
+| Ransomware | 25 | 49,0 % |
+| Data Leak | 14 | 27,5 % |
+| System Intrusion | 7 | 13,7 % |
+| Defacement | 5 | 9,8 % |
+| **Total** | **51** | **100 %** |
 
 | Pays | Dossiers | Pays | Dossiers |
 |---|---:|---|---:|
 | Afrique du Sud | 14 | Égypte | 7 |
-| Maroc | 6 | Nigeria | 6 |
+| Maroc | 6 | Nigeria | 7 |
 | Kenya | 4 | Éthiopie | 3 |
 | Botswana | 2 | Cameroun | 1 |
 | Libye | 1 | Maurice | 1 |
 | Tanzanie | 1 | Mozambique | 1 |
 | Tunisie | 1 | Bénin | 1 |
-| Ghana | 1 | **Total** | **50** |
+| Ghana | 1 | **Total** | **51** |
 
-Les statuts reflètent les éléments disponibles à l’arrêt de veille : 32 fiches documentent une publication ou une allégation sans corroboration indépendante de l’incident, 5 comportent un échantillon publié, 9 correspondent à des incidents confirmés par les victimes, 2 sont corroborées, 1 tentative a été bloquée et 1 notification fait encore l’objet d’une évaluation de périmètre. La présence d’une publication dans les sources suivies est consignée séparément de la confirmation de l’accès, de l’exfiltration ou du chiffrement allégués.
+Les statuts reflètent les éléments disponibles à l’arrêt de veille : 32 fiches documentent une publication ou une allégation sans corroboration indépendante de l’incident, 6 comportent un échantillon publié, 9 correspondent à des incidents confirmés par les victimes, 2 sont corroborées, 1 tentative a été bloquée et 1 notification fait encore l’objet d’une évaluation de périmètre. La présence d’une publication dans les sources suivies est consignée séparément de la confirmation de l’accès, de l’exfiltration ou du chiffrement allégués.
 
 The Gentlemen est le libellé d’acteur le plus fréquent, avec six fiches. Pour 14 dossiers, la publication ne fournit pas de nom d’acteur exploitable. Les libellés reprennent les comptes et groupes affichés par les sources ; ils ne constituent pas, à eux seuls, une attribution technique.
 
@@ -69,7 +69,7 @@ Chaque fiche reçoit un secteur principal pour ce graphique. Le tableau de corre
 | Type de dossier | Octobre | Novembre | Variation |
 |---|---:|---:|---:|
 | Ransomware | 17 | 25 | +8 |
-| Fuite de données | 23 | 13 | −10 |
+| Fuite de données | 23 | 14 | −9 |
 | Intrusion système | 5 | 7 | +2 |
 | Vente d’accès | 3 | 0 | −3 |
 | Défacement | 0 | 5 | +5 |
@@ -82,7 +82,7 @@ Cette comparaison présente la composition des dossiers documentés dans les cor
 
 Les 25 fiches ransomware couvrent des organisations publiques, industrielles, financières, éducatives et de services. Elles permettent d’identifier les victimes nommées et les groupes qui les publient. L’inscription d’une organisation, l’échéance et la mise à disposition des fichiers sont des étapes distinctes de l’extorsion.
 
-**HYFLOCK : Cameroun et Maroc.** HYFLOCK a inscrit le ministère camerounais de la Défense et Africapital Management, société de gestion d’actifs à Casablanca. Pour le Cameroun, le groupe annonce plus de 6 millions d’enregistrements liés notamment au personnel et aux journaux d’audit. La veille AFRINTEL du 2 décembre consigne une divulgation de **110 Go** ; l’entrée HYFLOCK répertorie cinq répertoires et des archives ZIP. Le volume annoncé par le groupe correspond à des enregistrements, pas à un nombre de personnes. Pour Africapital, HYFLOCK annonce **180 Go**. Au contrôle du 2 décembre, l’échéance était passée et aucun fichier n’était accessible depuis la publication ; la page associait les états « DATA RELEASED » et « PENDING », sans date d’échéance ni inventaire de fichiers. La divulgation marocaine est donc classée `not-observed` à cette date. Les raisons de cette indisponibilité ne sont pas établies par la publication.
+**HYFLOCK : Cameroun et Maroc.** HYFLOCK a inscrit le ministère camerounais de la Défense et Africapital Management, société de gestion d’actifs à Casablanca. Pour le Cameroun, le groupe annonce plus de 6 millions d’enregistrements liés notamment au personnel et aux journaux d’audit. Le relevé de veille AFRINTEL du 2 décembre 2026 indique un volume de **110 Go** pour cette divulgation. La page HYFLOCK présentait cinq répertoires avec une option de téléchargement ZIP. Le volume total des archives n’a pas fait l’objet d’une mesure indépendante. Le volume annoncé par le groupe correspond à des enregistrements, pas à un nombre de personnes. Pour Africapital, HYFLOCK annonce **180 Go**. Au contrôle du 2 décembre, l’échéance était passée et aucun fichier n’était accessible depuis la publication ; la page associait les états « DATA RELEASED » et « PENDING », sans date d’échéance ni inventaire de fichiers. La divulgation marocaine est donc classée `not-observed` à cette date. Les raisons de cette indisponibilité ne sont pas établies par la publication.
 
 Une négociation ou un paiement peut expliquer l’absence de publication après une échéance. Un report, une indisponibilité, un transfert ou une revente, ou encore une revendication exagérée constituent d’autres hypothèses. Le résultat et le paiement ne peuvent pas être établis à partir du seul état du bouton de téléchargement. La veille doit conserver l’horodatage de chaque observation et suivre les éventuelles réapparitions de données, sans assimiler automatiquement une réapparition à une vente.
 
@@ -102,7 +102,9 @@ Une négociation ou un paiement peut expliquer l’absence de publication après
 
 **Défacement.** Cinq dossiers concernent des sites au Maroc, au Nigeria et en Éthiopie. Deux publications marocaines portent le même pseudonyme ; ce rapprochement ne démontre pas un accès commun ou une campagne unique. Une page modifiée peut être un point d’entrée de fraude ou d’atteinte à l’image, sans établir à elle seule une fuite des bases applicatives.
 
-**Signaux à suivre hors décompte.** Une alerte de la Banque du Ghana concerne le secteur financier sans identifier individuellement les organismes touchés. Des notifications en Namibie élargissent la veille autour de CiMSO ; le rattachement de Gondwana au même incident reste une hypothèse. Ces observations ne créent pas de fiche supplémentaire dans les 50 dossiers. [Banque du Ghana](https://www.bog.gov.gh/wp-content/uploads/2026/11/PRESS-RELEASE-RECENT-CYBER-ATTACKS-AND-SERVICE-DISRUPTIONS-MEASURES-TO-SAFEGUARD-THE-FINANCIAL-SYSTEM-AND-PROTECT-CUSTOMERS-FUNDS-29112026-1.pdf).
+**Signaux à suivre hors décompte.** Une alerte de la Banque du Ghana concerne le secteur financier sans identifier individuellement les organismes touchés. Des notifications en Namibie élargissent la veille autour de CiMSO ; le rattachement de Gondwana au même incident reste une hypothèse. Ces observations ne créent pas de fiche supplémentaire dans les 51 dossiers. [Banque du Ghana](https://www.bog.gov.gh/wp-content/uploads/2026/11/PRESS-RELEASE-RECENT-CYBER-ATTACKS-AND-SERVICE-DISRUPTIONS-MEASURES-TO-SAFEGUARD-THE-FINANCIAL-SYSTEM-AND-PROTECT-CUSTOMERS-FUNDS-29112026-1.pdf).
+
+**Summit University, Nigeria.** Le 30 novembre, Rhoxi a proposé une base annoncée de 433 000 lignes pour environ 2 000 utilisateurs, au prix de 350 USD. Les extraits analysés associent des dossiers de candidature, des coordonnées, des éléments d’authentification et des références de paiement. Plusieurs mots de passe sont lisibles en clair. Les données visibles comprennent des opérations de novembre 2026 et des dossiers plus anciens. Cette exposition peut faciliter les faux avis de frais et la prise de contrôle de comptes. Les équipes IT doivent vérifier les comptes concernés, révoquer leurs sessions et sécuriser le canal de paiement. Les volumes globaux restent ceux annoncés par l’acteur. La publication et les extraits ont été intégrés lors de la revue du 3 décembre.
 
 ## 6. Risques et priorités SOC
 
@@ -123,8 +125,8 @@ Les hypothèses de détection suivantes sont préventives et ne décrivent pas u
 
 ## 7. Veille et prochaines vérifications
 
-Les statistiques de ce rapport sont dérivées des 50 fiches victimes synchronisées en français et en anglais ; leurs totaux et classifications concordent. L’arrêt de veille est fixé au 2 décembre 2026. Les changements ultérieurs des publications ransomware seront consignés comme de nouvelles observations, avec leur date et leur état de disponibilité. Les sources propres à chaque dossier figurent dans les [fiches victimes](./victims_FR.md).
+Les statistiques de ce rapport sont dérivées des 51 fiches victimes synchronisées en français et en anglais ; leurs totaux et classifications concordent. L’arrêt de veille est fixé au 3 décembre 2026. Les changements ultérieurs des publications ransomware seront consignés comme de nouvelles observations, avec leur date et leur état de disponibilité. Les sources propres à chaque dossier figurent dans les [fiches victimes](./victims_FR.md).
 
-Les fiches SA Home Loans et Travelstart distinguent les premières reprises retrouvées, respectivement les 25 et 20 novembre, de leurs dates de détection. Le volume de 50 dossiers décrit le périmètre documenté ; les signaux sectoriels sans victime nommée ne sont pas transformés en incidents individuels.
+Les fiches SA Home Loans et Travelstart distinguent les premières reprises retrouvées, respectivement les 25 et 20 novembre, de leurs dates de détection. Le volume de 51 dossiers décrit le périmètre documenté ; les signaux sectoriels sans victime nommée ne sont pas transformés en incidents individuels.
 
 **AFRINTEL** · Veille et analyse CTI sur l’Afrique.
