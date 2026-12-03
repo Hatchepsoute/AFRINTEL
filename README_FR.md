@@ -28,11 +28,14 @@ AFRINTEL sépare le type d’incident, le statut de preuve, la confiance, l’im
 
 ### Novembre 2026
 
-Le corpus de novembre contient **50 dossiers** : **25 ransomware**, **13 fuites de données**, **7 intrusions système** et **5 défacements**.
+Le corpus de novembre contient **51 dossiers** : **25 ransomware**, **14 fuites de données**, **7 intrusions système** et **5 défacements**.
 
 - [Rapport CTI](CyberAttackAfrica/2026/11-november/README_FR.md)
+- [Rapport illustré autonome](CyberAttackAfrica/2026/11-november/RAPPORT_FR_AUTONOME.html)
 - [Fiches victimes](CyberAttackAfrica/2026/11-november/victims_FR.md)
 - [Statistiques](CyberAttackAfrica/2026/11-november/STATISTIQUES_VALIDEES.json)
+- [Visuels du rapport](CyberAttackAfrica/2026/11-november/assets/)
+- [Comparaison octobre–novembre](CyberAttackAfrica/2026/11-november/README_FR.md#comparaison-de-la-composition-par-type)
 - [Bundle STIX 2.1 / OpenCTI](stix/2026/11-november/afrintel_november_2026_opencti.json)
 
 ### Premier semestre 2026

@@ -48,9 +48,9 @@ All other labels occur once. A displayed publishing pseudonym is not automatical
 
 Figures are derived from `victims_FR.md`, checked against `victims.md`, and reused in reports, comparisons and STIX bundles. The table above assigns one primary country per record and totals 35; geographic views use the same rule. Detailed sectors are grouped into families for charts, with one primary family per record. The corpus measures documented AFRINTEL visibility, not the actual prevalence of cyberattacks.
 
-## Priority observation: Keccel (DRC)
+## Incident analysis: Keccel (DRC)
 
-A forum post dated July 8 claims access to Keccel's billing database and SMS/WhatsApp gateway. The supplied excerpt shows business billing fields and SMS traffic metadata, including phone numbers; no personal values are reproduced. Claimed volumes (3.4 million numbers and more than 35,698,321 SMS events) are unverified. Displayed operator totals sum to 3,397,319 numbers, 26,839 below the claimed total, and 23,706,978 messages, at least 11,991,343 below the stated event threshold. Listed sender brands span gaming/betting, technology, finance and utilities. The hosting links were reported inaccessible on December 2, so the full database could not be examined.
+A forum post dated July 8 claims access to Keccel's billing database and SMS/WhatsApp gateway. AFRINTEL analysed the supplied tabular excerpt, which contains business billing fields, SMS traffic metadata and phone numbers; no personal values are reproduced. Claimed volumes (3.4 million numbers and more than 35,698,321 SMS events) are unverified. Displayed operator totals sum to 3,397,319 numbers, 26,839 below the claimed total, and 23,706,978 messages, at least 11,991,343 below the stated event threshold. Listed sender brands span gaming/betting, technology, finance and utilities. At the December 2 check, the forum's download links were inaccessible, so the claimed full database could not be retrieved or examined. Keccel is counted as one Data Leak record with an analysed sample among July's 35 incidents.
 
 [French victim records](./victims_FR.md) · [English victim records](./victims.md)
 

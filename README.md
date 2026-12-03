@@ -28,11 +28,14 @@ AFRINTEL separates incident type, evidence status, confidence, impact and chrono
 
 ### November 2026
 
-The November corpus contains **50 records**: **25 Ransomware**, **13 Data Leak**, **7 System Intrusion** and **5 Defacement** cases.
+The November corpus contains **51 records**: **25 Ransomware**, **14 Data Leak**, **7 System Intrusion** and **5 Defacement** cases.
 
 - [CTI report](CyberAttackAfrica/2026/11-november/README.md)
+- [Standalone illustrated report](CyberAttackAfrica/2026/11-november/REPORT_EN_STANDALONE.html)
 - [Victim records](CyberAttackAfrica/2026/11-november/victims.md)
 - [Statistics](CyberAttackAfrica/2026/11-november/STATISTIQUES_VALIDEES.json)
+- [Report visuals](CyberAttackAfrica/2026/11-november/assets/)
+- [October–November comparison](CyberAttackAfrica/2026/11-november/README.md#monthly-composition-by-incident-type)
 - [STIX 2.1 / OpenCTI bundle](stix/2026/11-november/afrintel_november_2026_opencti.json)
 
 ### First half of 2026

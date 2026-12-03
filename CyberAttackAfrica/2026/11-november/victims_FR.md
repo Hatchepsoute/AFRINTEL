@@ -3,13 +3,13 @@
 ![Data Source](https://img.shields.io/badge/Data%20Source-OSINT-darkgreen)
 ![Intel Type](https://img.shields.io/badge/Intel-CTI-purple)
 
-# Liste des victimes africaines de cyberattaques en novembre 2026 (50 fiches)
+# Liste des victimes africaines de cyberattaques en novembre 2026 (51 fiches)
 
 👉🏾 [**Version anglaise disponible ici**](./victims.md)
 
 ## Novembre 2026
 
-**Statut du suivi mensuel : Brouillon** - corpus de 50 fiches publiées ou observées en novembre 2026. Les statistiques mensuelles figurent dans le [rapport illustré](./README_FR.md).
+**Statut du suivi mensuel : Brouillon** - corpus de 51 fiches publiées ou observées en novembre 2026. Les statistiques mensuelles figurent dans le [rapport illustré](./README_FR.md).
 
 ### 2 novembre 2026
 
@@ -266,7 +266,7 @@ last_checked_at: 2026-11-30
 - **Niveau de confiance :** Medium
 - **Niveau d’impact :** Level 4 (potentiel)
 - **Description victime :** Administration chargée de la défense au Cameroun.
-- **Analyse :** HYFLOCK a publié une fiche visant le ministère camerounais de la Défense. La veille AFRINTEL du 2 décembre 2026 consigne la mise à disposition de **110 Go** ; l’entrée du groupe répertorie cinq répertoires et des archives ZIP. HYFLOCK annonce également plus de 6 millions d’enregistrements liés au personnel militaire et aux journaux d’audit. Ce volume correspond à un nombre de lignes annoncé par le groupe, pas à un nombre de personnes. Le contenu des archives et leur exhaustivité n’ont pas été examinés ; les catégories de données décrites proviennent de la publication HYFLOCK.
+- **Analyse :** HYFLOCK a publié une fiche visant le ministère camerounais de la Défense. Le relevé de veille AFRINTEL du 2 décembre 2026 indique un volume de **110 Go** pour cette divulgation. La page HYFLOCK présentait cinq répertoires avec une option de téléchargement ZIP. Le volume total des archives n’a pas fait l’objet d’une mesure indépendante. HYFLOCK annonce également plus de 6 millions d’enregistrements liés au personnel militaire et aux journaux d’audit. Ce volume correspond à un nombre de lignes annoncé par le groupe, pas à un nombre de personnes. Le contenu des archives et leur exhaustivité n’ont pas été examinés ; les catégories de données décrites proviennent de la publication HYFLOCK.
 - **Sources publiques :** [Breaches.Africa](https://breaches.africa/breaches/cameroon-ministry-of-defence-2026-11-09-d8495b74) · [Cyber Palava](https://cyberpalava.com/tracker)
 
 <!-- afrintel:ransomware-lifecycle
@@ -1183,3 +1183,22 @@ last_checked_at: 2026-11-30
 - **Analyse :** DefacerID associe le domaine au pseudonyme xizx64. Le site correspond à une activité de voyages basée à Marrakech. L’accès aux réservations ou aux données clients reste inconnu.
 - **Sources publiques :** [DefacerID](https://defacer.id/cyber-attack-report/542beedb-53c7-4325-bae3-5b3c99ecdff4) · [MenaraTours](https://menaratours.com/about-us/)
 
+#### 🇳🇬 Nigeria - Summit University, Offa
+
+- **Date de l’incident :** Non établie. L’acteur situe les données en novembre 2026.
+- **Date de publication initiale :** 30 novembre 2026 à 21 h 02, fuseau non précisé.
+- **Acteur / Groupe :** Rhoxi
+- **Secteur :** Éducation / enseignement supérieur
+- **Site web associé :** `summituniversity.edu.ng`
+- **Type d’incident :** Data Leak
+- **Statut :** Claim - Data Sample Published
+- **Niveau de confiance :** Medium
+- **Niveau d’impact :** Level 3 (potentiel)
+- **Description victime :** Université privée située à Offa, dans l’État de Kwara, au Nigeria.
+- **Publication :** Rhoxi propose pour 350 USD un ensemble annoncé de 433 000 lignes concernant environ 2 000 utilisateurs, au format CSV. Sept bases sont nommées, apps, main_db, moodle, my_port, suno_hostel, suno_jupeb et suno_topup. Les paiements demandés sont en XMR ou BTC.
+- **Analyse des données :** Les extraits fournis présentent des profils de candidats et des opérations de paiement. Le schéma des profils comporte 25 champs, dont identité, coordonnées, date de naissance, identifiants de candidature JAMB, session académique, chemin de photographie et authentification. Plusieurs valeurs du champ password présentent une structure de hachage bcrypt, tandis que d’autres sont lisibles en clair. Le champ activaion contient des valeurs de fonction non établie. Le schéma des paiements comporte 7 champs, dont type de frais, montant, statut et référence. Les catégories application, acceptance et tuition sont présentes. La devise des montants de paiement n’est pas indiquée dans l’extrait.
+- **Chronologie et qualité :** Les profils comprennent des inscriptions d’août 2022, des dates de création du 27 mai 2024 et du 4 au 9 novembre 2026. Les paiements couvrent des extraits de septembre et octobre 2022 ainsi que des 8 et 9 novembre 2026. Certaines lignes sont réordonnées ou contiennent du HTML de protection d’adresse email. Une date de naissance est incohérente avec un dossier de candidature universitaire. Des profils proches et des paiements répétés avec plusieurs statuts empêchent d’assimiler le nombre de lignes au nombre de personnes ou de paiements aboutis.
+- **Attribution et portée :** Le titre de la publication nomme Summit University. Les bases suno_jupeb et suno_topup et les parcours visibles sont cohérents avec les programmes JUPEB et Top Up présentés sur le site officiel. Cette cohérence soutient le rattachement de l’échantillon. L’analyse porte sur les extraits fournis, dont le fichier CSV original n’était pas disponible. Le total de 433 000 lignes, les quelque 2 000 utilisateurs, les données de personnel et la comptabilité globale restent annoncés par l’acteur. Le mode d’acquisition, l’accès initial et une confirmation officielle de l’incident ne sont pas établis.
+- **Risques et réponse :** L’association des dossiers de candidature, coordonnées, éléments d’authentification et références financières favorise l’usurpation d’identité, les faux avis de frais et la prise de contrôle de comptes. Priorités à appliquer après vérification du périmètre, réinitialiser les identifiants exposés, révoquer les sessions concernées, contrôler les accès aux portails et confirmer les demandes de paiement par un canal institutionnel indépendant.
+- **Provenance :** Publication DarkForums par Rhoxi du 30 novembre 2026, intitulée « Summit University, Nigeria. 433k lines (FRESH) », et extraits textuels fournis à AFRINTEL le 3 décembre 2026. L’URL de la publication n’a pas été fournie.
+- **Source institutionnelle :** [Summit University, présentation et programmes](https://www.summituniversity.edu.ng/). Cette source documente l’établissement et ses programmes.
