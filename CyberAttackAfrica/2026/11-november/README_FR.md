@@ -64,9 +64,17 @@ Chaque fiche reçoit un secteur principal pour ce graphique. Le tableau de corre
 
 ![Comptes et groupes](assets/actor_FR.png)
 
-### Comparaison avec octobre
+### Comparaison de la composition par type
 
-Le corpus passe de 48 à 50 dossiers (+4,2 %). Les dossiers ransomware passent de 17 à 25 et les signalements de fuite de 23 à 13. Ces écarts décrivent la veille publiée.
+| Type de dossier | Octobre | Novembre | Variation |
+|---|---:|---:|---:|
+| Ransomware | 17 | 25 | +8 |
+| Fuite de données | 23 | 13 | −10 |
+| Intrusion système | 5 | 7 | +2 |
+| Vente d’accès | 3 | 0 | −3 |
+| Défacement | 0 | 5 | +5 |
+
+Cette comparaison porte sur la composition des dossiers consignés dans chaque corpus mensuel ; elle ne mesure pas le nombre d’attaques réellement survenues ni celui des compromissions confirmées. Une date de publication ou de suivi ne prouve pas la date d’accès initial.
 
 ![Comparaison mensuelle](assets/comparison_FR.png)
 

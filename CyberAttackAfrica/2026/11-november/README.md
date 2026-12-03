@@ -64,9 +64,17 @@ Each record has one primary sector for this chart. STATISTIQUES_VALIDEES.json pr
 
 ![Accounts and groups](assets/actor_EN.png)
 
-### Comparison with October
+### Monthly composition by incident type
 
-The corpus grew from 48 to 50 records (+4.2%). Ransomware records rose from 17 to 25 and data leak reports fell from 23 to 13. These changes describe the documented corpus.
+| Record type | October | November | Change |
+|---|---:|---:|---:|
+| Ransomware | 17 | 25 | +8 |
+| Data leak | 23 | 13 | −10 |
+| System intrusion | 5 | 7 | +2 |
+| Access sale | 3 | 0 | −3 |
+| Defacement | 0 | 5 | +5 |
+
+This comparison describes the composition of the records documented in each monthly corpus. It does not measure the number of attacks that actually occurred or confirmed compromises. A publication or monitoring date does not establish the date of initial access.
 
 ![Monthly comparison](assets/comparison_EN.png)
 

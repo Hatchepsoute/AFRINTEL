@@ -2,13 +2,13 @@
 
 ## Périmètre comparable
 
-Cette comparaison utilise les fichiers victimes bilingues validés : **47 fiches en juin** et **34 fiches en juillet**. Chaque fiche est comptée une fois dans son mois de publication ou de première observation documentée. Une découverte tardive ne déplace pas la fiche entre les mois.
+Cette comparaison utilise les fichiers victimes mensuels validés : **47 fiches en juin** et **35 fiches en juillet**. Chaque fiche est comptée une fois dans le mois auquel elle est affectée.
 
 | Indicateur | Juin | Juillet | Évolution |
 |---|---:|---:|---:|
-| Total incidents | **47** | **34** | **-13 (-27.7%)** |
+| Total incidents | **47** | **35** | **-12 (-25.5%)** |
 | Ransomware | 20 | 18 | -2 |
-| Fuite de données | 22 | 11 | -11 |
+| Fuite de données | 22 | 12 | -10 |
 | Vente d'accès | 4 | 3 | -1 |
 | Défacement | 0 | 2 | +2 |
 | Intrusion système | 1 | 0 | -1 |
@@ -18,33 +18,41 @@ xychart-beta
     title "Fiches mensuelles : juin vs juillet 2026"
     x-axis [Juin, Juillet]
     y-axis "Records" 0 --> 52
-    bar [47, 34]
+    bar [47, 35]
 ```
 
-## Countries represented
+## Pays représentés
 
-| Country code | June | July |
+| Code pays | Juin | Juillet |
 |---|---:|---:|
-| MA | 9 | 6 |
-| ZA | 7 | 7 |
-| EG | 4 | 7 |
-| TN | 3 | 7 |
-| NG | 4 | 4 |
-| CI | 0 | 5 |
-| DZ | 0 | 4 |
-| KE | 1 | 2 |
-| LY | 3 | 0 |
+| AO | 1 | 0 |
 | BW | 1 | 1 |
+| CD | 0 | 1 |
+| CI | 0 | 4 |
 | CM | 0 | 2 |
+| DZ | 1 | 1 |
+| EG | 8 | 3 |
+| ET | 1 | 0 |
 | GA | 2 | 0 |
-| GH | 0 | 2 |
+| GH | 0 | 1 |
+| KE | 3 | 2 |
+| LY | 4 | 0 |
+| MA | 10 | 5 |
 | MU | 1 | 0 |
+| MW | 1 | 0 |
+| NG | 5 | 3 |
 | SN | 1 | 0 |
+| SL | 1 | 0 |
 | SS | 0 | 1 |
-| TZ | 1 | 0 |
+| TN | 6 | 4 |
+| TZ | 3 | 0 |
 | YT | 1 | 0 |
+| ZA | 7 | 7 |
+| ZM | 2 | 0 |
 | ZW | 1 | 0 |
 
-## CTI reading
+*Les nombres indiquent les présences dans les pays africains cités par les fiches. Chaque fiche multi-pays est comptée une fois pour chaque pays africain explicitement mentionné ; leur somme peut donc différer du nombre total d’incidents.*
 
-Le corpus évolue de 41 à 47 fiches. Il s agit d une évolution de la visibilité et de la composition documentées par AFRINTEL ; elle ne constitue pas, à elle seule, une preuve d une évolution du nombre réel de compromissions.
+## Lecture CTI
+
+Le corpus mensuel passe de 47 à 35 fiches. Cette variation reflète le nombre et la composition des fiches affectées à chaque mois ; elle ne démontre pas à elle seule une évolution équivalente du nombre réel de compromissions.

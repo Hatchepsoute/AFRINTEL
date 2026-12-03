@@ -58,7 +58,7 @@ The **48 French and 48 English victim records** were cross-checked for incident 
 
 Sectors follow AFRINTEL's [2026 normalization mapping](../../../normalization/sector_mapping_2026.csv). The corrected sector charts differ from the previously circulated illustration. This grouping supports comparability but is not a legal critical-infrastructure classification.
 
-**Retrospective case: e-Solde (Republic of the Congo).** The earliest identified post is dated **28 June 2026**; the **2 October** record is a repost first incorporated into AFRINTEL monitoring that month. Both dates appear in the victim record. The case is retained in the **48 October tracking records**, without being described as a new October attack. Any move to an event-based historical series should recalculate both months together and avoid double counting.
+**Observation chronology: e-Solde (Republic of the Congo).** AFRINTEL first observed the case on **2 October 2026** in an underground forum. Later in October, a post dated **28 June 2026** was identified on another forum under the displayed account **Sensitive2025**. The domain, advertised price and samples link the two posts to the same case. The June date belongs to the earlier post discovered later; it does not change the month of AFRINTEL's first observation. The case remains counted once among October's **48 records**.
 
 An examined file does not validate the total amount claimed or prove technical provenance. Rows, files, accounts and transactions are not interchangeable with unique people. No raw personal data, credentials, secrets or criminal download links are distributed in the repository.
 
@@ -247,7 +247,7 @@ The table prioritises defensive scenarios. It does not assert that every impact 
 
 | Topic | Current evidence | Open question |
 |---|---|---|
-| e-Solde (Republic of Congo) | Earliest post on **28 June**, repost monitored on **2 October** | Maintain both dates and avoid double counting in event-based histories |
+| e-Solde (Republic of Congo) | First observed by AFRINTEL on **2 October**; a post dated **28 June** was found later on another forum under **Sensitive2025**, with matching domain, price and samples | Preserve separately the first-observation date and the date displayed by the older post; count the case once in October |
 | **Mozambique PGR / Rand Mutual** | The inventory of **262 files / 75,941,802 bytes** is identical, while repeated document markers refer to RMA | **Sample excluded from evidence supporting PGR**; obtain full-file hashes and custody records before attribution |
 | Rand Mutual Assurance | Company reported alert and investigation on **23 October**; supplied batch contains RMA-related documentary markers | Establish source of batch, link to criminal offer and investigation outcome |
 | CNESTEN | Directory inventory examined, not underlying documents | Authenticity, completeness, sensitivity and any operational effect |

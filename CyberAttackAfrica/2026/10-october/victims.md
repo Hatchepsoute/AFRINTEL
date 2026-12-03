@@ -202,11 +202,12 @@
 - **Sources / Evidence:** forum and Telegram posts supplied on 9 October 2026. No download link, individual data, identifier, secret or archive is published.
 
 #### 🇨🇬 Republic of the Congo - e-Solde (`e-solde.cg`) [Access Sale]
-- **Initial publication date:** October 02, 2026
+- **Earlier publication date identified later:** June 28, 2026
+- **First AFRINTEL observation:** October 02, 2026
 
 
 
-- **Earlier publication identified retrospectively:** June 28, 2026 at 13:17 by the displayed account Sensitive2025 (timestamp and timezone as displayed)
+- **Earlier post details:** June 28, 2026 at 13:17 by the displayed account Sensitive2025 (timestamp and timezone as displayed)
 - **Actor / Group:** SensitiveDarkForum (displayed account; identity and affiliation unverified)
 - **Sector:** Public administration / Payroll management
 - **Associated website:** [e-solde.cg](https://e-solde.cg/)
@@ -1049,7 +1050,7 @@ listing_last_observed_at: 2026-11-30
 sample_status: none-observed
 deadline_at:
 deadline_status: expired
-disclosure_status: no-public-data-observed
+disclosure_status: not-observed
 victim_confirmation: none-observed
 negotiation_status: unknown
 ransom_payment_status: unknown

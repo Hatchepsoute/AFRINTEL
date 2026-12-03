@@ -29,11 +29,11 @@ Sur le versant des données, les analyses documentées concernent notamment **Ga
 
 ### 1.1 Comparaison avec le mois précédent
 
-> Comparaison entre **64 observations canoniques d'avril** et **107 de mai**. Il s'agit de **signalements documentés dans la collecte AFRINTEL**, pas d'une estimation du nombre réel de compromissions ni d'un taux de risque national. Avril disposait d'un dossier rétrospectif supplémentaire exclu du dénominateur. Les catégories restent celles de la taxonomie AFRINTEL v2.
+> Comparaison entre **65 observations canoniques d'avril** et **107 de mai**, comptées à partir des fichiers victimes mensuels validés. Il s'agit de signalements documentés dans la collecte AFRINTEL, pas d'une estimation du nombre réel de compromissions ni d'un taux de risque national. Les catégories suivent la taxonomie AFRINTEL v2.
 
 | Indicateur | Avril 2026 | Mai 2026 | Évolution observée |
 |---|---:|---:|---:|
-| **Total incidents / observations canoniques** | **64** | **107** | **+43 (+67,2 %)** |
+| **Total incidents / observations canoniques** | **65** | **107** | **+42 (+64,6 %)** |
 | Ransomware | 21 | 17 | −4 (−19,0 %) |
 | Data Leak | 32 | 45 | +13 (+40,6 %) |
 | Access Sale | 2 | 1 | −1 (−50,0 %) |
@@ -46,7 +46,7 @@ Sur le versant des données, les analyses documentées concernent notamment **Ga
 
 ![Évolution avril-mai](assets/comparaison_FR.png)
 
-**Lecture CTI.** L'écart de **+43 dossiers** provient surtout des **+34 observations DDoS**, attribuées dans les fiches à la même étiquette Keymous+. Cette concentration peut refléter un effort coordonné de publication autant qu'une modification des attaques réelles. À l'inverse, le recul de quatre dossiers ransomware est un **recul de listings dans le corpus**, et non une démonstration de diminution des intrusions sur le continent. Les fuites restent élevées et progressent de treize publications documentées.
+**Lecture CTI.** L'écart de **+42 dossiers** provient surtout des **+34 observations DDoS**, associées dans les fiches au même compte Keymous+. Cette concentration peut refléter un effort coordonné de publication autant qu'une modification des attaques réelles. À l'inverse, le recul de quatre dossiers ransomware est un **recul de listings dans le corpus**, et non une démonstration de diminution des intrusions sur le continent. Les fuites restent élevées et progressent de treize publications documentées.
 
 ## 2. Méthodologie : collecte, preuve et contrôle du corpus
 
@@ -283,7 +283,7 @@ Le graphique **filtré hors DDoS** compte uniquement les publications de fuites,
 
 ## 12. Conclusion - ce que mai change pour la défense
 
-La hausse de **64 à 107 observations documentaires** ne doit pas être présentée comme un bond équivalent des intrusions réelles. Le corpus conserve par ailleurs **deux notices du 23 mai liées à un même jeu de données présumé de 8 440 lignes** ; cet éventuel doublon est signalé et non masqué. Elle révèle trois phénomènes documentés : **l'intensification des revendications de disponibilité visant le Maroc**, la **circulation de jeux de données administratifs et financiers sensibles**, et des **incidents institutionnellement confirmés** dont la nature précise peut être moins spectaculaire que les intitulés des groupes criminels.
+La hausse de **65 à 107 observations documentaires** ne doit pas être présentée comme un bond équivalent des intrusions réelles. Le corpus conserve par ailleurs **deux notices du 23 mai liées à un même jeu de données présumé de 8 440 lignes** ; cet éventuel doublon est signalé et non masqué. Elle révèle trois phénomènes documentés : **l'intensification des revendications de disponibilité visant le Maroc**, la **circulation de jeux de données administratifs et financiers sensibles**, et des **incidents institutionnellement confirmés** dont la nature précise peut être moins spectaculaire que les intitulés des groupes criminels.
 
 La réponse la plus utile pour les directions n'est pas de suivre uniquement les noms d'acteurs. Elle consiste à **réduire la valeur réutilisable des données exposées, protéger les flux financiers, renforcer les identités et prouver la résilience des services**. Pour les SOC, la priorité est une corrélation reproductible entre renseignement externe et télémétrie interne ; sans cette jonction, une revendication reste une publication, et non une chaîne d'attaque attribuable.
 
