@@ -8,11 +8,11 @@ Du 1er janvier au 30 juin 2026, AFRINTEL recense **321 incidents ou cas document
 |---|---:|---:|
 | Fuite de données | 140 | 43,6 % |
 | Ransomware | 115 | 35,8 % |
-| DDoS | 52 | 16.2% |
-| Vente d'accès | 9 | 2.8% |
+| DDoS | 52 | 16,2 % |
+| Vente d'accès | 9 | 2,8 % |
 | Fraude opérationnelle | 2 | 0,6 % |
-| Intrusion système | 2 | 0.6% |
-| Défacement | 1 | 0.3% |
+| Intrusion système | 2 | 0,6 % |
+| Défacement | 1 | 0,3 % |
 | **Total** | **321** | **100,0 %** |
 
 ## Totaux mensuels

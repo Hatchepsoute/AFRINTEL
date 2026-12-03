@@ -26,19 +26,18 @@ AFRINTEL sépare le type d’incident, le statut de preuve, la confiance, l’im
 
 ## Derniers rapports
 
-### Octobre 2026
+### Novembre 2026
 
-Le corpus d’octobre contient **48 dossiers** : **23 fuites de données**, **17 ransomware**, **5 intrusions système** et **3 ventes d’accès**.
+Le corpus de novembre contient **50 dossiers** : **25 ransomware**, **13 fuites de données**, **7 intrusions système** et **5 défacements**.
 
-- [Rapport CTI](CyberAttackAfrica/2026/10-october/README_FR.md)
-- [Fiches victimes](CyberAttackAfrica/2026/10-october/victims_FR.md)
-- [Statistiques](statistics/2026/10-october/README_FR.md)
-- [Comparaison septembre–octobre](comparison/2026/09-september-october/README_FR.md)
-- [Bundle STIX 2.1 / OpenCTI](stix/2026/10-october/afrintel_october_2026_opencti.json)
+- [Rapport CTI](CyberAttackAfrica/2026/11-november/README_FR.md)
+- [Fiches victimes](CyberAttackAfrica/2026/11-november/victims_FR.md)
+- [Statistiques](CyberAttackAfrica/2026/11-november/STATISTIQUES_VALIDEES.json)
+- [Bundle STIX 2.1 / OpenCTI](stix/2026/11-november/afrintel_november_2026_opencti.json)
 
 ### Premier semestre 2026
 
-Le corpus validé du S1 contient **320 observations** : **115 ransomware**, **140 fuites de données**, **9 ventes d’accès**, **52 revendications DDoS**, **2 intrusions système**, **1 défiguration** et **1 fraude opérationnelle**.
+Le corpus validé du S1 contient **321 observations** : **115 ransomware**, **140 fuites de données**, **9 ventes d’accès**, **52 revendications DDoS**, **2 intrusions système**, **1 défiguration** et **2 fraudes opérationnelles**.
 
 - [Rapport S1 français](CyberAttackAfrica/2026/README_H1_FR.md)
 - [H1 English report](CyberAttackAfrica/2026/README_H1.md)

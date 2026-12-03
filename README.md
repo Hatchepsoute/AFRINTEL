@@ -26,19 +26,18 @@ AFRINTEL separates incident type, evidence status, confidence, impact and chrono
 
 ## Latest reports
 
-### October 2026
+### November 2026
 
-The October corpus contains **48 records**: **23 Data Leak**, **17 Ransomware**, **5 System Intrusion** and **3 Access Sale** cases.
+The November corpus contains **50 records**: **25 Ransomware**, **13 Data Leak**, **7 System Intrusion** and **5 Defacement** cases.
 
-- [CTI report](CyberAttackAfrica/2026/10-october/README.md)
-- [Victim records](CyberAttackAfrica/2026/10-october/victims.md)
-- [Statistics](statistics/2026/10-october/README.md)
-- [September–October comparison](comparison/2026/09-september-october/README.md)
-- [STIX 2.1 / OpenCTI bundle](stix/2026/10-october/afrintel_october_2026_opencti.json)
+- [CTI report](CyberAttackAfrica/2026/11-november/README.md)
+- [Victim records](CyberAttackAfrica/2026/11-november/victims.md)
+- [Statistics](CyberAttackAfrica/2026/11-november/STATISTIQUES_VALIDEES.json)
+- [STIX 2.1 / OpenCTI bundle](stix/2026/11-november/afrintel_november_2026_opencti.json)
 
 ### First half of 2026
 
-The validated H1 corpus contains **320 observations**: **115 ransomware**, **140 data leaks**, **9 access-sale records**, **52 DDoS claims**, **2 system intrusions**, **1 defacement** and **1 operational-fraud record**.
+The validated H1 corpus contains **321 observations**: **115 ransomware**, **140 data leaks**, **9 access-sale records**, **52 DDoS claims**, **2 system intrusions**, **1 defacement** and **2 operational-fraud records**.
 
 - [H1 English report](CyberAttackAfrica/2026/README_H1.md)
 - [Rapport S1 français](CyberAttackAfrica/2026/README_H1_FR.md)

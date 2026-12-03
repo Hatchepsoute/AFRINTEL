@@ -2,13 +2,13 @@
 
 ## Comparable scope
 
-This comparison uses the validated bilingual victim files: **47 records in June** and **34 records in July**. Each record is counted once in its publication or first documented observation month. Earlier or later discovery does not move a record between months.
+This comparison uses the validated monthly victim files: **47 records in June** and **35 records in July**. Each record is counted once in its assigned month.
 
 | Indicator | June | July | Change |
 |---|---:|---:|---:|
-| Total incidents | **47** | **34** | **-13 (-27.7%)** |
+| Total incidents | **47** | **35** | **-12 (-25.5%)** |
 | Ransomware | 20 | 18 | -2 |
-| Data Leak | 22 | 11 | -11 |
+| Data Leak | 22 | 12 | -10 |
 | Access Sale | 4 | 3 | -1 |
 | Defacement | 0 | 2 | +2 |
 | System Intrusion | 1 | 0 | -1 |
@@ -18,33 +18,41 @@ xychart-beta
     title "Monthly records: June vs July 2026"
     x-axis [June, July]
     y-axis "Records" 0 --> 52
-    bar [47, 34]
+    bar [47, 35]
 ```
 
 ## Countries represented
 
 | Country code | June | July |
 |---|---:|---:|
-| MA | 9 | 6 |
-| ZA | 7 | 7 |
-| EG | 4 | 7 |
-| TN | 3 | 7 |
-| NG | 4 | 4 |
-| CI | 0 | 5 |
-| DZ | 0 | 4 |
-| KE | 1 | 2 |
-| LY | 3 | 0 |
+| AO | 1 | 0 |
 | BW | 1 | 1 |
+| CD | 0 | 1 |
+| CI | 0 | 4 |
 | CM | 0 | 2 |
+| DZ | 1 | 1 |
+| EG | 8 | 3 |
+| ET | 1 | 0 |
 | GA | 2 | 0 |
-| GH | 0 | 2 |
+| GH | 0 | 1 |
+| KE | 3 | 2 |
+| LY | 4 | 0 |
+| MA | 10 | 5 |
 | MU | 1 | 0 |
+| MW | 1 | 0 |
+| NG | 5 | 3 |
 | SN | 1 | 0 |
+| SL | 1 | 0 |
 | SS | 0 | 1 |
-| TZ | 1 | 0 |
+| TN | 6 | 4 |
+| TZ | 3 | 0 |
 | YT | 1 | 0 |
+| ZA | 7 | 7 |
+| ZM | 2 | 0 |
 | ZW | 1 | 0 |
+
+*Country figures count African country appearances in the victim records. Each multi-country record contributes once to every African country explicitly named; country appearances therefore need not sum to the incident total.*
 
 ## CTI reading
 
-The corpus changes from 41 to 47 records. This is a change in AFRINTEL documented visibility and composition; it is not, by itself, evidence of a change in the underlying number of compromises.
+The monthly corpus decreases from 47 to 35 records. This is a change in the number and composition of records assigned to each month; it does not, by itself, establish a corresponding change in the underlying number of compromises.

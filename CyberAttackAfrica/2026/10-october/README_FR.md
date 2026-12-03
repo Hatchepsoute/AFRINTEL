@@ -58,7 +58,7 @@ Les **48 fiches FR et les 48 fiches EN** ont été rapprochées pour les types, 
 
 La ventilation sectorielle est recalculée depuis les secteurs des fiches et le **[référentiel sectoriel AFRINTEL 2026](../../../normalization/sector_mapping_2026.csv)**. Elle diffère de l'ancienne illustration sectorielle : les graphiques corrigés figurent dans ce rapport. Ce regroupement est une convention de comparaison, pas une classification réglementaire des infrastructures critiques.
 
-**Cas rétrospectif : e-Solde (République du Congo).** La première publication connue est datée du **28 juin 2026** ; le **2 octobre** correspond à une republication intégrée au suivi AFRINTEL. La fiche conserve ces deux dates. Le dossier est maintenu dans les **48 observations d'octobre**, sans être présenté comme une attaque nouvelle de ce mois ; son transfert éventuel vers une série historique événementielle exige de recalculer simultanément les deux mois, sans doublon.
+**Chronologie d'observation : e-Solde (République du Congo).** AFRINTEL a observé le dossier pour la première fois le **2 octobre 2026** sur un forum underground. Plus tard en octobre, une publication datée du **28 juin 2026** a été identifiée sur un autre forum, sous le compte affiché **Sensitive2025**. Le domaine, le prix annoncé et les échantillons relient les deux publications au même dossier. La date de juin est celle de l'ancienne publication découverte ultérieurement ; elle ne modifie pas le mois de première observation par AFRINTEL. Le dossier reste compté une seule fois parmi les **48 fiches d'octobre**.
 
 **Règle de preuve :** un fichier examiné ne valide ni l'ensemble des volumes annoncés ni l'origine technique des données. Un nombre de lignes, de fichiers, de commandes ou de comptes ne représente pas nécessairement autant de personnes. Les données personnelles, secrets, clés et liens vers les espaces criminels ne sont pas diffusés dans le dépôt.
 
@@ -247,7 +247,7 @@ Enfin, **la hausse du volume observé ne signifie pas que les attaques se sont a
 
 | Dossier ou sujet | Ce que l'on sait | Ce qu'il faut encore établir |
 |---|---|---|
-| e-Solde (République du Congo) | Première publication connue le **28 juin** ; republication suivie le **2 octobre** | Conserver les deux dates et éviter un doublon dans les séries événementielles ; correction historique coordonnée si nécessaire |
+| e-Solde (République du Congo) | Première observation AFRINTEL le **2 octobre** ; publication datée du **28 juin** retrouvée ensuite sur un autre forum sous **Sensitive2025**, avec domaine, prix et échantillons concordants | Distinguer la date de première observation de la date affichée par la publication antérieure ; compter le dossier une seule fois en octobre |
 | **PGR Mozambique / Rand Mutual** | L'inventaire du lot de **262 fichiers / 75 941 802 octets** est identique, alors que les marqueurs documentaires détaillés pointent vers RMA | **Échantillon exclu de la démonstration PGR** ; obtenir les empreintes de fichiers et la chaîne de provenance avant toute réattribution |
 | Rand Mutual Assurance | Alerte et enquête annoncées par l'entreprise le **23 octobre** ; lot de documents comportant des marqueurs RMA | Source exacte du lot, lien avec l'offre clandestine et conclusions de l'enquête |
 | CNESTEN | Inventaire de répertoire examiné, pas les documents cités | Réalité, exhaustivité et sensibilité des fichiers annoncés ; éventuel impact opérationnel |

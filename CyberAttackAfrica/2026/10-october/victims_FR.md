@@ -197,11 +197,11 @@
 - **Sources / Éléments de preuve :** publications de forum et Telegram fournies le 9 octobre 2026. Aucun lien de téléchargement, donnée individuelle, identifiant, secret ou archive n’est publié.
 
 #### 🇨🇬 République du Congo - e-Solde (`e-solde.cg`) [Access Sale]
-- **Date de publication initiale :** 28 juin 2026 (publication antérieure identifiée a posteriori)
-- **Première observation retenue dans le corpus AFRINTEL :** 2 octobre 2026 (republication)
+- **Date de la publication antérieure identifiée a posteriori :** 28 juin 2026
+- **Première observation AFRINTEL :** 2 octobre 2026
 
 
-- **Publication antérieure identifiée a posteriori :** 28 juin 2026 à 13:17 par le compte affiché Sensitive2025 (horodatage et fuseau tels qu'affichés)
+- **Détail de la publication antérieure :** 28 juin 2026 à 13:17 par le compte affiché Sensitive2025 (horodatage et fuseau tels qu'affichés)
 - **Acteur / Groupe :** SensitiveDarkForum (compte affiché ; identité et affiliation attribuée à la publication)
 - **Secteur :** Administration publique / Gestion de la solde
 - **Site web associé :** [e-solde.cg](https://e-solde.cg/)
@@ -1020,7 +1020,7 @@ listing_last_observed_at: 2026-11-30
 sample_status: none-observed
 deadline_at:
 deadline_status: expired
-disclosure_status: no-public-data-observed
+disclosure_status: not-observed
 victim_confirmation: none-observed
 negotiation_status: unknown
 ransom_payment_status: unknown

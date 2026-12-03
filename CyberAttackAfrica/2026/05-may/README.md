@@ -29,11 +29,11 @@ Further significant documentary findings concern **Gauteng Provincial Government
 
 ### 1.1 Month-over-month comparison
 
-> This comparison uses **64 canonical April observations** and **107 May observations**. Counts are **documented AFRINTEL records**, not an estimate of actual compromises or national attack probability. An additional retrospective April record had been excluded from April's denominator. Categories follow AFRINTEL taxonomy v2.
+> This comparison uses **65 canonical April observations** and **107 May observations**, counted from the validated monthly victim files. Counts are documented AFRINTEL records, not an estimate of actual compromises or national attack probability. Categories follow AFRINTEL taxonomy v2.
 
 | Indicator | April 2026 | May 2026 | Observed change |
 |---|---:|---:|---:|
-| **Total canonical incidents / observations** | **64** | **107** | **+43 (+67.2%)** |
+| **Total canonical incidents / observations** | **65** | **107** | **+42 (+64.6%)** |
 | Ransomware | 21 | 17 | −4 (−19.0%) |
 | Data Leak | 32 | 45 | +13 (+40.6%) |
 | Access Sale | 2 | 1 | −1 (−50.0%) |
@@ -46,7 +46,7 @@ Further significant documentary findings concern **Gauteng Provincial Government
 
 ![April-May comparison](assets/comparaison_EN.png)
 
-**CTI interpretation.** The **43-record increase** is primarily explained by **34 additional DDoS claims**, associated in the records with the same Keymous+ account. This concentration may reflect a coordinated publication campaign rather than a comparable increase in technically confirmed attacks. The four-record decrease in ransomware reflects fewer **listings in the corpus**, not proof of lower actual intrusion rates. Data-leak publications remain prominent and increase by thirteen records.
+**CTI interpretation.** The **42-record increase** is primarily explained by **34 additional DDoS claims**, associated in the records with the same Keymous+ account. This concentration may reflect a coordinated publication campaign rather than a comparable increase in technically confirmed attacks. The four-record decrease in ransomware reflects fewer **listings in the corpus**, not proof of lower actual intrusion rates. Data-leak publications remain prominent and increase by thirteen records.
 
 ## 2. Methodology: collection, evidence and quality assurance
 
@@ -283,7 +283,7 @@ The chart is **truly filtered to non-DDoS publications**: it includes **3 Keymou
 
 ## 12. Conclusion - implications for cyber defense
 
-The increase from **64 to 107 documentary observations** should not be described as a comparable rise in actual intrusions. The corpus also retains **two 23 May publications referencing the same alleged 8,440 applicant rows**; the possible overlap is disclosed rather than concealed. The corpus documents three distinct dynamics: **intensified actor-side availability claims against Morocco**, **circulation of sensitive financial and government datasets**, and **institutionally confirmed incidents** whose technical nature may differ from criminal group headlines.
+The increase from **65 to 107 documentary observations** should not be described as a comparable rise in actual intrusions. The corpus also retains **two 23 May publications referencing the same alleged 8,440 applicant rows**; the possible overlap is disclosed rather than concealed. The corpus documents three distinct dynamics: **intensified actor-side availability claims against Morocco**, **circulation of sensitive financial and government datasets**, and **institutionally confirmed incidents** whose technical nature may differ from criminal group headlines.
 
 For executives, the useful response is not simply to track actor names. It is to **reduce the ongoing value of exposed data, defend payment workflows, strengthen identities and demonstrate service resilience**. For SOCs, the priority is reproducible correlation between external intelligence and internal telemetry; without that link, a claim remains a publication, not an attributed intrusion sequence.
 
