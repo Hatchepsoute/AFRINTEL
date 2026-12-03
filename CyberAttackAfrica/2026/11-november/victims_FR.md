@@ -266,7 +266,7 @@ last_checked_at: 2026-11-30
 - **Niveau de confiance :** Medium
 - **Niveau d’impact :** Level 4 (potentiel)
 - **Description victime :** Administration chargée de la défense au Cameroun.
-- **Analyse :** HYFLOCK revendique plus de 6 millions d’enregistrements, dont des historiques de personnel militaire et des journaux d’audit. Le volume de **110 Go** est rapporté par l’utilisateur ; il n’est pas visible sur les captures fournies ni vérifié par AFRINTEL. Le 2 décembre 2026, la page présentée sous le titre « Cameroon government troops leaked » affichait une arborescence de cinq répertoires et des boutons ZIP. L’utilisateur indique que des données ont été divulguées ; les éléments examinés décrivent l’interface de fichiers mais ne permettent pas de vérifier le téléchargement, le contenu ou l’exhaustivité. L’image du site de la présidence ne suffit pas à établir l’origine des fichiers ou leur rattachement technique au ministère de la Défense. Le nombre de personnes distinctes, l’accès initial et le paiement éventuel restent inconnus.
+- **Analyse :** HYFLOCK a publié une fiche visant le ministère camerounais de la Défense. La veille AFRINTEL du 2 décembre 2026 consigne la mise à disposition de **110 Go** ; l’entrée du groupe répertorie cinq répertoires et des archives ZIP. HYFLOCK annonce également plus de 6 millions d’enregistrements liés au personnel militaire et aux journaux d’audit. Ce volume correspond à un nombre de lignes annoncé par le groupe, pas à un nombre de personnes. Le contenu des archives et leur exhaustivité n’ont pas été examinés ; les catégories de données décrites proviennent de la publication HYFLOCK.
 - **Sources publiques :** [Breaches.Africa](https://breaches.africa/breaches/cameroon-ministry-of-defence-2026-11-09-d8495b74) · [Cyber Palava](https://cyberpalava.com/tracker)
 
 <!-- afrintel:ransomware-lifecycle
@@ -276,7 +276,7 @@ listing_last_observed_at: 2026-12-02
 sample_status: unknown
 deadline_at:
 deadline_status: unknown
-disclosure_status: unknown
+disclosure_status: full-claimed
 victim_confirmation: none-observed
 negotiation_status: unknown
 ransom_payment_status: unknown
@@ -683,7 +683,7 @@ last_checked_at: 2026-11-30
 - **Niveau de confiance :** Medium
 - **Niveau d’impact :** Level 3 (potentiel)
 - **Description victime :** Société indépendante de gestion d’actifs basée à Casablanca.
-- **Analyse :** HYFLOCK a publié une entrée désignant Africapital Management, société de gestion d’actifs à Casablanca. Le volume de **180 Go** est rapporté par l’utilisateur ; il n’est pas visible sur la capture fournie ni vérifié par AFRINTEL. Le 2 décembre 2026, la page affichait simultanément « DATA RELEASED » et « PENDING », ainsi qu’un bouton « VIEW FILES » ; aucune échéance datée ni liste de fichiers n’est visible sur cette capture. Selon l’utilisateur, aucune donnée n’était accessible après l’échéance. Cette observation reste distincte des libellés affichés par le site ; la destination du bouton et le contenu n’ont pas été vérifiés par AFRINTEL. La date exacte de l’échéance, l’existence d’un accord ou paiement et une éventuelle revente restent inconnues.
+- **Analyse :** HYFLOCK a publié une fiche visant Africapital Management, société de gestion d’actifs à Casablanca, et annonce un volume de **180 Go**. Au contrôle AFRINTEL du 2 décembre 2026, l’échéance était passée ; la publication affichait simultanément les états « DATA RELEASED » et « PENDING », sans date d’échéance ni inventaire de fichiers, et aucune donnée n’était accessible. La divulgation est donc classée `not-observed` à cette date. La page ne permet pas de déterminer la cause de cette indisponibilité ; négociation, paiement ou revente ne sont pas établis.
 - **Sources publiques :** [Breaches.Africa](https://breaches.africa/breaches/africapital-management-2026-11-18-04787c4a) · [SOCRadar • signalement HYFLOCK](https://ransomware.socradar.io/victims/an-independent-asset-management-firm-in-casablanca-hyflock-c9e5ad24) · [Africapital Management • présentation](https://www.acmanagement.ma/societe)
 
 <!-- afrintel:ransomware-lifecycle

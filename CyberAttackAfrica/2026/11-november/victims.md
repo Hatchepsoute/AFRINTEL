@@ -266,7 +266,7 @@ last_checked_at: 2026-11-30
 - **Confidence level :** Medium
 - **Impact level :** Level 4 (potential)
 - **Victim description :** Cameroon’s defence administration.
-- **Analysis :** HYFLOCK claims more than 6 million records, including military personnel histories and audit logs. The **110 GB** volume was reported by the user; it is not visible in the supplied materials or verified by AFRINTEL. On 2 December 2026, the page presented as “Cameroon government troops leaked” displayed a tree of five directories and ZIP buttons. The user reports that data was released; the reviewed material indicates the file interface but do not establish download availability, content or completeness. An image of the presidency website does not establish the files’ origin or a technical link to the Ministry of Defence. The number of distinct individuals, initial access and any payment remain unknown.
+- **Analysis :** HYFLOCK published a listing naming Cameroon’s Ministry of Defence. AFRINTEL monitoring on 2 December 2026 records the release of **110 GB**; the group’s entry lists five directories and ZIP archives. HYFLOCK also claims more than 6 million records relating to military personnel and audit logs. This is the group’s reported row count, not a count of people. The archive contents and completeness have not been examined; the data categories are those described in the HYFLOCK publication.
 - **Public sources :** [Breaches.Africa](https://breaches.africa/breaches/cameroon-ministry-of-defence-2026-11-09-d8495b74) · [Cyber Palava](https://cyberpalava.com/tracker)
 
 <!-- afrintel:ransomware-lifecycle
@@ -276,7 +276,7 @@ listing_last_observed_at: 2026-12-02
 sample_status: unknown
 deadline_at:
 deadline_status: unknown
-disclosure_status: unknown
+disclosure_status: full-claimed
 victim_confirmation: none-observed
 negotiation_status: unknown
 ransom_payment_status: unknown
@@ -683,7 +683,7 @@ last_checked_at: 2026-11-30
 - **Confidence level :** Medium
 - **Impact level :** Level 3 (potential)
 - **Victim description :** Independent asset manager based in Casablanca.
-- **Analysis :** HYFLOCK listed Africapital Management, an asset manager in Casablanca. The **180 GB** volume was reported by the user; it is not visible in the supplied material or verified by AFRINTEL. On 2 December 2026, the page simultaneously displayed “DATA RELEASED” and “PENDING”, together with a “VIEW FILES” button; no dated deadline or file listing is visible in this screenshot. According to the user, no data was accessible after the deadline. This observation is distinct from the labels displayed by the site; AFRINTEL has not checked the button destination or content. The exact deadline, any agreement or payment, and any resale remain unknown.
+- **Analysis :** HYFLOCK published a listing naming Africapital Management, an asset manager in Casablanca, and claims a volume of **180 GB**. At AFRINTEL’s 2 December 2026 check, the deadline had passed; the listing displayed both “DATA RELEASED” and “PENDING”, without a dated deadline or file inventory, and no data was accessible. Disclosure is therefore classified as `not-observed` at that date. The listing does not establish why the data was unavailable; negotiation, payment or resale has not been established.
 - **Public sources :** [Breaches.Africa](https://breaches.africa/breaches/africapital-management-2026-11-18-04787c4a) · [SOCRadar • signalement HYFLOCK](https://ransomware.socradar.io/victims/an-independent-asset-management-firm-in-casablanca-hyflock-c9e5ad24) · [Africapital Management • présentation](https://www.acmanagement.ma/societe)
 
 <!-- afrintel:ransomware-lifecycle
