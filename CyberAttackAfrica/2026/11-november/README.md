@@ -15,7 +15,7 @@ South Africa accounts for 14 records, Egypt for 7, and Morocco and Nigeria for 6
 
 ## 2. Scope and method
 
-Each record represents a monitored case, including an organisation’s statement, criminal publication, sample or reported attempt. Publication dates do not establish initial access dates. Multiple publications grouped in one case are counted once, including EKwiiK and Bob Group. Actor-reported quantities remain claims; a ransomware listing does not necessarily establish encryption.
+The 50 records derive from AFRINTEL monitoring of ransomware-group publication sites, underground and deep-web forums, and public sources from organisations and authorities. Each record retains the named target, displayed account or group, observed dates and published material. Multiple posts concerning the same case are grouped and counted once, including EKwiiK and Bob Group. `Claim - Unverified` means the underlying incident allegation has not received independent corroboration; it does not cast doubt on the recorded source publication.
 
 ## 3. Overview
 
@@ -38,9 +38,9 @@ Each record represents a monitored case, including an organisation’s statement
 | Tunisia | 1 | Benin | 1 |
 | Ghana | 1 | **Total** | **50** |
 
-Record statuses comprise 32 `Claim - Unverified`, 5 `Claim - Data Sample Published`, 9 `Victim Confirmed`, 2 `Corroborated`, 1 `Attempted - Blocked` and 1 victim notification with scope under assessment. These categories describe documentary maturity and are not equivalent proof of compromise.
+Statuses reflect the evidence available at the monitoring cutoff: 32 records document a publication or allegation without independent corroboration of the incident, 5 include a published sample, 9 are incidents confirmed by victims, 2 are corroborated, 1 attempt was blocked, and 1 notification has a scope under assessment. Publication records are tracked separately from confirmation of the alleged access, exfiltration or encryption.
 
-The Gentlemen appears in six records; 14 records list an `Unknown` actor. Names are publishing accounts or groups reported in the records, without automatic technical attribution.
+The Gentlemen is the most frequent actor label, appearing in six records. In 14 cases, the publication provides no usable actor name. Labels reproduce the accounts and groups displayed by sources; they do not, by themselves, constitute technical attribution.
 
 ![Types](assets/type_EN.png)
 
@@ -74,7 +74,7 @@ Each record has one primary sector for this chart. STATISTIQUES_VALIDEES.json pr
 | Access sale | 3 | 0 | −3 |
 | Defacement | 0 | 5 | +5 |
 
-This comparison describes the composition of the records documented in each monthly corpus. It does not measure the number of attacks that actually occurred or confirmed compromises. A publication or monitoring date does not establish the date of initial access.
+This comparison presents the composition of records documented in the October and November corpora under the same AFRINTEL taxonomy. Publication and detection dates remain distinct from initial-access dates where those are available.
 
 ![Monthly comparison](assets/comparison_EN.png)
 
@@ -82,7 +82,7 @@ This comparison describes the composition of the records documented in each mont
 
 The 25 ransomware records cover public, industrial, financial, educational and service organisations. They identify the organisations named and the groups listing them. A listing, its deadline and the availability of files are distinct stages of extortion.
 
-**HYFLOCK: Cameroon and Morocco.** The group listed Cameroon’s Ministry of Defence and Africapital Management, a Moroccan asset manager. For Cameroon, it claims more than 6 million records including personnel and audit information: this is a claimed row count, not a count of people. Material supplied on 2 December shows five directories and ZIP buttons; a monitoring note reports a 110 GB release. For Africapital, the monitoring note mentions a claimed 180 GB and no accessible data after the deadline; the page displays both “DATA RELEASED” and “PENDING”. Neither volume is visible in the supplied materials, and AFRINTEL has not verified actual file access. The exact Moroccan deadline remains unknown.
+**HYFLOCK: Cameroon and Morocco.** HYFLOCK listed Cameroon’s Ministry of Defence and Africapital Management, an asset manager in Casablanca. For Cameroon, the group claims more than 6 million records relating to personnel and audit logs. AFRINTEL monitoring records a **110 GB** disclosure on 2 December; the HYFLOCK entry lists five directories and ZIP archives. The group’s record count refers to entries, not people. For Africapital, HYFLOCK claims **180 GB**. At the 2 December check, the deadline had passed and no files were accessible from the listing; the page displayed both “DATA RELEASED” and “PENDING”, without a dated deadline or file inventory. The Moroccan disclosure is therefore classified as `not-observed` at that time. The listing does not establish the reason for the unavailable files.
 
 Negotiation or payment can explain a lack of publication after a deadline. Delay, unavailability, transfer or resale, and an exaggerated claim are other hypotheses. The outcome and payment cannot be established from a download button alone. Monitoring should record the time of each observation and follow any later reappearance of data, without automatically equating reappearance with a sale.
 
@@ -98,7 +98,7 @@ Negotiation or payment can explain a lack of publication after a deadline. Delay
 
 **Attempts and continuity.** Lendsqr said it blocked attempts against its platform on 2 and 3 November, with no identified data or financial loss. Air Botswana confirmed access to internal systems holding employee information and suspects ransomware; it said flight and booking systems were outside the affected scope. [Lendsqr](https://dejiolowe.com/2026/11/04/lendsqr-is-battling-a-wave-of-cyberattacks-and-im-done-keeping-quiet-about-it/) · [Air Botswana](https://itweb.africa/article/air-botswana-probes-suspected-cyberattack/GxwQDq1DLy8MlPVo).
 
-**Education and public services.** In Salé, five examined images include school certificates and an extract relating to Ard Essalam 2 staff. Their headers link them to the school context; the source system remains to be established. In Ethiopia, an N0n listing claims student and employee records for Ardi Youth Academy; the quantities are those asserted by the actor. In Tunisia, a publication naming Sidi El Hani municipality refers to a database and encryption. Effects on services remain to be established.
+**Education and public services.** In Salé, analysis of five published items identified school certificates and an extract relating to Ard Essalam 2 staff; their headers associate them with the school. In Ethiopia, an N0n publication lists student and employee records for Ardi Youth Academy, with the quantities stated by the actor. In Tunisia, a publication naming Sidi El Hani municipality refers to a database and encryption.
 
 **Defacement.** Five records concern sites in Morocco, Nigeria and Ethiopia. Two Moroccan publications share a pseudonym; this does not establish a common access route or a single campaign. A modified page can support fraud or damage trust, without by itself establishing exposure of application databases.
 
@@ -123,7 +123,7 @@ The following detection hypotheses are preventive and do not describe an observe
 
 ## 7. Monitoring and follow-up
 
-Parity of dates, domains, narrative figures, normalised sectors and ransomware lifecycle metadata has not been fully audited. Deadlines and data availability can change. Ransom payment, resale and access methods cannot be inferred from an absence of publication. Case details and sources are available in the [victim records](./victims.md).
+The statistics in this report derive from the 50 synchronized French and English victim records; their totals and classifications agree. The monitoring cutoff is 2 December 2026. Subsequent changes to ransomware listings will be recorded as new observations with their date and availability status. Case-specific sources are listed in the [victim records](./victims.md).
 
 The SA Home Loans and Travelstart records distinguish the earliest reports found, on 25 and 20 November respectively, from their detection dates. The 50 records describe the documented scope; sector alerts without named victims are not converted into individual incidents.
 

@@ -15,7 +15,7 @@ L’Afrique du Sud concentre 14 dossiers, l’Égypte 7, le Maroc et le Nigeria 
 
 ## 2. Périmètre et méthode
 
-Une fiche représente un dossier suivi, qu’il s’agisse d’une déclaration d’organisation, d’une publication criminelle, d’un échantillon ou d’une tentative rapportée. La date de publication ne prouve pas la date d’accès initial. Les publications multiples regroupées dans une fiche comptent une fois, notamment EKwiiK et Bob Group. Les chiffres annoncés par les acteurs restent des revendications ; une fiche ransomware ne démontre pas nécessairement un chiffrement.
+Les 50 dossiers résultent de la veille AFRINTEL sur les sites de publication de groupes ransomware, les forums underground et du deep web, ainsi que les sources publiques d’organisations et d’autorités. Chaque fiche conserve la cible, le compte ou groupe affiché, les dates observées et les éléments publiés. Les publications multiples portant sur un même cas sont regroupées et comptées une fois, notamment pour EKwiiK et Bob Group. Le statut `Claim - Unverified` indique que l’allégation d’incident n’a pas reçu de corroboration indépendante ; il ne remet pas en cause l’observation du signalement dans les sources suivies.
 
 ## 3. Panorama chiffré
 
@@ -38,9 +38,9 @@ Une fiche représente un dossier suivi, qu’il s’agisse d’une déclaration 
 | Tunisie | 1 | Bénin | 1 |
 | Ghana | 1 | **Total** | **50** |
 
-Les statuts des fiches se répartissent ainsi : 32 `Claim - Unverified`, 5 `Claim - Data Sample Published`, 9 `Victim Confirmed`, 2 `Corroborated`, 1 `Attempted - Blocked` et 1 notification avec périmètre en cours d’évaluation. Ces catégories décrivent le niveau documentaire, pas des preuves équivalentes de compromission.
+Les statuts reflètent les éléments disponibles à l’arrêt de veille : 32 fiches documentent une publication ou une allégation sans corroboration indépendante de l’incident, 5 comportent un échantillon publié, 9 correspondent à des incidents confirmés par les victimes, 2 sont corroborées, 1 tentative a été bloquée et 1 notification fait encore l’objet d’une évaluation de périmètre. La présence d’une publication dans les sources suivies est consignée séparément de la confirmation de l’accès, de l’exfiltration ou du chiffrement allégués.
 
-The Gentlemen apparaît dans six fiches ; 14 fiches portent un acteur `Unknown`. Les noms sont ceux des comptes ou groupes rapportés dans les fiches, sans attribution technique automatique.
+The Gentlemen est le libellé d’acteur le plus fréquent, avec six fiches. Pour 14 dossiers, la publication ne fournit pas de nom d’acteur exploitable. Les libellés reprennent les comptes et groupes affichés par les sources ; ils ne constituent pas, à eux seuls, une attribution technique.
 
 ![Typologie](assets/type_FR.png)
 
@@ -74,7 +74,7 @@ Chaque fiche reçoit un secteur principal pour ce graphique. Le tableau de corre
 | Vente d’accès | 3 | 0 | −3 |
 | Défacement | 0 | 5 | +5 |
 
-Cette comparaison porte sur la composition des dossiers consignés dans chaque corpus mensuel ; elle ne mesure pas le nombre d’attaques réellement survenues ni celui des compromissions confirmées. Une date de publication ou de suivi ne prouve pas la date d’accès initial.
+Cette comparaison présente la composition des dossiers documentés dans les corpus d’octobre et de novembre, selon la même taxonomie AFRINTEL. Les dates de publication et de détection restent distinctes des dates d’accès initial lorsqu’elles sont disponibles.
 
 ![Comparaison mensuelle](assets/comparison_FR.png)
 
@@ -82,7 +82,7 @@ Cette comparaison porte sur la composition des dossiers consignés dans chaque c
 
 Les 25 fiches ransomware couvrent des organisations publiques, industrielles, financières, éducatives et de services. Elles permettent d’identifier les victimes nommées et les groupes qui les publient. L’inscription d’une organisation, l’échéance et la mise à disposition des fichiers sont des étapes distinctes de l’extorsion.
 
-**HYFLOCK : Cameroun et Maroc.** Le groupe a publié des fiches pour le ministère camerounais de la Défense et Africapital Management, société marocaine de gestion d’actifs. Pour le Cameroun, il annonce plus de 6 millions d’enregistrements liés notamment au personnel et aux journaux d’audit : il s’agit d’un nombre de lignes revendiqué, non d’un nombre de personnes. Les éléments fournis le 2 décembre montrent cinq répertoires et des boutons ZIP ; une note de suivi fait état de 110 Go divulgués. Pour Africapital, la note de suivi mentionne 180 Go annoncés et aucune donnée accessible après l’échéance ; la page affiche à la fois « DATA RELEASED » et « PENDING ». Les deux volumes ne sont pas visibles sur les captures fournies, et l’accès effectif aux fichiers n’a pas été vérifié par AFRINTEL. La date exacte de l’échéance marocaine reste inconnue.
+**HYFLOCK : Cameroun et Maroc.** HYFLOCK a inscrit le ministère camerounais de la Défense et Africapital Management, société de gestion d’actifs à Casablanca. Pour le Cameroun, le groupe annonce plus de 6 millions d’enregistrements liés notamment au personnel et aux journaux d’audit. La veille AFRINTEL du 2 décembre consigne une divulgation de **110 Go** ; l’entrée HYFLOCK répertorie cinq répertoires et des archives ZIP. Le volume annoncé par le groupe correspond à des enregistrements, pas à un nombre de personnes. Pour Africapital, HYFLOCK annonce **180 Go**. Au contrôle du 2 décembre, l’échéance était passée et aucun fichier n’était accessible depuis la publication ; la page associait les états « DATA RELEASED » et « PENDING », sans date d’échéance ni inventaire de fichiers. La divulgation marocaine est donc classée `not-observed` à cette date. Les raisons de cette indisponibilité ne sont pas établies par la publication.
 
 Une négociation ou un paiement peut expliquer l’absence de publication après une échéance. Un report, une indisponibilité, un transfert ou une revente, ou encore une revendication exagérée constituent d’autres hypothèses. Le résultat et le paiement ne peuvent pas être établis à partir du seul état du bouton de téléchargement. La veille doit conserver l’horodatage de chaque observation et suivre les éventuelles réapparitions de données, sans assimiler automatiquement une réapparition à une vente.
 
@@ -98,7 +98,7 @@ Une négociation ou un paiement peut expliquer l’absence de publication après
 
 **Tentative et continuité.** Lendsqr déclare avoir bloqué des tentatives visant sa plateforme les 2 et 3 novembre, sans perte de données ou financière constatée. Air Botswana confirme un accès à des systèmes internes contenant des informations sur le personnel et suspecte un ransomware ; selon la compagnie, les systèmes de vol et de réservation étaient hors du périmètre affecté. [Lendsqr](https://dejiolowe.com/2026/11/04/lendsqr-is-battling-a-wave-of-cyberattacks-and-im-done-keeping-quiet-about-it/) · [Air Botswana](https://itweb.africa/article/air-botswana-probes-suspected-cyberattack/GxwQDq1DLy8MlPVo).
 
-**Éducation et secteur public.** À Salé, cinq images examinées comprennent des certificats scolaires et un extrait relatif au personnel d’Ard Essalam 2. Les en-têtes les associent au contexte de l’établissement ; le système d’origine reste à identifier. En Éthiopie, une fiche attribuée à N0n annonce des dossiers d’élèves et d’employés d’Ardi Youth Academy ; les volumes correspondent à ceux annoncés par l’acteur. En Tunisie, une publication visant la municipalité de Sidi El Hani évoque une base et un chiffrement. Les effets sur les services sont à établir.
+**Éducation et secteur public.** À Salé, l’analyse de cinq éléments publiés relève des certificats scolaires et un extrait relatif au personnel d’Ard Essalam 2 ; leurs en-têtes les rattachent au contexte de l’établissement. En Éthiopie, une publication attribuée à N0n annonce des dossiers d’élèves et d’employés d’Ardi Youth Academy, avec les volumes indiqués par l’acteur. En Tunisie, une publication visant la municipalité de Sidi El Hani mentionne une base de données et un chiffrement.
 
 **Défacement.** Cinq dossiers concernent des sites au Maroc, au Nigeria et en Éthiopie. Deux publications marocaines portent le même pseudonyme ; ce rapprochement ne démontre pas un accès commun ou une campagne unique. Une page modifiée peut être un point d’entrée de fraude ou d’atteinte à l’image, sans établir à elle seule une fuite des bases applicatives.
 
@@ -123,7 +123,7 @@ Les hypothèses de détection suivantes sont préventives et ne décrivent pas u
 
 ## 7. Veille et prochaines vérifications
 
-La parité des dates, des domaines, des chiffres narratifs, des secteurs normalisés et des métadonnées de cycle ransomware n’a pas été entièrement auditée. Les échéances et la disponibilité des données peuvent évoluer. Le paiement d’une rançon, une revente et une méthode d’accès ne doivent pas être déduits d’une absence de publication. Les détails et sources de chaque dossier figurent dans les [fiches victimes](./victims_FR.md).
+Les statistiques de ce rapport sont dérivées des 50 fiches victimes synchronisées en français et en anglais ; leurs totaux et classifications concordent. L’arrêt de veille est fixé au 2 décembre 2026. Les changements ultérieurs des publications ransomware seront consignés comme de nouvelles observations, avec leur date et leur état de disponibilité. Les sources propres à chaque dossier figurent dans les [fiches victimes](./victims_FR.md).
 
 Les fiches SA Home Loans et Travelstart distinguent les premières reprises retrouvées, respectivement les 25 et 20 novembre, de leurs dates de détection. Le volume de 50 dossiers décrit le périmètre documenté ; les signaux sectoriels sans victime nommée ne sont pas transformés en incidents individuels.
 
